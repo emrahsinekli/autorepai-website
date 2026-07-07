@@ -194,7 +194,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       </section>
 
       {/* PRICING */}
-      <section className="py-20 lg:py-28">
+      <section id="pricing" className="py-20 lg:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-tight">

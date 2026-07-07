@@ -1,5 +1,16 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { BookOpen, Key, Rocket, Layers, LifeBuoy, ListOrdered, Mail } from "lucide-react";
+import {
+  BookOpen,
+  Key,
+  Rocket,
+  Layers,
+  LifeBuoy,
+  ListOrdered,
+  Mail,
+  Sparkles,
+  HelpCircle
+} from "lucide-react";
+import { AiProviders } from "@/components/AiProviders";
 
 export async function generateMetadata({
   params
@@ -10,6 +21,30 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "nav" });
   return { title: t("docs") };
 }
+
+// FAQ content is technical / proper-noun heavy and is intentionally in English.
+const FAQ = [
+  {
+    q: "Do I need to pay for AI usage?",
+    a: "You bring your own API key from any supported provider and pay that provider directly for what you use. Auto RepAI adds no markup and never proxies your requests."
+  },
+  {
+    q: "Is my data sent to Auto RepAI servers?",
+    a: "No. Every request goes straight from your WordPress site to the provider you chose, using your own key. We never store or see your prompts, content, or API keys."
+  },
+  {
+    q: "Which provider should I start with?",
+    a: "OpenAI (GPT-4o) is the easiest way to begin and is included in the free plugin. You can add Claude, Gemini, DeepSeek and the rest at any time."
+  },
+  {
+    q: "Does the free version have usage limits?",
+    a: "No. The free WordPress.org plugin has no monthly caps, no feature locks and no trials — you are limited only by your own provider account."
+  },
+  {
+    q: "Can I use several providers at once?",
+    a: "Yes. Add multiple keys, then pick the provider and model per task — or compare outputs from different models side by side."
+  }
+];
 
 export default async function DocsPage({
   params
@@ -43,19 +78,44 @@ export default async function DocsPage({
 
   return (
     <>
+      {/* HERO */}
       <section className="relative py-16 noise">
         <div className="absolute inset-0 bg-gradient-to-b from-ink-50 to-transparent -z-10" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl sm:text-5xl font-display font-bold tracking-tight">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-ink-200 bg-white px-3 py-1 text-xs font-medium text-ink-600">
+            <BookOpen className="w-3.5 h-3.5 text-brand-500" />
+            Documentation
+          </span>
+          <h1 className="mt-4 text-4xl sm:text-5xl font-display font-bold tracking-tight">
             {t("title")}
           </h1>
           <p className="mt-4 text-lg text-ink-600">{t("subtitle")}</p>
+
+          {/* Quick nav */}
+          <nav className="mt-8 flex flex-wrap justify-center gap-2">
+            {[
+              { href: "#getting-started", label: t("gettingStarted.title") },
+              { href: "#providers", label: "AI Providers & Models" },
+              { href: "#modules", label: t("modules.title") },
+              { href: "#faq", label: "FAQ" },
+              { href: "#support", label: t("support.title") }
+            ].map((l) => (
+              <a
+                key={l.href}
+                href={l.href}
+                className="rounded-lg border border-ink-200 bg-white px-3.5 py-1.5 text-sm font-medium text-ink-600 hover:border-brand-300 hover:text-ink-900 transition"
+              >
+                {l.label}
+              </a>
+            ))}
+          </nav>
         </div>
       </section>
 
-      <section className="pb-16">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-          <div>
+      <section className="pb-20">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+          {/* GETTING STARTED */}
+          <div id="getting-started" className="scroll-mt-24">
             <h2 className="flex items-center gap-2 text-2xl font-display font-bold">
               <ListOrdered className="w-6 h-6 text-brand-500" />
               {t("gettingStarted.title")}
@@ -82,7 +142,23 @@ export default async function DocsPage({
             </div>
           </div>
 
-          <div>
+          {/* AI PROVIDERS & MODELS */}
+          <div id="providers" className="scroll-mt-24">
+            <h2 className="flex items-center gap-2 text-2xl font-display font-bold">
+              <Sparkles className="w-6 h-6 text-brand-500" />
+              AI Providers &amp; Models
+            </h2>
+            <p className="mt-3 text-ink-600 leading-relaxed">
+              Auto RepAI works with every major AI provider. Bring your own API key — your prompts and
+              content go straight to the provider you choose and never pass through our servers.
+            </p>
+            <div className="mt-6">
+              <AiProviders />
+            </div>
+          </div>
+
+          {/* MODULES */}
+          <div id="modules" className="scroll-mt-24">
             <h2 className="flex items-center gap-2 text-2xl font-display font-bold">
               <Layers className="w-6 h-6 text-brand-500" />
               {t("modules.title")}
@@ -90,7 +166,34 @@ export default async function DocsPage({
             <p className="mt-3 text-ink-600 leading-relaxed">{t("modules.body")}</p>
           </div>
 
-          <div>
+          {/* FAQ */}
+          <div id="faq" className="scroll-mt-24">
+            <h2 className="flex items-center gap-2 text-2xl font-display font-bold">
+              <HelpCircle className="w-6 h-6 text-brand-500" />
+              Frequently Asked Questions
+            </h2>
+            <div className="mt-6 space-y-3">
+              {FAQ.map((item) => (
+                <details
+                  key={item.q}
+                  className="group rounded-2xl border border-ink-100 bg-white p-5 open:border-brand-300 transition"
+                >
+                  <summary className="flex cursor-pointer items-center justify-between gap-4 font-display font-semibold text-ink-900 list-none">
+                    {item.q}
+                    <span className="text-brand-500 transition group-open:rotate-45">
+                      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                        <path d="M12 5v14M5 12h14" />
+                      </svg>
+                    </span>
+                  </summary>
+                  <p className="mt-3 text-ink-600 leading-relaxed">{item.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+
+          {/* SUPPORT */}
+          <div id="support" className="scroll-mt-24">
             <h2 className="flex items-center gap-2 text-2xl font-display font-bold">
               <LifeBuoy className="w-6 h-6 text-brand-500" />
               {t("support.title")}
@@ -105,19 +208,20 @@ export default async function DocsPage({
             </a>
           </div>
 
-          <div>
+          {/* CHANGELOG */}
+          <div className="scroll-mt-24">
             <h2 className="flex items-center gap-2 text-2xl font-display font-bold">
               <BookOpen className="w-6 h-6 text-brand-500" />
               {t("changelog.title")}
             </h2>
             <p className="mt-3 text-ink-600 leading-relaxed">{t("changelog.body")}</p>
             <a
-              href="https://github.com/emrahsinekli/auto-repai/releases"
+              href="https://wordpress.org/plugins/auto-repai-ai-content-generator/#developers"
               target="_blank"
               rel="noopener"
               className="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-ink-200 text-sm font-semibold hover:border-ink-900 transition"
             >
-              GitHub Releases →
+              View changelog on WordPress.org →
             </a>
           </div>
         </div>

@@ -29,7 +29,6 @@ export function StructuredData() {
         url: "https://autorepai.com",
         logo: "https://autorepai.com/logo.png",
         sameAs: [
-          "https://github.com/emrahsinekli/auto-repai",
           "https://wordpress.org/plugins/auto-repai-ai-content-generator/"
         ]
       },

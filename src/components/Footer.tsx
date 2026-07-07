@@ -1,7 +1,6 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { Logo } from "./Logo";
-import { Github } from "lucide-react";
 
 export function Footer() {
   const t = useTranslations("footer");
@@ -14,15 +13,6 @@ export function Footer() {
             <Logo />
             <p className="mt-4 text-sm text-ink-600 max-w-sm">{t("tagline")}</p>
             <div className="mt-5 flex gap-3">
-              <a
-                href="https://github.com/emrahsinekli/auto-repai"
-                target="_blank"
-                rel="noopener"
-                aria-label="GitHub"
-                className="w-9 h-9 rounded-lg bg-ink-100 hover:bg-ink-900 hover:text-white grid place-items-center transition"
-              >
-                <Github className="w-4 h-4" />
-              </a>
               <a
                 href="https://wordpress.org/plugins/auto-repai-ai-content-generator/"
                 target="_blank"
@@ -51,7 +41,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://github.com/emrahsinekli/auto-repai/releases"
+                  href="https://wordpress.org/plugins/auto-repai-ai-content-generator/#developers"
                   target="_blank"
                   rel="noopener"
                   className="text-ink-600 hover:text-ink-900"
@@ -89,16 +79,6 @@ export function Footer() {
               <li>
                 <a href="mailto:support@autorepai.com" className="text-ink-600 hover:text-ink-900">
                   {t("contact")}
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://github.com/emrahsinekli/auto-repai"
-                  target="_blank"
-                  rel="noopener"
-                  className="text-ink-600 hover:text-ink-900"
-                >
-                  {t("github")}
                 </a>
               </li>
             </ul>

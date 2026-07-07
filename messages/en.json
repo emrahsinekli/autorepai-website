@@ -203,7 +203,7 @@
     },
     "changelog": {
       "title": "Changelog",
-      "body": "Latest releases and fixes are listed in the readme of the plugin and on our GitHub repository."
+      "body": "Every release and fix is documented in the plugin changelog on WordPress.org and inside the plugin readme."
     }
   },
   "privacy": {
