@@ -77,7 +77,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <a href="mailto:support@autorepai.com" className="text-ink-600 hover:text-ink-900">
+                <a href="mailto:emrahsinekli@gmail.com" className="text-ink-600 hover:text-ink-900">
                   {t("contact")}
                 </a>
               </li>

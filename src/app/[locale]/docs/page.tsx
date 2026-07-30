@@ -200,7 +200,7 @@ export default async function DocsPage({
             </h2>
             <p className="mt-3 text-ink-600 leading-relaxed">{t("support.body")}</p>
             <a
-              href="mailto:support@autorepai.com"
+              href="mailto:emrahsinekli@gmail.com"
               className="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-ink-900 text-white text-sm font-semibold hover:bg-ink-800 transition"
             >
               <Mail className="w-4 h-4" />

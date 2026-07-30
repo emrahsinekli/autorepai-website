@@ -228,6 +228,19 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </div>
             ))}
           </div>
+
+          <div className="mt-12 text-center">
+            <a
+              href="https://wordpress.org/plugins/auto-repai-ai-content-generator/"
+              target="_blank"
+              rel="noopener"
+              className="inline-flex items-center gap-2 px-7 py-4 rounded-xl bg-ink-900 text-white font-semibold shadow-xl shadow-ink-900/20 hover:bg-ink-800 transition"
+            >
+              <Download className="w-5 h-5" />
+              {tCta("button")}
+            </a>
+            <p className="mt-3 text-sm text-ink-500">{t("freePlan")} · {t("noCreditCard")}</p>
+          </div>
         </div>
       </section>
 

@@ -76,13 +76,13 @@ export default async function AboutPage({
             <h2 className="text-2xl font-display font-bold">Contact</h2>
             <div className="mt-3 grid sm:grid-cols-2 gap-3">
               <a
-                href="mailto:support@autorepai.com"
+                href="mailto:emrahsinekli@gmail.com"
                 className="flex items-center gap-3 p-4 rounded-xl border border-ink-200 hover:border-brand-500 transition"
               >
                 <Mail className="w-5 h-5 text-brand-500" />
                 <div>
                   <div className="text-xs text-ink-400 uppercase tracking-wider">Support</div>
-                  <div className="font-semibold">support@autorepai.com</div>
+                  <div className="font-semibold">emrahsinekli@gmail.com</div>
                 </div>
               </a>
               <a
