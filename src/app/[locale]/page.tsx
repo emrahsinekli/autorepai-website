@@ -51,6 +51,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const t = await getTranslations("hero");
   const tFeatures = await getTranslations("features");
   const tStats = await getTranslations("stats");
+  const tShowcase = await getTranslations("showcase");
   const tProviders = await getTranslations("providers");
   const tPricing = await getTranslations("pricing");
   const tCta = await getTranslations("cta");
@@ -130,6 +131,26 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </div>
             ))}
           </div>
+
+          {/* HERO PRODUCT SHOT */}
+          <div className="mt-16 max-w-5xl mx-auto">
+            <div className="rounded-2xl overflow-hidden border border-ink-200/70 bg-white shadow-2xl shadow-ink-900/10">
+              <div className="h-9 bg-ink-100 flex items-center gap-1.5 px-4 border-b border-ink-200/70">
+                <span className="w-3 h-3 rounded-full bg-red-400" />
+                <span className="w-3 h-3 rounded-full bg-yellow-400" />
+                <span className="w-3 h-3 rounded-full bg-green-400" />
+              </div>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/shots/dashboard.png"
+                alt={tShowcase("dashboard.title")}
+                width={1440}
+                height={900}
+                className="w-full block"
+                loading="lazy"
+              />
+            </div>
+          </div>
         </div>
       </section>
 
@@ -162,6 +183,50 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 </div>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* SHOWCASE */}
+      <section className="py-20 lg:py-28 bg-ink-50/40 border-y border-ink-100">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mx-auto text-center">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-tight">
+              {tShowcase("title")}
+            </h2>
+            <p className="mt-4 text-lg text-ink-600">{tShowcase("subtitle")}</p>
+          </div>
+
+          <div className="mt-14 grid lg:grid-cols-2 gap-6 items-stretch">
+            {(["content", "image", "autoRepair", "dashboard"] as const).map((key) => (
+              <div
+                key={key}
+                className="rounded-2xl border border-ink-100 bg-white overflow-hidden shadow-sm hover:shadow-lg hover:shadow-brand-500/10 transition"
+              >
+                <div className="h-8 bg-ink-100 flex items-center gap-1.5 px-3.5 border-b border-ink-200/60">
+                  <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-green-400" />
+                </div>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={`/shots/${key === "autoRepair" ? "auto-repair" : key}.png`}
+                  alt={tShowcase(`${key}.title` as any)}
+                  width={1440}
+                  height={900}
+                  className="w-full block aspect-[16/10] object-cover object-top"
+                  loading="lazy"
+                />
+                <div className="p-6">
+                  <h3 className="font-display font-bold text-lg">
+                    {tShowcase(`${key}.title` as any)}
+                  </h3>
+                  <p className="mt-1.5 text-sm text-ink-600 leading-relaxed">
+                    {tShowcase(`${key}.desc` as any)}
+                  </p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>

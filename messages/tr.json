@@ -102,6 +102,26 @@
       "desc": "Herhangi bir metne sağ tıkla — AI ile yeniden yaz, özetle, genişlet veya çevir. Editör içinde."
     }
   },
+  "showcase": {
+    "title": "Auto RepAI'yi iş başında görün",
+    "subtitle": "Eklentiden gerçek çıktı — tam bir blog yazısı ve öne çıkan görsel, WordPress içinde saniyeler içinde üretildi.",
+    "dashboard": {
+      "title": "Tek panel, tüm AI araçları",
+      "desc": "İstekleri, token'ları ve maliyeti takip edin; tüm araçlara tek yerden geçin."
+    },
+    "content": {
+      "title": "Konudan tam blog yazıları",
+      "desc": "Başlıklı, ton ve uzunluk kontrollü, yayına hazır makaleler."
+    },
+    "image": {
+      "title": "AI öne çıkan görseller",
+      "desc": "Herhangi bir görseli tarif edin, GPT Image ile 1024×1024 üretin — WordPress'ten çıkmadan."
+    },
+    "autoRepair": {
+      "title": "Eski içeriği onar ve optimize et",
+      "desc": "Mevcut yazıları tek tıkla daha iyi SEO, etiket ve okunabilirlik için yenileyin."
+    }
+  },
   "providers": {
     "title": "Tüm büyük AI sağlayıcıları ile çalışır",
     "subtitle": "Kendi API anahtarını getir. Verilerini asla saklamaz veya proxy'lemeyiz."

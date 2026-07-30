@@ -102,6 +102,26 @@
       "desc": "Klicke mit der rechten Maustaste auf beliebigen Text, um ihn mit KI umzuschreiben, zusammenzufassen, zu erweitern oder zu übersetzen – direkt im Editor."
     }
   },
+  "showcase": {
+    "title": "Auto RepAI in Aktion erleben",
+    "subtitle": "Echte Ergebnisse aus dem Plugin – ein kompletter Blogbeitrag und ein Beitragsbild, in Sekunden direkt in WordPress erstellt.",
+    "dashboard": {
+      "title": "Ein Dashboard, alle KI-Tools",
+      "desc": "Verfolge Anfragen, Tokens und Kosten und springe in jedes Tool."
+    },
+    "content": {
+      "title": "Komplette Blogbeiträge aus einem Thema",
+      "desc": "Strukturierte, veröffentlichungsfertige Artikel mit Ton- und Längensteuerung."
+    },
+    "image": {
+      "title": "KI-Beitragsbilder",
+      "desc": "Beschreibe ein Bild und erstelle es in 1024×1024 mit GPT Image – ohne WordPress zu verlassen."
+    },
+    "autoRepair": {
+      "title": "Alte Inhalte reparieren & optimieren",
+      "desc": "Aktualisiere bestehende Beiträge mit einem Klick für besseres SEO und bessere Lesbarkeit."
+    }
+  },
   "providers": {
     "title": "Funktioniert mit allen großen KI-Anbietern",
     "subtitle": "Nutze deinen eigenen API-Schlüssel. Wir speichern deine Daten nie und leiten sie nicht weiter."

@@ -102,6 +102,26 @@
       "desc": "Haz clic derecho sobre cualquier texto para reescribirlo, resumirlo, ampliarlo o traducirlo con IA, directamente en el editor."
     }
   },
+  "showcase": {
+    "title": "Ve Auto RepAI en acción",
+    "subtitle": "Resultados reales del plugin: una entrada de blog completa y una imagen destacada, generadas en segundos dentro de WordPress.",
+    "dashboard": {
+      "title": "Un panel, todas las herramientas de IA",
+      "desc": "Controla solicitudes, tokens y coste mientras saltas a cualquier herramienta."
+    },
+    "content": {
+      "title": "Entradas completas a partir de un tema",
+      "desc": "Artículos estructurados y listos para publicar, con control de tono y longitud."
+    },
+    "image": {
+      "title": "Imágenes destacadas con IA",
+      "desc": "Describe cualquier imagen y genérala en 1024×1024 con GPT Image, sin salir de WordPress."
+    },
+    "autoRepair": {
+      "title": "Repara y optimiza contenido antiguo",
+      "desc": "Actualiza entradas existentes para mejorar SEO, etiquetas y legibilidad con un clic."
+    }
+  },
   "providers": {
     "title": "Compatible con todos los principales proveedores de IA",
     "subtitle": "Usa tu propia clave API. Nunca almacenamos ni hacemos de intermediarios con tus datos."

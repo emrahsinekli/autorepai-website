@@ -102,6 +102,26 @@
       "desc": "Right-click any text to rewrite, summarize, expand, or translate it with AI — inside the editor."
     }
   },
+  "showcase": {
+    "title": "See Auto RepAI in action",
+    "subtitle": "Real output from the plugin — a full blog post and a featured image, generated in seconds right inside WordPress.",
+    "dashboard": {
+      "title": "One dashboard, every AI tool",
+      "desc": "Track requests, tokens and cost while jumping into any of the built-in tools."
+    },
+    "content": {
+      "title": "Full blog posts from a topic",
+      "desc": "Structured, ready-to-publish articles with headings, tone and length control."
+    },
+    "image": {
+      "title": "AI featured images",
+      "desc": "Describe any image and generate it in 1024×1024 with GPT Image — no leaving WordPress."
+    },
+    "autoRepair": {
+      "title": "Repair & optimize old content",
+      "desc": "Refresh existing posts for better SEO, tags and readability in one click."
+    }
+  },
   "providers": {
     "title": "Works with every major AI provider",
     "subtitle": "Bring your own API key. We never store or proxy your data."

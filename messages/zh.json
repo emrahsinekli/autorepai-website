@@ -102,6 +102,26 @@
       "desc": "右键点击任何文本，即可在编辑器内使用 AI 进行改写、摘要、扩写或翻译。"
     }
   },
+  "showcase": {
+    "title": "查看 Auto RepAI 的实际效果",
+    "subtitle": "插件的真实输出——一篇完整的博客文章和一张特色图片，在 WordPress 中几秒内生成。",
+    "dashboard": {
+      "title": "一个仪表盘，所有 AI 工具",
+      "desc": "跟踪请求、令牌和费用，同时进入任意工具。"
+    },
+    "content": {
+      "title": "由主题生成完整博客文章",
+      "desc": "结构化、可直接发布的文章，可控制语气和长度。"
+    },
+    "image": {
+      "title": "AI 特色图片",
+      "desc": "描述任意图片，使用 GPT Image 生成 1024×1024，无需离开 WordPress。"
+    },
+    "autoRepair": {
+      "title": "修复并优化旧内容",
+      "desc": "一键刷新现有文章，提升 SEO、标签和可读性。"
+    }
+  },
   "providers": {
     "title": "兼容所有主流 AI 提供商",
     "subtitle": "使用您自己的 API 密钥。我们绝不存储或代理您的数据。"
