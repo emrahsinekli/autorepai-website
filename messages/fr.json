@@ -309,5 +309,23 @@
     "llms": "llms.txt est le robots.txt de l'ère IA : il indique aux crawlers IA le sujet de votre site. Auto RepAI le génère gratuitement.",
     "ctaTitle": "Découvrez votre score de visibilité IA",
     "ctaText": "Installez gratuitement, scannez vos articles et voyez à quel point votre contenu est citable."
+  },
+  "llmstxt": {
+    "badge": "Outil gratuit",
+    "title": "Générateur llms.txt pour WordPress",
+    "subtitle": "llms.txt est le robots.txt de l'ère IA. Il indique à ChatGPT, Perplexity, Claude et aux autres robots IA le sujet de votre site et les pages importantes. Auto RepAI l'écrit et le publie gratuitement.",
+    "whatTitle": "Qu'est-ce que llms.txt ?",
+    "what": "Un fichier Markdown à la racine du site (votresite.com/llms.txt) qui présente votre site aux IA : description courte, pages clés et meilleurs articles résumés en une ligne. Contrairement à robots.txt, il ne bloque rien — il explique.",
+    "howTitle": "Comment fonctionne le générateur",
+    "s1t": "1. Installez l'extension gratuite",
+    "s1d": "Auto RepAI ajoute une page Visibilité IA à votre tableau de bord WordPress.",
+    "s2t": "2. Cliquez sur Générer llms.txt",
+    "s2d": "Le fichier est construit à partir de votre site réel : nom, slogan, pages clés et articles récents résumés.",
+    "s3t": "3. Publié à la racine",
+    "s3d": "Le fichier est écrit dans votresite.com/llms.txt via l'API Filesystem de WordPress. Si la racine n'est pas accessible en écriture, copiez l'aperçu.",
+    "bonusTitle": "Complémentaire au score de visibilité IA",
+    "bonus": "Publier llms.txt aide les IA à trouver vos meilleurs contenus, mais il leur faut une raison de vous citer. La même extension gratuite note chaque article et montre quoi améliorer.",
+    "ctaTitle": "Générez votre llms.txt gratuitement",
+    "ctaText": "Sans compte ni abonnement. Installez l'extension et cliquez."
   }
 }

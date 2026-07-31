@@ -309,5 +309,23 @@
     "llms": "llms.txt 是 AI 时代的 robots.txt——告诉 AI 爬虫你的网站是关于什么的。Auto RepAI 免费生成并发布。",
     "ctaTitle": "查看你的 AI 可见性评分",
     "ctaText": "免费安装，扫描文章，看看你的内容到底有多容易被引用。"
+  },
+  "llmstxt": {
+    "badge": "免费工具",
+    "title": "WordPress llms.txt 生成器",
+    "subtitle": "llms.txt 是 AI 时代的 robots.txt。它告诉 ChatGPT、Perplexity、Claude 等 AI 爬虫你的网站是关于什么的、哪些页面重要。Auto RepAI 免费为你生成并发布。",
+    "whatTitle": "什么是 llms.txt？",
+    "what": "位于网站根目录的 Markdown 文件（yoursite.com/llms.txt），向 AI 系统介绍你的网站：简短描述、关键页面以及最佳文章的一句话摘要。与 robots.txt 不同，它不屏蔽任何内容——它解释。",
+    "howTitle": "生成器如何工作",
+    "s1t": "1. 安装免费插件",
+    "s1d": "Auto RepAI 会在 WordPress 后台添加「AI 可见性」页面。",
+    "s2t": "2. 点击生成 llms.txt",
+    "s2d": "文件根据你的真实网站生成：名称、标语、关键页面和最新文章摘要。",
+    "s3t": "3. 发布到根目录",
+    "s3d": "通过 WordPress Filesystem API 写入 yoursite.com/llms.txt。若根目录不可写，可手动复制预览内容。",
+    "bonusTitle": "与 AI 可见性评分搭配使用",
+    "bonus": "发布 llms.txt 有助于 AI 找到你最好的内容，但它们还需要引用你的理由。同一个免费插件会为每篇文章评分并指出改进点。",
+    "ctaTitle": "免费生成你的 llms.txt",
+    "ctaText": "无需账号，无需订阅。安装插件，点一下按钮。"
   }
 }

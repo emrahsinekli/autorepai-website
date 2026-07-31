@@ -11,6 +11,33 @@ export type ChangelogEntry = {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: "2.4.0",
+    date: "2026-08-01",
+    tag: "new",
+    highlights: [
+      "Image Alt Text Scanner: find media library images with no alt text (free) — Pro writes descriptive alt text for one image or the whole library.",
+      "Pro: “Repair All” queue rewrites every weak WooCommerce product in sequence, with live progress and a total cost readout."
+    ]
+  },
+  {
+    version: "2.3.1",
+    date: "2026-08-01",
+    tag: "improved",
+    highlights: [
+      "llms.txt is now written through the WordPress Filesystem API; WordPress Plugin Check reports no errors for the plugin."
+    ]
+  },
+  {
+    version: "2.3.0",
+    date: "2026-07-31",
+    tag: "new",
+    highlights: [
+      "Pro: WooCommerce copy is grounded in real product data (SKU, stock, dimensions, attributes) and can generate product tags — no invented specifications.",
+      "Pro: optional weekly AI Visibility email report — site average score, the five weakest posts and recent autopilot activity.",
+      "Fixed: audio transcription multipart error, empty-provider generation failures, missing Knowledge Base table on upgrades and a Multi-Source action mismatch."
+    ]
+  },
+  {
     version: "2.2.0",
     date: "2026-07-31",
     tag: "new",

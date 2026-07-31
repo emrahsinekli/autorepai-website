@@ -309,5 +309,23 @@
     "llms": "llms.txt ist die robots.txt der KI-Ära — sie sagt KI-Crawlern, worum es auf deiner Seite geht. Auto RepAI erzeugt sie kostenlos.",
     "ctaTitle": "Sieh deinen KI-Sichtbarkeits-Score",
     "ctaText": "Kostenlos installieren, Beiträge scannen und herausfinden, wie zitierfähig deine Inhalte wirklich sind."
+  },
+  "llmstxt": {
+    "badge": "Kostenloses Tool",
+    "title": "llms.txt-Generator für WordPress",
+    "subtitle": "llms.txt ist die robots.txt der KI-Ära. Sie sagt ChatGPT, Perplexity, Claude und anderen KI-Crawlern, worum es auf deiner Seite geht und welche Seiten wichtig sind. Auto RepAI erstellt und veröffentlicht sie kostenlos.",
+    "whatTitle": "Was ist llms.txt?",
+    "what": "Eine Markdown-Datei im Wurzelverzeichnis (deineseite.de/llms.txt), die deine Website KI-Systemen vorstellt: kurze Beschreibung, wichtige Seiten und beste Beiträge mit Einzeilern. Anders als robots.txt blockiert sie nichts — sie erklärt.",
+    "howTitle": "So funktioniert der Generator",
+    "s1t": "1. Kostenloses Plugin installieren",
+    "s1d": "Auto RepAI ergänzt dein WordPress-Dashboard um eine KI-Sichtbarkeitsseite.",
+    "s2t": "2. Auf llms.txt erzeugen klicken",
+    "s2d": "Die Datei entsteht aus deiner echten Seite: Name, Slogan, Kernseiten und aktuelle Beiträge mit Kurzbeschreibungen.",
+    "s3t": "3. Im Root veröffentlicht",
+    "s3d": "Die Datei wird über die WordPress-Filesystem-API nach deineseite.de/llms.txt geschrieben. Ist das Root nicht beschreibbar, kopierst du einfach die Vorschau.",
+    "bonusTitle": "Passt zum KI-Sichtbarkeits-Score",
+    "bonus": "llms.txt hilft KI-Crawlern, deine besten Inhalte zu finden — zitiert werden sie deshalb noch nicht. Dasselbe kostenlose Plugin bewertet jeden Beitrag und zeigt, was fehlt.",
+    "ctaTitle": "Erzeuge deine llms.txt kostenlos",
+    "ctaText": "Kein Konto, kein Abo. Plugin installieren, einmal klicken."
   }
 }

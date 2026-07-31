@@ -309,5 +309,23 @@
     "llms": "llms.txt is the robots.txt of the AI era — it tells AI crawlers what your site is about and which pages matter. Auto RepAI generates and publishes it for free.",
     "ctaTitle": "See your AI visibility score",
     "ctaText": "Install free, scan your posts, and find out how quotable your content really is."
+  },
+  "llmstxt": {
+    "badge": "Free tool",
+    "title": "llms.txt generator for WordPress",
+    "subtitle": "llms.txt is the robots.txt of the AI era. It tells ChatGPT, Perplexity, Claude and other AI crawlers what your site is about and which pages matter. Auto RepAI writes and publishes it for you — free.",
+    "whatTitle": "What is llms.txt?",
+    "what": "A plain Markdown file at the root of your site (yoursite.com/llms.txt) that introduces your site to AI systems: a short description, your key pages and your best posts with one-line summaries. Unlike robots.txt it does not block anything — it explains.",
+    "howTitle": "How the generator works",
+    "s1t": "1. Install the free plugin",
+    "s1d": "Auto RepAI adds an AI Visibility page to your WordPress dashboard.",
+    "s2t": "2. Click Generate llms.txt",
+    "s2d": "It builds the file from your real site: name, tagline, key pages and your most recent posts with short summaries.",
+    "s3t": "3. Published at your root",
+    "s3d": "The file is written to yoursite.com/llms.txt through the WordPress Filesystem API. If the root is not writable you can copy the preview manually.",
+    "bonusTitle": "It pairs with an AI visibility score",
+    "bonus": "Publishing llms.txt helps AI crawlers find your best content, but they still need a reason to quote it. The same free plugin scores each post for citability and shows exactly what to improve.",
+    "ctaTitle": "Generate your llms.txt free",
+    "ctaText": "No account, no subscription. Install the plugin and click one button."
   }
 }

@@ -309,5 +309,23 @@
     "llms": "llms.txtはAI時代のrobots.txt。サイトの概要と重要ページをAIクローラーに伝えます。Auto RepAIが無料で生成します。",
     "ctaTitle": "AI可視性スコアを確認",
     "ctaText": "無料でインストールし、記事をスキャンして、コンテンツの引用されやすさを確かめましょう。"
+  },
+  "llmstxt": {
+    "badge": "無料ツール",
+    "title": "WordPress用 llms.txt ジェネレーター",
+    "subtitle": "llms.txt はAI時代の robots.txt です。ChatGPT・Perplexity・Claude などのAIクローラーに、サイトの概要と重要なページを伝えます。Auto RepAI が無料で作成・公開します。",
+    "whatTitle": "llms.txt とは？",
+    "what": "サイトのルートに置くMarkdownファイル（yoursite.com/llms.txt）で、AIにサイトを紹介します：短い説明、主要ページ、主要記事の一行要約。robots.txt と違い、何もブロックしません——説明します。",
+    "howTitle": "ジェネレーターの仕組み",
+    "s1t": "1. 無料プラグインを導入",
+    "s1d": "Auto RepAI が WordPress 管理画面に「AI可視性」ページを追加します。",
+    "s2t": "2. llms.txt を生成をクリック",
+    "s2d": "実際のサイトから生成：サイト名、キャッチコピー、主要ページ、最新記事の要約。",
+    "s3t": "3. ルートに公開",
+    "s3d": "WordPress Filesystem API で yoursite.com/llms.txt に書き込みます。書き込めない場合はプレビューを手動でコピーできます。",
+    "bonusTitle": "AI可視性スコアと相性抜群",
+    "bonus": "llms.txt はAIが良質なコンテンツを見つける助けになりますが、引用される理由も必要です。同じ無料プラグインが各記事を採点し、改善点を示します。",
+    "ctaTitle": "llms.txt を無料で生成",
+    "ctaText": "アカウント不要、サブスク不要。プラグインを入れてボタンを押すだけ。"
   }
 }

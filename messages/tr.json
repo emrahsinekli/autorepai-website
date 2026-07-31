@@ -309,5 +309,23 @@
     "llms": "llms.txt, yapay zekâ çağının robots.txt'idir — AI tarayıcılarına sitenizin ne hakkında olduğunu ve hangi sayfaların önemli olduğunu söyler. Auto RepAI bunu ücretsiz üretir ve yayınlar.",
     "ctaTitle": "AI görünürlük puanınızı görün",
     "ctaText": "Ücretsiz kurun, yazılarınızı tarayın ve içeriğinizin gerçekte ne kadar alıntılanabilir olduğunu öğrenin."
+  },
+  "llmstxt": {
+    "badge": "Ücretsiz araç",
+    "title": "WordPress için llms.txt üretici",
+    "subtitle": "llms.txt, yapay zekâ çağının robots.txt'idir. ChatGPT, Perplexity, Claude ve diğer AI tarayıcılarına sitenizin ne hakkında olduğunu ve hangi sayfaların önemli olduğunu söyler. Auto RepAI bunu sizin için ücretsiz yazar ve yayınlar.",
+    "whatTitle": "llms.txt nedir?",
+    "what": "Sitenizin kökünde duran düz bir Markdown dosyasıdır (siteniz.com/llms.txt) ve sitenizi yapay zekâ sistemlerine tanıtır: kısa açıklama, önemli sayfalarınız ve en iyi yazılarınız tek satırlık özetlerle. robots.txt'ten farkı: hiçbir şeyi engellemez — anlatır.",
+    "howTitle": "Üretici nasıl çalışır",
+    "s1t": "1. Ücretsiz eklentiyi kurun",
+    "s1d": "Auto RepAI, WordPress panelinize bir AI Görünürlük sayfası ekler.",
+    "s2t": "2. llms.txt Üret'e tıklayın",
+    "s2d": "Dosyayı gerçek sitenizden oluşturur: ad, slogan, önemli sayfalar ve son yazılarınız kısa özetleriyle.",
+    "s3t": "3. Kökte yayınlanır",
+    "s3d": "Dosya, WordPress Dosya Sistemi API'si ile siteniz.com/llms.txt adresine yazılır. Kök yazılabilir değilse önizlemeyi elle kopyalayabilirsiniz.",
+    "bonusTitle": "AI görünürlük puanıyla birlikte çalışır",
+    "bonus": "llms.txt yayınlamak AI tarayıcılarının en iyi içeriğinizi bulmasına yardım eder; ama alıntılamaları için bir sebep de gerekir. Aynı ücretsiz eklenti her yazıyı alıntılanabilirlik için puanlar ve neyi düzeltmeniz gerektiğini gösterir.",
+    "ctaTitle": "llms.txt dosyanızı ücretsiz üretin",
+    "ctaText": "Hesap yok, abonelik yok. Eklentiyi kurun ve tek butona basın."
   }
 }
