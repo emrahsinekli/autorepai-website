@@ -14,7 +14,9 @@
     "install": "تثبيت الإضافة",
     "openMenu": "فتح القائمة",
     "closeMenu": "إغلاق القائمة",
-    "language": "اللغة"
+    "language": "اللغة",
+    "changelog": "سجل التحديثات",
+    "allFeatures": "جميع الميزات"
   },
   "hero": {
     "badge": "إضافة WordPress · v2.1",

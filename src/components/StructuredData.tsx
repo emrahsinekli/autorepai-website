@@ -13,11 +13,6 @@ export function StructuredData() {
           price: "0",
           priceCurrency: "USD"
         },
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: "4.8",
-          ratingCount: "1"
-        },
         url: "https://wordpress.org/plugins/auto-repai-ai-content-generator/",
         downloadUrl:
           "https://downloads.wordpress.org/plugin/auto-repai-ai-content-generator.zip"

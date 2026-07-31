@@ -14,7 +14,9 @@
     "install": "Install Plugin",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
-    "language": "Language"
+    "language": "Language",
+    "changelog": "Changelog",
+    "allFeatures": "All features"
   },
   "hero": {
     "badge": "WordPress Plugin · v2.1",

@@ -40,14 +40,9 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <a
-                  href="https://wordpress.org/plugins/auto-repai-ai-content-generator/#developers"
-                  target="_blank"
-                  rel="noopener"
-                  className="text-ink-600 hover:text-ink-900"
-                >
+                <Link href="/changelog" className="text-ink-600 hover:text-ink-900">
                   {t("changelog")}
-                </a>
+                </Link>
               </li>
               <li>
                 <a

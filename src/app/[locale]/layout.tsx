@@ -7,6 +7,7 @@ import { routing, localeNames } from "@/i18n/routing";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { StructuredData } from "@/components/StructuredData";
+import { HashScroll } from "@/components/HashScroll";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import "../globals.css";
@@ -112,6 +113,7 @@ export default async function LocaleLayout({
       </head>
       <body className="font-sans bg-white text-ink-900 antialiased">
         <NextIntlClientProvider>
+          <HashScroll />
           <div className="min-h-screen flex flex-col">
             <Header />
             <main className="flex-1">{children}</main>

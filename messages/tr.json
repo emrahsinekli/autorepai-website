@@ -14,7 +14,9 @@
     "install": "Eklentiyi Kur",
     "openMenu": "Menüyü aç",
     "closeMenu": "Menüyü kapat",
-    "language": "Dil"
+    "language": "Dil",
+    "changelog": "Sürüm Notları",
+    "allFeatures": "Tüm özellikler"
   },
   "hero": {
     "badge": "WordPress Eklentisi · v2.1",

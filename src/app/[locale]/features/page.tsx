@@ -6,7 +6,7 @@ import {
   Image as ImageIcon,
   Youtube,
   Mic,
-  MessageCircle,
+  Eye,
   Reply,
   Link as LinkIcon,
   BookOpen,
@@ -27,7 +27,7 @@ const FEATURE_ICONS = {
   imageGen: ImageIcon,
   youtube: Youtube,
   audio: Mic,
-  chatbot: MessageCircle,
+  aiVisibility: Eye,
   commentReplier: Reply,
   internalLinker: LinkIcon,
   notebook: BookOpen,
@@ -83,7 +83,8 @@ export default async function FeaturesPage({
               return (
                 <div
                   key={key}
-                  className="flex gap-5 rounded-2xl border border-ink-100 p-6 lg:p-8 hover:border-brand-300 hover:shadow-lg hover:shadow-brand-500/5 transition bg-white"
+                  id={key}
+                  className="scroll-mt-24 flex gap-5 rounded-2xl border border-ink-100 p-6 lg:p-8 hover:border-brand-300 hover:shadow-lg hover:shadow-brand-500/5 transition bg-white"
                 >
                   <div className="flex-shrink-0">
                     <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 text-white grid place-items-center shadow-md shadow-brand-500/30">

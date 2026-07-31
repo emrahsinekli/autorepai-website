@@ -14,7 +14,9 @@
     "install": "安装插件",
     "openMenu": "打开菜单",
     "closeMenu": "关闭菜单",
-    "language": "语言"
+    "language": "语言",
+    "changelog": "更新日志",
+    "allFeatures": "全部功能"
   },
   "hero": {
     "badge": "WordPress 插件 · v2.1",

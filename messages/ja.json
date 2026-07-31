@@ -14,7 +14,9 @@
     "install": "プラグインをインストール",
     "openMenu": "メニューを開く",
     "closeMenu": "メニューを閉じる",
-    "language": "言語"
+    "language": "言語",
+    "changelog": "更新履歴",
+    "allFeatures": "すべての機能"
   },
   "hero": {
     "badge": "WordPressプラグイン · v2.1",
