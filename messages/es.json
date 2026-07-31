@@ -291,5 +291,23 @@
         "body": "¿Preguntas? Escríbenos a emrahsinekli@gmail.com."
       }
     }
+  },
+  "geo": {
+    "badge": "GEO · Optimización para motores generativos",
+    "title": "¿ChatGPT está ignorando tu web?",
+    "subtitle": "La gente pregunta a la IA en lugar de buscar. Si tus artículos no están escritos para ser citados, desapareces de esas respuestas. Auto RepAI puntúa cada entrada y repara las carencias.",
+    "problemTitle": "El cambio para el que nadie optimizó",
+    "problem": "Google te envía clics. ChatGPT, Perplexity y Gemini no te envían nada salvo que te citen. Posicionar ya no es lo mismo que ser citado.",
+    "howTitle": "Cómo lo resuelve Auto RepAI",
+    "s1t": "1. Puntúa cada entrada",
+    "s1d": "Un escaneo gratuito valora de 0 a 100: apertura citable, FAQ, schema, estructura y datos concretos.",
+    "s2t": "2. Repara las carencias",
+    "s2d": "Pro reescribe la apertura como respuesta directa, añade FAQ e inyecta schema FAQPage — justo lo que citan las respuestas de IA.",
+    "s3t": "3. Mantente reparado",
+    "s3d": "El piloto automático reanaliza periódicamente, corrige tus peores entradas y te envía un informe semanal.",
+    "llmsTitle": "Además: llms.txt con un clic",
+    "llms": "llms.txt es el robots.txt de la era IA: indica a los rastreadores de IA de qué trata tu sitio y qué páginas importan. Auto RepAI lo genera gratis.",
+    "ctaTitle": "Descubre tu puntuación de visibilidad IA",
+    "ctaText": "Instala gratis, escanea tus entradas y comprueba cuán citable es realmente tu contenido."
   }
 }

@@ -291,5 +291,23 @@
         "body": "Fragen? Erreiche uns unter emrahsinekli@gmail.com."
       }
     }
+  },
+  "geo": {
+    "badge": "GEO · Generative Engine Optimization",
+    "title": "Ignoriert ChatGPT deine Website?",
+    "subtitle": "Menschen fragen heute KI statt zu suchen. Wenn deine Beiträge nicht zitierfähig geschrieben sind, kommst du in diesen Antworten nicht vor. Auto RepAI bewertet jeden Beitrag und repariert die Lücken.",
+    "problemTitle": "Der Wandel, für den niemand optimiert hat",
+    "problem": "Google schickt dir Klicks. ChatGPT, Perplexity und Gemini schicken dir nichts, solange sie dich nicht zitieren. Ranken ist nicht mehr gleich zitiert werden.",
+    "howTitle": "So löst Auto RepAI das",
+    "s1t": "1. Jeden Beitrag bewerten",
+    "s1d": "Ein kostenloser Scan bewertet 0-100: zitierfähiger Einstieg, FAQ, Schema, Struktur, belastbare Fakten.",
+    "s2t": "2. Lücken reparieren",
+    "s2d": "Pro macht aus dem Einstieg eine Direktantwort, ergänzt FAQ und FAQPage-Schema — genau das, was KI-Antworten zitieren.",
+    "s3t": "3. Repariert bleiben",
+    "s3d": "Der Autopilot scannt regelmäßig, repariert die schwächsten Beiträge automatisch und schickt dir einen Wochenreport.",
+    "llmsTitle": "Dazu: llms.txt mit einem Klick",
+    "llms": "llms.txt ist die robots.txt der KI-Ära — sie sagt KI-Crawlern, worum es auf deiner Seite geht. Auto RepAI erzeugt sie kostenlos.",
+    "ctaTitle": "Sieh deinen KI-Sichtbarkeits-Score",
+    "ctaText": "Kostenlos installieren, Beiträge scannen und herausfinden, wie zitierfähig deine Inhalte wirklich sind."
   }
 }

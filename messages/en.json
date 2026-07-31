@@ -291,5 +291,23 @@
         "body": "Questions? Reach us at emrahsinekli@gmail.com."
       }
     }
+  },
+  "geo": {
+    "badge": "GEO · Generative Engine Optimization",
+    "title": "Is ChatGPT ignoring your website?",
+    "subtitle": "People now ask AI assistants instead of searching. If your posts are not written to be quoted, you disappear from those answers. Auto RepAI scores every post for AI citability — and repairs the gaps.",
+    "problemTitle": "The shift nobody optimized for",
+    "problem": "Google sends you clicks. ChatGPT, Perplexity and Gemini send you nothing unless they quote you. Being ranked is no longer the same as being cited.",
+    "howTitle": "How Auto RepAI fixes it",
+    "s1t": "1. Score every post",
+    "s1d": "A free scan rates each post 0-100 for AI citability: quotable opening, FAQ, schema, structure, citable facts.",
+    "s2t": "2. Repair the gaps",
+    "s2d": "Pro rewrites the opening into a direct answer, adds an FAQ section and injects FAQPage schema — the parts AI answers actually quote.",
+    "s3t": "3. Stay repaired",
+    "s3d": "Autopilot re-scans on a schedule and fixes your weakest posts automatically, then emails you a weekly report.",
+    "llmsTitle": "Plus: one-click llms.txt",
+    "llms": "llms.txt is the robots.txt of the AI era — it tells AI crawlers what your site is about and which pages matter. Auto RepAI generates and publishes it for free.",
+    "ctaTitle": "See your AI visibility score",
+    "ctaText": "Install free, scan your posts, and find out how quotable your content really is."
   }
 }

@@ -291,5 +291,23 @@
         "body": "Sorular? emrahsinekli@gmail.com adresinden bize ulaş."
       }
     }
+  },
+  "geo": {
+    "badge": "GEO · Üretken Arama Optimizasyonu",
+    "title": "ChatGPT sitenizi görmezden mi geliyor?",
+    "subtitle": "İnsanlar artık arama yapmak yerine yapay zekâya soruyor. Yazılarınız alıntılanacak şekilde yazılmadıysa o cevaplarda hiç yoksunuz. Auto RepAI her yazıyı alıntılanabilirlik için puanlar ve eksikleri onarır.",
+    "problemTitle": "Kimsenin optimize etmediği değişim",
+    "problem": "Google size tık gönderir. ChatGPT, Perplexity ve Gemini ise sizi alıntılamadıkça hiçbir şey göndermez. Sıralamada olmak artık anılmakla aynı şey değil.",
+    "howTitle": "Auto RepAI bunu nasıl çözüyor",
+    "s1t": "1. Her yazıyı puanla",
+    "s1d": "Ücretsiz tarama her yazıyı 0-100 arası puanlar: alıntılanabilir giriş, SSS, şema, yapı, somut veriler.",
+    "s2t": "2. Eksikleri onar",
+    "s2d": "Pro; girişi direkt cevaba dönüştürür, SSS bölümü ekler ve FAQPage şeması yerleştirir — yani AI cevaplarının gerçekten alıntıladığı kısımları.",
+    "s3t": "3. Onarılmış kal",
+    "s3d": "Otopilot düzenli tarar, en zayıf yazıları otomatik onarır ve size haftalık rapor e-postası gönderir.",
+    "llmsTitle": "Ayrıca: tek tıkla llms.txt",
+    "llms": "llms.txt, yapay zekâ çağının robots.txt'idir — AI tarayıcılarına sitenizin ne hakkında olduğunu ve hangi sayfaların önemli olduğunu söyler. Auto RepAI bunu ücretsiz üretir ve yayınlar.",
+    "ctaTitle": "AI görünürlük puanınızı görün",
+    "ctaText": "Ücretsiz kurun, yazılarınızı tarayın ve içeriğinizin gerçekte ne kadar alıntılanabilir olduğunu öğrenin."
   }
 }

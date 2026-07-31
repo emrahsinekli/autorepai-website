@@ -291,5 +291,23 @@
         "body": "有疑问？请通过 emrahsinekli@gmail.com 联系我们。"
       }
     }
+  },
+  "geo": {
+    "badge": "GEO · 生成式搜索优化",
+    "title": "ChatGPT 忽略了你的网站吗？",
+    "subtitle": "人们现在向 AI 提问而不是搜索。如果你的文章不是为被引用而写，你就从这些答案中消失了。Auto RepAI 为每篇文章评分并修复不足。",
+    "problemTitle": "无人优化的转变",
+    "problem": "Google 带来点击。ChatGPT、Perplexity 和 Gemini 只有引用你才会带来流量。有排名不等于被引用。",
+    "howTitle": "Auto RepAI 如何解决",
+    "s1t": "1. 为每篇文章评分",
+    "s1d": "免费扫描给出 0-100 分：可引用的开头、FAQ、结构化数据、结构、可引用的事实。",
+    "s2t": "2. 修复不足",
+    "s2d": "Pro 将开头改写为直接答案，添加 FAQ 部分并注入 FAQPage 结构化数据——正是 AI 答案会引用的部分。",
+    "s3t": "3. 保持修复状态",
+    "s3d": "自动驾驶按计划重新扫描，自动修复最弱的文章，并每周发送报告邮件。",
+    "llmsTitle": "另外：一键生成 llms.txt",
+    "llms": "llms.txt 是 AI 时代的 robots.txt——告诉 AI 爬虫你的网站是关于什么的。Auto RepAI 免费生成并发布。",
+    "ctaTitle": "查看你的 AI 可见性评分",
+    "ctaText": "免费安装，扫描文章，看看你的内容到底有多容易被引用。"
   }
 }
