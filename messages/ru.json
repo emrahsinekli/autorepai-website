@@ -2,8 +2,8 @@
   "meta": {
     "siteName": "Auto RepAI",
     "tagline": "AI-генератор контента для WordPress",
-    "description": "Auto RepAI — это универсальный AI-генератор контента для WordPress. Создавайте статьи и изображения, расшифровывайте видео с YouTube, аудио и многое другое с помощью OpenAI, Claude, Gemini и Cohere.",
-    "keywords": "AI плагин WordPress, плагин искусственный интеллект WordPress, AI генератор контента WordPress, ChatGPT плагин WordPress, Claude WordPress, Gemini WordPress, AI автор блога, YouTube в статью конвертер, AI генератор изображений WordPress, DALL-E WordPress, AI чатбот WordPress, SEO анализатор WordPress, бесплатный AI плагин, автоматическое написание статей AI, подкаст в блог AI, внутренняя перелинковка AI, OpenAI плагин WordPress, автоматизация контента WordPress, нейросеть для WordPress, AI копирайтер, генератор статей нейросеть, транскрибация аудио в текст AI, ответы на комментарии AI, Cohere WordPress, Stable Diffusion WordPress"
+    "description": "Создавайте статьи и ИИ-изображения, восстанавливайте старый контент и повышайте видимость в ChatGPT и Google — всё в панели WordPress, с вашими собственными API-ключами.",
+    "keywords": "AI плагин WordPress, плагин искусственный интеллект WordPress, AI генератор контента WordPress, ChatGPT плагин WordPress, Claude WordPress, Gemini WordPress, AI автор блога, YouTube в статью конвертер, AI генератор изображений WordPress, DALL-E WordPress, AI чатбот WordPress, SEO анализатор WordPress, бесплатный AI плагин, автоматическое написание статей AI, подкаст в блог AI, внутренняя перелинковка AI, OpenAI плагин WordPress, автоматизация контента WordPress, нейросеть для WordPress, AI копирайтер, генератор статей нейросеть, транскрибация аудио в текст AI, ответы на комментарии AI, Stable Diffusion WordPress"
   },
   "nav": {
     "home": "Главная",
@@ -17,10 +17,10 @@
     "language": "Язык"
   },
   "hero": {
-    "badge": "Плагин WordPress · v1.2.6",
+    "badge": "Плагин WordPress · v2.1",
     "title": "Превратите WordPress в",
     "titleAccent": "AI-студию контента",
-    "subtitle": "Создавайте статьи, AI-изображения, расшифровывайте видео, стройте чат-ботов и автоматически отвечайте на комментарии — всё прямо в панели WordPress. На базе OpenAI, Claude, Gemini и Cohere.",
+    "subtitle": "Создавайте статьи и ИИ-изображения, восстанавливайте старый контент и повышайте видимость в ChatGPT и Google — всё в панели WordPress, с вашими собственными API-ключами.",
     "ctaPrimary": "Установить бесплатно",
     "ctaSecondary": "Смотреть возможности",
     "trustBadge": "Нам доверяют авторы контента по всему миру",
@@ -39,7 +39,7 @@
     "subtitle": "18 мощных AI-инструментов в одном плагине для WordPress",
     "contentGen": {
       "title": "Генератор контента",
-      "desc": "Создавайте полноценные SEO-оптимизированные статьи по любой теме с помощью OpenAI, Claude, Gemini или Cohere."
+      "desc": "Создавайте полноценные SEO-оптимизированные статьи по любой теме с помощью OpenAI, Claude, Gemini или DeepSeek."
     },
     "autoRepair": {
       "title": "Автоисправление",
@@ -47,7 +47,7 @@
     },
     "imageGen": {
       "title": "AI-генератор изображений",
-      "desc": "Создавайте главные изображения с помощью DALL·E 3, Stable Diffusion, Flux, Leonardo AI и DeepAI, не покидая WordPress."
+      "desc": "Создавайте главные изображения с помощью GPT Image, Stable Diffusion, Flux, Leonardo AI, не покидая WordPress."
     },
     "youtube": {
       "title": "YouTube в блог",
@@ -57,9 +57,9 @@
       "title": "Аудио в блог",
       "desc": "Загружайте любые аудиофайлы или подкасты и превращайте их в отшлифованную, готовую к публикации запись WordPress с помощью AI-расшифровки."
     },
-    "chatbot": {
-      "title": "AI-чатбот",
-      "desc": "Встраивайте на сайт чат-бота на базе AI с собственной базой знаний, сбором заявок и системой тикетов."
+    "aiVisibility": {
+      "title": "ИИ-видимость (GEO)",
+      "desc": "Оцените каждую запись по цитируемости в ChatGPT, Perplexity и Gemini и устраните пробелы: прямые ответы, FAQ и schema."
     },
     "commentReplier": {
       "title": "AI-ответчик на комментарии",
@@ -91,7 +91,7 @@
     },
     "leads": {
       "title": "Управление лидами",
-      "desc": "Собирайте, отмечайте и обрабатывайте лиды, полученные чат-ботом, непосредственно в WordPress."
+      "desc": "Собирайте, помечайте и обрабатывайте полученные лиды прямо в WordPress."
     },
     "brand": {
       "title": "Мониторинг бренда",
@@ -124,7 +124,8 @@
   },
   "providers": {
     "title": "Работает со всеми ведущими AI-провайдерами",
-    "subtitle": "Используйте свой собственный API-ключ. Мы не храним и не проксируем ваши данные."
+    "subtitle": "Используйте свой собственный API-ключ. Мы не храним и не проксируем ваши данные.",
+    "seoCompat": "Дружит с вашим SEO-стеком"
   },
   "pricing": {
     "title": "Простые тарифы",
@@ -137,11 +138,14 @@
       "cta": "Установить сейчас",
       "features": [
         "Генератор контента (GPT-4o)",
-        "AI-генератор изображений (DALL-E 3)",
+        "AI-генератор изображений (GPT Image)",
         "Автоматическое исправление существующего контента",
         "Быстрое AI-редактирование в редакторе",
         "Без месячных лимитов использования",
         "Используйте свой собственный API-ключ OpenAI",
+        "Оценка ИИ-видимости (GEO) + генератор llms.txt",
+        "Сканер контента WooCommerce",
+        "Интеграция с Yoast SEO и Rank Math",
         "Поддержка сообщества"
       ]
     },
@@ -158,16 +162,18 @@
       "badge": "Самый популярный",
       "features": [
         "Всё, что входит в Free, и дополнительно:",
+        "ИИ-восстановление видимости и Автопилот (GEO)",
+        "ИИ-копирайтер WooCommerce (массовые описания)",
         "YouTube в блог и Аудио в блог",
-        "AI-чатбот со сбором лидов",
         "Студия рабочих процессов и Мультиисточниковый генератор",
         "AI-ответчик на комментарии и Инструмент внутренних ссылок",
         "AI-блокнот и SEO-анализатор",
         "Исследование Reddit и Мониторинг бренда",
         "Панель управления лидами",
-        "Anthropic Claude, Google Gemini, Cohere",
-        "Stability AI, Replicate, Leonardo AI, DeepAI",
+        "Anthropic Claude, Google Gemini, OpenRouter, DeepSeek",
+        "Stability AI, Replicate, Leonardo AI",
         "Все модели OpenAI (GPT-4, o-series и др.)",
+        "SEO-заголовки + AIOSEO и The SEO Framework",
         "Приоритетная поддержка по email"
       ]
     },
@@ -237,7 +243,7 @@
       },
       "thirdParty": {
         "title": "Сторонние AI-сервисы",
-        "body": "Когда вы запускаете AI-действие, Плагин отправляет ваш запрос напрямую выбранному AI-провайдеру (OpenAI, Anthropic, Google, Cohere, Stability, Replicate, Leonardo AI, DeepAI, Bing, YouTube, Twitter/X или Reddit), используя предоставленный вами API-ключ. У каждого провайдера своя политика конфиденциальности. Полный список с прямыми ссылками опубликован в readme плагина."
+        "body": "Когда вы запускаете AI-действие, Плагин отправляет ваш запрос напрямую выбранному AI-провайдеру (OpenAI, Anthropic, Google, DeepSeek, Stability, Replicate, Leonardo AI, Bing, YouTube, Twitter/X или Reddit), используя предоставленный вами API-ключ. У каждого провайдера своя политика конфиденциальности. Полный список с прямыми ссылками опубликован в readme плагина."
       },
       "apiKeys": {
         "title": "Ваши API-ключи",

@@ -2,8 +2,8 @@
   "meta": {
     "siteName": "Auto RepAI",
     "tagline": "面向 WordPress 的 AI 内容生成器",
-    "description": "Auto RepAI 是面向 WordPress 的一体化 AI 内容生成器。使用 OpenAI、Claude、Gemini 和 Cohere 生成博客文章、图像，转录 YouTube 视频和音频等。",
-    "keywords": "WordPress AI 插件, AI 内容生成器 WordPress, 人工智能 WordPress 插件, ChatGPT WordPress 插件, Claude WordPress, Gemini WordPress, AI 博客写作工具, YouTube 转博客文章, AI 图像生成 WordPress, DALL-E WordPress, AI 聊天机器人 WordPress, SEO 分析工具 WordPress, 免费 AI 插件, 自动写文章 AI, 播客转博客 AI, 内链优化 AI, OpenAI WordPress 插件, 内容自动化 WordPress, AI 写作助手, AI 文章生成, AI 文案工具, 音频转文字 AI, AI 自动回复评论, Cohere WordPress, Stable Diffusion WordPress"
+    "description": "生成博客文章和 AI 图片，修复旧内容，并提升您在 ChatGPT 和 Google 中的可见性——全部在 WordPress 后台完成，使用您自己的 API 密钥。",
+    "keywords": "WordPress AI 插件, AI 内容生成器 WordPress, 人工智能 WordPress 插件, ChatGPT WordPress 插件, Claude WordPress, Gemini WordPress, AI 博客写作工具, YouTube 转博客文章, AI 图像生成 WordPress, DALL-E WordPress, AI 聊天机器人 WordPress, SEO 分析工具 WordPress, 免费 AI 插件, 自动写文章 AI, 播客转博客 AI, 内链优化 AI, OpenAI WordPress 插件, 内容自动化 WordPress, AI 写作助手, AI 文章生成, AI 文案工具, 音频转文字 AI, AI 自动回复评论, Stable Diffusion WordPress"
   },
   "nav": {
     "home": "首页",
@@ -17,10 +17,10 @@
     "language": "语言"
   },
   "hero": {
-    "badge": "WordPress 插件 · v1.2.6",
+    "badge": "WordPress 插件 · v2.1",
     "title": "将 WordPress 打造成",
     "titleAccent": "AI 内容工作室",
-    "subtitle": "在 WordPress 后台即可生成博客文章、AI 图像、转录视频、构建聊天机器人并自动回复评论——全部由 OpenAI、Claude、Gemini 和 Cohere 驱动。",
+    "subtitle": "生成博客文章和 AI 图片，修复旧内容，并提升您在 ChatGPT 和 Google 中的可见性——全部在 WordPress 后台完成，使用您自己的 API 密钥。",
     "ctaPrimary": "免费安装",
     "ctaSecondary": "查看功能",
     "trustBadge": "受到全球内容创作者的信赖",
@@ -39,7 +39,7 @@
     "subtitle": "18 款强大的 AI 工具，集成于一个 WordPress 插件中",
     "contentGen": {
       "title": "内容生成器",
-      "desc": "使用 OpenAI、Claude、Gemini 或 Cohere，从任意主题生成完整且经过 SEO 优化的博客文章。"
+      "desc": "使用 OpenAI、Claude、Gemini 或 DeepSeek，从任意主题生成完整且经过 SEO 优化的博客文章。"
     },
     "autoRepair": {
       "title": "自动修复",
@@ -47,7 +47,7 @@
     },
     "imageGen": {
       "title": "AI 图像生成器",
-      "desc": "无需离开 WordPress，即可使用 DALL·E 3、Stable Diffusion、Flux、Leonardo AI 和 DeepAI 创建特色图像。"
+      "desc": "无需离开 WordPress，即可使用 GPT Image、Stable Diffusion、Flux、Leonardo AI 和 创建特色图像。"
     },
     "youtube": {
       "title": "YouTube 转博客",
@@ -57,9 +57,9 @@
       "title": "音频转博客",
       "desc": "上传任意音频文件或播客，借助 AI 转录将其转换为可直接发布的精致 WordPress 文章。"
     },
-    "chatbot": {
-      "title": "AI 聊天机器人",
-      "desc": "在网站上嵌入由 AI 驱动的聊天机器人，配备专属知识库、线索捕获和工单系统。"
+    "aiVisibility": {
+      "title": "AI 可见性（GEO）",
+      "desc": "为每篇文章评估在 ChatGPT、Perplexity 和 Gemini 中被引用的可能性，并用直接答案、FAQ 和结构化数据修复不足。"
     },
     "commentReplier": {
       "title": "AI 评论回复",
@@ -91,7 +91,7 @@
     },
     "leads": {
       "title": "线索管理",
-      "desc": "直接在 WordPress 中收集、标记并跟进聊天机器人捕获的线索。"
+      "desc": "直接在 WordPress 中收集、标记并跟进您获取的潜在客户。"
     },
     "brand": {
       "title": "品牌监测",
@@ -124,7 +124,8 @@
   },
   "providers": {
     "title": "兼容所有主流 AI 提供商",
-    "subtitle": "使用您自己的 API 密钥。我们绝不存储或代理您的数据。"
+    "subtitle": "使用您自己的 API 密钥。我们绝不存储或代理您的数据。",
+    "seoCompat": "与您的 SEO 插件无缝协作"
   },
   "pricing": {
     "title": "简明定价",
@@ -137,11 +138,14 @@
       "cta": "立即安装",
       "features": [
         "内容生成器（GPT-4o）",
-        "AI 图像生成器（DALL-E 3）",
+        "AI 图像生成器（GPT Image）",
         "针对现有内容的自动修复",
         "编辑器内的快速 AI 编辑",
         "无月度使用限制",
         "使用您自己的 OpenAI API 密钥",
+        "AI 可见性（GEO）评分 + llms.txt 生成器",
+        "WooCommerce 内容扫描",
+        "Yoast SEO 与 Rank Math 集成",
         "社区支持"
       ]
     },
@@ -158,16 +162,18 @@
       "badge": "最受欢迎",
       "features": [
         "包含 Free 版的全部功能，另加：",
+        "AI 可见性修复与自动驾驶（GEO）",
+        "WooCommerce AI 撰写器（批量产品文案）",
         "YouTube 转博客与音频转博客",
-        "带潜在客户获取的 AI 聊天机器人",
         "工作流工作室与多源生成器",
         "AI 评论回复器与内部链接器",
         "AI 笔记本与 SEO 分析器",
         "Reddit 调研与品牌监测",
         "潜在客户管理面板",
-        "Anthropic Claude、Google Gemini、Cohere",
-        "Stability AI、Replicate、Leonardo AI、DeepAI",
+        "Anthropic Claude、Google Gemini、OpenRouter, DeepSeek",
+        "Stability AI、Replicate、Leonardo AI",
         "所有 OpenAI 模型（GPT-4、o-series 等）",
+        "SEO 标题 + AIOSEO 和 The SEO Framework",
         "优先邮件支持"
       ]
     },
@@ -237,7 +243,7 @@
       },
       "thirdParty": {
         "title": "第三方 AI 服务",
-        "body": "当您触发 AI 操作时，本插件将使用您提供的 API 密钥，将您的提示词直接发送至您所选择的 AI 提供商（OpenAI、Anthropic、Google、Cohere、Stability、Replicate、Leonardo AI、DeepAI、Bing、YouTube、Twitter/X 或 Reddit）。每家提供商都有各自的隐私政策。插件 readme 中公布了包含直接链接的完整列表。"
+        "body": "当您触发 AI 操作时，本插件将使用您提供的 API 密钥，将您的提示词直接发送至您所选择的 AI 提供商（OpenAI、Anthropic、Google、DeepSeek、Stability、Replicate、Leonardo AI、Bing、YouTube、Twitter/X 或 Reddit）。每家提供商都有各自的隐私政策。插件 readme 中公布了包含直接链接的完整列表。"
       },
       "apiKeys": {
         "title": "您的 API 密钥",

@@ -2,8 +2,8 @@
   "meta": {
     "siteName": "Auto RepAI",
     "tagline": "WordPress向けAIコンテンツジェネレーター",
-    "description": "Auto RepAIは、WordPress向けのオールインワンAIコンテンツジェネレーターです。OpenAI、Claude、Gemini、Cohereを活用して、ブログ記事や画像の生成、YouTube動画や音声の文字起こしなどを実現します。",
-    "keywords": "WordPress AIプラグイン, AIコンテンツ生成 WordPress, 人工知能 WordPress プラグイン, ChatGPT WordPress プラグイン, Claude WordPress, Gemini WordPress, AIブログ自動生成, YouTube ブログ 変換, AI画像生成 WordPress, DALL-E WordPress, AIチャットボット WordPress, SEO分析ツール WordPress, 無料 AI プラグイン, 記事自動作成 AI, ポッドキャスト ブログ 変換 AI, 内部リンク AI, OpenAI WordPress プラグイン, コンテンツ自動化 WordPress, AIライター ツール, ブログ記事 AI 作成, AI文章生成, 音声 文字起こし AI, コメント自動返信 AI, Cohere WordPress, Stable Diffusion WordPress"
+    "description": "ブログ記事とAI画像を生成し、古いコンテンツを修復し、ChatGPTとGoogleでの可視性を高めましょう — すべてWordPressダッシュボード内で、ご自身のAPIキーで。",
+    "keywords": "WordPress AIプラグイン, AIコンテンツ生成 WordPress, 人工知能 WordPress プラグイン, ChatGPT WordPress プラグイン, Claude WordPress, Gemini WordPress, AIブログ自動生成, YouTube ブログ 変換, AI画像生成 WordPress, DALL-E WordPress, AIチャットボット WordPress, SEO分析ツール WordPress, 無料 AI プラグイン, 記事自動作成 AI, ポッドキャスト ブログ 変換 AI, 内部リンク AI, OpenAI WordPress プラグイン, コンテンツ自動化 WordPress, AIライター ツール, ブログ記事 AI 作成, AI文章生成, 音声 文字起こし AI, コメント自動返信 AI, Stable Diffusion WordPress"
   },
   "nav": {
     "home": "ホーム",
@@ -17,10 +17,10 @@
     "language": "言語"
   },
   "hero": {
-    "badge": "WordPressプラグイン · v1.2.6",
+    "badge": "WordPressプラグイン · v2.1",
     "title": "WordPressを次世代の",
     "titleAccent": "AIコンテンツスタジオへ",
-    "subtitle": "ブログ記事やAI画像の生成、動画の文字起こし、チャットボットの構築、コメントへの自動返信まで、すべてWordPress管理画面内で完結。OpenAI、Claude、Gemini、Cohereが原動力です。",
+    "subtitle": "ブログ記事とAI画像を生成し、古いコンテンツを修復し、ChatGPTとGoogleでの可視性を高めましょう — すべてWordPressダッシュボード内で、ご自身のAPIキーで。",
     "ctaPrimary": "無料でインストール",
     "ctaSecondary": "機能を見る",
     "trustBadge": "世界中のコンテンツクリエイターに信頼されています",
@@ -39,7 +39,7 @@
     "subtitle": "18種類の強力なAI駆動ツールを1つのWordPressプラグインに集約",
     "contentGen": {
       "title": "コンテンツジェネレーター",
-      "desc": "OpenAI、Claude、Gemini、Cohereを使って、任意のトピックからSEO最適化された本格的なブログ記事を生成します。"
+      "desc": "OpenAI、Claude、Gemini、DeepSeekを使って、任意のトピックからSEO最適化された本格的なブログ記事を生成します。"
     },
     "autoRepair": {
       "title": "自動修復",
@@ -47,7 +47,7 @@
     },
     "imageGen": {
       "title": "AI画像ジェネレーター",
-      "desc": "DALL·E 3、Stable Diffusion、Flux、Leonardo AI、DeepAIを使って、WordPressを離れることなくアイキャッチ画像を作成できます。"
+      "desc": "GPT Image、Stable Diffusion、Flux、Leonardo AIを使って、WordPressを離れることなくアイキャッチ画像を作成できます。"
     },
     "youtube": {
       "title": "YouTubeからブログへ",
@@ -57,9 +57,9 @@
       "title": "音声からブログへ",
       "desc": "任意の音声ファイルやポッドキャストをアップロードし、AI文字起こしで洗練された公開可能なWordPress投稿に変換します。"
     },
-    "chatbot": {
-      "title": "AIチャットボット",
-      "desc": "独自のナレッジベース、リード獲得、チケットシステムを備えたAI搭載チャットボットをサイトに埋め込めます。"
+    "aiVisibility": {
+      "title": "AI可視性（GEO）",
+      "desc": "各記事のChatGPT・Perplexity・Geminiでの引用されやすさをスコア化し、直接回答・FAQ・スキーマで不足を修復します。"
     },
     "commentReplier": {
       "title": "AIコメント返信ツール",
@@ -91,7 +91,7 @@
     },
     "leads": {
       "title": "リード管理",
-      "desc": "チャットボットで獲得したリードをWordPressから直接収集、タグ付け、フォローアップできます。"
+      "desc": "獲得したリードをWordPress内で直接収集・タグ付け・フォローアップできます。"
     },
     "brand": {
       "title": "ブランドモニター",
@@ -124,7 +124,8 @@
   },
   "providers": {
     "title": "すべての主要AIプロバイダーに対応",
-    "subtitle": "ご自身のAPIキーをお使いください。データの保存やプロキシは一切行いません。"
+    "subtitle": "ご自身のAPIキーをお使いください。データの保存やプロキシは一切行いません。",
+    "seoCompat": "お使いのSEOプラグインと連携"
   },
   "pricing": {
     "title": "シンプルな料金体系",
@@ -137,11 +138,14 @@
       "cta": "今すぐインストール",
       "features": [
         "コンテンツ生成（GPT-4o）",
-        "AI画像生成（DALL-E 3）",
+        "AI画像生成（GPT Image）",
         "既存コンテンツの自動修正",
         "エディター内でのクイックAI編集",
         "月間の利用制限なし",
         "ご自身のOpenAI APIキーを利用",
+        "AI可視性（GEO）スコア + llms.txt生成",
+        "WooCommerceコンテンツスキャナー",
+        "Yoast SEO・Rank Math連携",
         "コミュニティサポート"
       ]
     },
@@ -158,16 +162,18 @@
       "badge": "最も人気",
       "features": [
         "Freeのすべての機能に加えて：",
+        "AI可視性修復＆オートパイロット（GEO）",
+        "WooCommerce AIライター（商品文を一括生成）",
         "YouTubeからブログ、音声からブログへの変換",
-        "リード獲得機能付きAIチャットボット",
         "ワークフロースタジオとマルチソースジェネレーター",
         "AIコメント返信ツールと内部リンクツール",
         "AIノートブックとSEOアナライザー",
         "Redditリサーチとブランドモニター",
         "リード管理ダッシュボード",
-        "Anthropic Claude、Google Gemini、Cohere",
-        "Stability AI、Replicate、Leonardo AI、DeepAI",
+        "Anthropic Claude、Google Gemini、OpenRouter, DeepSeek",
+        "Stability AI、Replicate、Leonardo AI",
         "すべてのOpenAIモデル（GPT-4、o-seriesなど）",
+        "SEOタイトル + AIOSEO・The SEO Framework",
         "優先メールサポート"
       ]
     },
@@ -237,7 +243,7 @@
       },
       "thirdParty": {
         "title": "サードパーティAIサービス",
-        "body": "AIアクションを実行すると、本プラグインはお客様が提供したAPIキーを使用して、選択したAIプロバイダー（OpenAI、Anthropic、Google、Cohere、Stability、Replicate、Leonardo AI、DeepAI、Bing、YouTube、Twitter/X、Reddit）にプロンプトを直接送信します。各プロバイダーには独自のプライバシーポリシーがあります。直接リンク付きの完全なリストはプラグインのreadmeに掲載されています。"
+        "body": "AIアクションを実行すると、本プラグインはお客様が提供したAPIキーを使用して、選択したAIプロバイダー（OpenAI、Anthropic、Google、DeepSeek、Stability、Replicate、Leonardo AI、Bing、YouTube、Twitter/X、Reddit）にプロンプトを直接送信します。各プロバイダーには独自のプライバシーポリシーがあります。直接リンク付きの完全なリストはプラグインのreadmeに掲載されています。"
       },
       "apiKeys": {
         "title": "お客様のAPIキー",

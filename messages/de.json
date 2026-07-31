@@ -2,8 +2,8 @@
   "meta": {
     "siteName": "Auto RepAI",
     "tagline": "KI-Content-Generator für WordPress",
-    "description": "Auto RepAI ist der All-in-One-KI-Content-Generator für WordPress. Erstelle Blogbeiträge, Bilder, transkribiere YouTube-Videos, Audio und vieles mehr mit OpenAI, Claude, Gemini und Cohere.",
-    "keywords": "WordPress KI Plugin, KI Content Generator WordPress, künstliche Intelligenz WordPress Plugin, ChatGPT WordPress Plugin, Claude WordPress, Gemini WordPress, KI Blog Schreiber, YouTube zu Blog Konverter, KI Bildgenerator WordPress, DALL-E WordPress, KI Chatbot WordPress, SEO Analyzer WordPress, kostenloses KI Plugin, automatische Artikel Erstellung, Podcast zu Blog KI, interne Verlinkung KI, OpenAI WordPress Plugin, Content Automatisierung WordPress, KI Texter WordPress, Blogartikel Generator KI, KI Schreibtool, Audio Transkription Text, Kommentar Antwort KI, Cohere WordPress, Stable Diffusion WordPress"
+    "description": "Erstelle Blogbeiträge und KI-Bilder, repariere alte Inhalte und steigere deine Sichtbarkeit in ChatGPT und Google — alles im WordPress-Dashboard, mit deinen eigenen API-Schlüsseln.",
+    "keywords": "WordPress KI Plugin, KI Content Generator WordPress, künstliche Intelligenz WordPress Plugin, ChatGPT WordPress Plugin, Claude WordPress, Gemini WordPress, KI Blog Schreiber, YouTube zu Blog Konverter, KI Bildgenerator WordPress, DALL-E WordPress, KI Chatbot WordPress, SEO Analyzer WordPress, kostenloses KI Plugin, automatische Artikel Erstellung, Podcast zu Blog KI, interne Verlinkung KI, OpenAI WordPress Plugin, Content Automatisierung WordPress, KI Texter WordPress, Blogartikel Generator KI, KI Schreibtool, Audio Transkription Text, Kommentar Antwort KI, Stable Diffusion WordPress"
   },
   "nav": {
     "home": "Startseite",
@@ -17,10 +17,10 @@
     "language": "Sprache"
   },
   "hero": {
-    "badge": "WordPress-Plugin · v1.2.6",
+    "badge": "WordPress-Plugin · v2.1",
     "title": "Verwandle WordPress in ein",
     "titleAccent": "KI-Content-Studio",
-    "subtitle": "Erstelle Blogbeiträge, KI-Bilder, transkribiere Videos, baue Chatbots und beantworte Kommentare automatisch – alles direkt in deinem WordPress-Dashboard. Unterstützt von OpenAI, Claude, Gemini und Cohere.",
+    "subtitle": "Erstelle Blogbeiträge und KI-Bilder, repariere alte Inhalte und steigere deine Sichtbarkeit in ChatGPT und Google — alles im WordPress-Dashboard, mit deinen eigenen API-Schlüsseln.",
     "ctaPrimary": "Kostenlos installieren",
     "ctaSecondary": "Funktionen ansehen",
     "trustBadge": "Von Content-Erstellern weltweit geschätzt",
@@ -39,7 +39,7 @@
     "subtitle": "18 leistungsstarke KI-Tools in einem einzigen WordPress-Plugin",
     "contentGen": {
       "title": "Content-Generator",
-      "desc": "Erstelle vollständige, SEO-optimierte Blogbeiträge zu jedem Thema mit OpenAI, Claude, Gemini oder Cohere."
+      "desc": "Erstelle vollständige, SEO-optimierte Blogbeiträge zu jedem Thema mit OpenAI, Claude, Gemini oder DeepSeek."
     },
     "autoRepair": {
       "title": "Auto-Reparatur",
@@ -47,7 +47,7 @@
     },
     "imageGen": {
       "title": "KI-Bildgenerator",
-      "desc": "Erstelle Beitragsbilder mit DALL·E 3, Stable Diffusion, Flux, Leonardo AI und DeepAI, ohne WordPress zu verlassen."
+      "desc": "Erstelle Beitragsbilder mit GPT Image, Stable Diffusion, Flux, Leonardo AI und, ohne WordPress zu verlassen."
     },
     "youtube": {
       "title": "YouTube zu Blog",
@@ -57,9 +57,9 @@
       "title": "Audio zu Blog",
       "desc": "Lade eine beliebige Audiodatei oder einen Podcast hoch und verwandle sie per KI-Transkription in einen veröffentlichungsreifen WordPress-Beitrag."
     },
-    "chatbot": {
-      "title": "KI-Chatbot",
-      "desc": "Binde einen KI-gestützten Chatbot mit eigener Wissensdatenbank, Lead-Erfassung und Ticketsystem auf deiner Website ein."
+    "aiVisibility": {
+      "title": "KI-Sichtbarkeit (GEO)",
+      "desc": "Bewerte jeden Beitrag auf Zitierfähigkeit in ChatGPT, Perplexity und Gemini — und repariere Lücken mit Direktantworten, FAQ und Schema."
     },
     "commentReplier": {
       "title": "KI-Kommentarantwort",
@@ -91,7 +91,7 @@
     },
     "leads": {
       "title": "Lead-Verwaltung",
-      "desc": "Erfasse, kennzeichne und verfolge Leads, die dein Chatbot gesammelt hat – direkt aus WordPress."
+      "desc": "Erfasse, markiere und verfolge deine gesammelten Leads direkt in WordPress."
     },
     "brand": {
       "title": "Brand-Monitor",
@@ -124,7 +124,8 @@
   },
   "providers": {
     "title": "Funktioniert mit allen großen KI-Anbietern",
-    "subtitle": "Nutze deinen eigenen API-Schlüssel. Wir speichern deine Daten nie und leiten sie nicht weiter."
+    "subtitle": "Nutze deinen eigenen API-Schlüssel. Wir speichern deine Daten nie und leiten sie nicht weiter.",
+    "seoCompat": "Arbeitet nahtlos mit deinem SEO-Stack"
   },
   "pricing": {
     "title": "Einfache Preise",
@@ -137,11 +138,14 @@
       "cta": "Jetzt installieren",
       "features": [
         "Content-Generator (GPT-4o)",
-        "KI-Bildgenerator (DALL-E 3)",
+        "KI-Bildgenerator (GPT Image)",
         "Automatische Reparatur für vorhandene Inhalte",
         "Schnelle KI-Bearbeitung im Editor",
         "Keine monatlichen Nutzungslimits",
         "Eigenen OpenAI-API-Schlüssel verwenden",
+        "KI-Sichtbarkeits-Score (GEO) + llms.txt-Generator",
+        "WooCommerce-Inhaltsscanner",
+        "Yoast-SEO- & Rank-Math-Integration",
         "Community-Support"
       ]
     },
@@ -158,16 +162,18 @@
       "badge": "Am beliebtesten",
       "features": [
         "Alles aus Free, dazu:",
+        "KI-Sichtbarkeits-Reparatur & Autopilot (GEO)",
+        "WooCommerce-KI-Texter (Produkttexte in Serie)",
         "YouTube zu Blog und Audio zu Blog",
-        "KI-Chatbot mit Lead-Erfassung",
         "Workflow-Studio und Multi-Quellen-Generator",
         "KI-Kommentar-Antworter und Interner Verlinker",
         "KI-Notizbuch und SEO-Analyzer",
         "Reddit-Recherche und Markenüberwachung",
         "Lead-Management-Dashboard",
-        "Anthropic Claude, Google Gemini, Cohere",
-        "Stability AI, Replicate, Leonardo AI, DeepAI",
+        "Anthropic Claude, Google Gemini, OpenRouter, DeepSeek",
+        "Stability AI, Replicate, Leonardo AI",
         "Alle OpenAI-Modelle (GPT-4, o-series usw.)",
+        "SEO-Titel + AIOSEO & The SEO Framework",
         "Vorrangiger E-Mail-Support"
       ]
     },
@@ -237,7 +243,7 @@
       },
       "thirdParty": {
         "title": "KI-Dienste von Drittanbietern",
-        "body": "Wenn du eine KI-Aktion auslöst, sendet das Plugin deine Anfrage direkt an den ausgewählten KI-Anbieter (OpenAI, Anthropic, Google, Cohere, Stability, Replicate, Leonardo AI, DeepAI, Bing, YouTube, Twitter/X oder Reddit) mit dem von dir bereitgestellten API-Schlüssel. Jeder Anbieter hat seine eigene Datenschutzerklärung. Eine vollständige Liste mit direkten Links findest du im Readme des Plugins."
+        "body": "Wenn du eine KI-Aktion auslöst, sendet das Plugin deine Anfrage direkt an den ausgewählten KI-Anbieter (OpenAI, Anthropic, Google, DeepSeek, Stability, Replicate, Leonardo AI, Bing, YouTube, Twitter/X oder Reddit) mit dem von dir bereitgestellten API-Schlüssel. Jeder Anbieter hat seine eigene Datenschutzerklärung. Eine vollständige Liste mit direkten Links findest du im Readme des Plugins."
       },
       "apiKeys": {
         "title": "Deine API-Schlüssel",

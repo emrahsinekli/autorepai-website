@@ -8,7 +8,7 @@ import {
   Image as ImageIcon,
   Youtube,
   Mic,
-  MessageCircle,
+  Eye,
   Reply,
   Link as LinkIcon,
   BookOpen,
@@ -29,7 +29,7 @@ const FEATURE_ICONS = {
   imageGen: ImageIcon,
   youtube: Youtube,
   audio: Mic,
-  chatbot: MessageCircle,
+  aiVisibility: Eye,
   commentReplier: Reply,
   internalLinker: LinkIcon,
   notebook: BookOpen,
@@ -254,11 +254,11 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               "OpenAI",
               "Anthropic",
               "Google",
-              "Cohere",
+              "OpenRouter",
+              "DeepSeek",
               "Stability",
               "Replicate",
-              "Leonardo",
-              "DeepAI"
+              "Leonardo"
             ].map((name) => (
               <div
                 key={name}
@@ -266,6 +266,20 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               >
                 {name}
               </div>
+            ))}
+          </div>
+
+          <p className="mt-12 text-sm font-semibold uppercase tracking-wider text-ink-400">
+            {tProviders("seoCompat")}
+          </p>
+          <div className="mt-4 flex flex-wrap justify-center gap-3">
+            {["Yoast SEO", "Rank Math", "All in One SEO", "The SEO Framework", "WooCommerce"].map((name) => (
+              <span
+                key={name}
+                className="px-4 py-2 rounded-full bg-white border border-ink-200 text-sm font-semibold text-ink-700"
+              >
+                {name}
+              </span>
             ))}
           </div>
         </div>

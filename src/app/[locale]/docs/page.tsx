@@ -46,6 +46,25 @@ const FAQ = [
   }
 ];
 
+const MODULE_KEYS = [
+  "contentGen",
+  "autoRepair",
+  "imageGen",
+  "aiVisibility",
+  "quickEdit",
+  "youtube",
+  "audio",
+  "commentReplier",
+  "internalLinker",
+  "notebook",
+  "reddit",
+  "multiSource",
+  "workflow",
+  "seo",
+  "leads",
+  "brand"
+] as const;
+
 export default async function DocsPage({
   params
 }: {
@@ -54,6 +73,7 @@ export default async function DocsPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("docs");
+  const tFeatures = await getTranslations("features");
 
   const sections = [
     {
@@ -164,6 +184,14 @@ export default async function DocsPage({
               {t("modules.title")}
             </h2>
             <p className="mt-3 text-ink-600 leading-relaxed">{t("modules.body")}</p>
+            <div className="mt-6 grid sm:grid-cols-2 gap-4">
+              {MODULE_KEYS.map((key) => (
+                <div key={key} className="rounded-2xl border border-ink-100 bg-white p-5 hover:border-brand-300 transition">
+                  <h3 className="font-display font-bold">{tFeatures(`${key}.title` as any)}</h3>
+                  <p className="mt-1.5 text-sm text-ink-600 leading-relaxed">{tFeatures(`${key}.desc` as any)}</p>
+                </div>
+              ))}
+            </div>
           </div>
 
           {/* FAQ */}

@@ -2,8 +2,8 @@
   "meta": {
     "siteName": "Auto RepAI",
     "tagline": "WordPress için AI İçerik Üretici",
-    "description": "Auto RepAI, WordPress için hepsi bir arada yapay zekâ içerik üreticidir. OpenAI, Claude, Gemini ve Cohere ile blog yazıları, görseller üretin, YouTube videolarını ve sesleri yazıya dökün.",
-    "keywords": "WordPress AI eklentisi, yapay zeka içerik üretici, ChatGPT WordPress eklentisi, Claude WordPress, Gemini WordPress eklentisi, Cohere WordPress, AI blog yazar, otomatik blog yazı üretici, YouTube blog çevirici, ses yazı, podcast blog, AI görsel üretici WordPress, DALL-E WordPress, Stable Diffusion WordPress, AI chatbot WordPress, SEO analiz eklentisi, içerik onarıcı, AI iç bağlantı aracı, AI yorum yanıtlayıcı, WordPress otomasyon AI, OpenAI eklentisi, çoklu kaynak içerik üretici, iş akışı otomasyonu WordPress, yapay zeka içerik aracı, ücretsiz AI eklentisi WordPress, yapay zeka blog yazarı"
+    "description": "Blog yazıları ve AI görselleri üretin, eski içeriği onarın, ChatGPT ve Google'daki görünürlüğünüzü artırın — hepsi WordPress panelinizde, kendi API anahtarlarınızla.",
+    "keywords": "WordPress AI eklentisi, yapay zeka içerik üretici, ChatGPT WordPress eklentisi, Claude WordPress, Gemini WordPress eklentisi, AI blog yazar, otomatik blog yazı üretici, YouTube blog çevirici, ses yazı, podcast blog, AI görsel üretici WordPress, DALL-E WordPress, Stable Diffusion WordPress, AI chatbot WordPress, SEO analiz eklentisi, içerik onarıcı, AI iç bağlantı aracı, AI yorum yanıtlayıcı, WordPress otomasyon AI, OpenAI eklentisi, çoklu kaynak içerik üretici, iş akışı otomasyonu WordPress, yapay zeka içerik aracı, ücretsiz AI eklentisi WordPress, yapay zeka blog yazarı"
   },
   "nav": {
     "home": "Ana Sayfa",
@@ -17,10 +17,10 @@
     "language": "Dil"
   },
   "hero": {
-    "badge": "WordPress Eklentisi · v1.2.6",
+    "badge": "WordPress Eklentisi · v2.1",
     "title": "WordPress'i bir",
     "titleAccent": "AI İçerik Stüdyosuna çevir",
-    "subtitle": "WordPress panelinden çıkmadan blog yazıları, AI görseller üretin, videoları yazıya dökün, chatbot kurun, yorumları otomatik yanıtlayın. OpenAI, Claude, Gemini ve Cohere ile güçlendirilmiştir.",
+    "subtitle": "Blog yazıları ve AI görselleri üretin, eski içeriği onarın, ChatGPT ve Google'daki görünürlüğünüzü artırın — hepsi WordPress panelinizde, kendi API anahtarlarınızla.",
     "ctaPrimary": "Ücretsiz Kur",
     "ctaSecondary": "Özellikleri Gör",
     "trustBadge": "Dünya genelinde içerik üreticileri tarafından tercih ediliyor",
@@ -39,7 +39,7 @@
     "subtitle": "Tek WordPress eklentisinde 18 güçlü AI aracı",
     "contentGen": {
       "title": "İçerik Üretici",
-      "desc": "OpenAI, Claude, Gemini veya Cohere kullanarak herhangi bir konuda tam uzunluktaki SEO uyumlu blog yazıları üret."
+      "desc": "OpenAI, Claude, Gemini veya DeepSeek kullanarak herhangi bir konuda tam uzunluktaki SEO uyumlu blog yazıları üret."
     },
     "autoRepair": {
       "title": "Otomatik Onarım",
@@ -47,7 +47,7 @@
     },
     "imageGen": {
       "title": "AI Görsel Üretici",
-      "desc": "DALL·E 3, Stable Diffusion, Flux, Leonardo AI ve DeepAI ile WordPress içinden çıkmadan öne çıkan görseller oluştur."
+      "desc": "GPT Image, Stable Diffusion, Flux, Leonardo AI ile WordPress içinden çıkmadan öne çıkan görseller oluştur."
     },
     "youtube": {
       "title": "YouTube'dan Blog'a",
@@ -57,9 +57,9 @@
       "title": "Ses'ten Blog'a",
       "desc": "Ses veya podcast dosyalarını yükle, AI transkripsiyon ile yayınlanmaya hazır WordPress yazısına dönüştür."
     },
-    "chatbot": {
-      "title": "AI Chatbot",
-      "desc": "Kendi bilgi tabanın, potansiyel müşteri yakalama ve destek talebi sistemiyle sitenize AI chatbot göm."
+    "aiVisibility": {
+      "title": "AI Görünürlük (GEO)",
+      "desc": "Her yazıyı ChatGPT, Perplexity ve Gemini'de alıntılanabilirlik için puanlayın; eksikleri direkt cevap, SSS ve şema ile onarın."
     },
     "commentReplier": {
       "title": "AI Yorum Yanıtlayıcı",
@@ -91,7 +91,7 @@
     },
     "leads": {
       "title": "Potansiyel Yönetimi",
-      "desc": "Chatbot'unun topladığı potansiyel müşterileri WordPress içinden topla, etiketle ve takip et."
+      "desc": "Topladığınız potansiyel müşterileri doğrudan WordPress içinden toplayın, etiketleyin ve takip edin."
     },
     "brand": {
       "title": "Marka İzleme",
@@ -124,7 +124,8 @@
   },
   "providers": {
     "title": "Tüm büyük AI sağlayıcıları ile çalışır",
-    "subtitle": "Kendi API anahtarını getir. Verilerini asla saklamaz veya proxy'lemeyiz."
+    "subtitle": "Kendi API anahtarını getir. Verilerini asla saklamaz veya proxy'lemeyiz.",
+    "seoCompat": "SEO eklentilerinizle uyumlu çalışır"
   },
   "pricing": {
     "title": "Basit fiyatlandırma",
@@ -137,11 +138,14 @@
       "cta": "Hemen kur",
       "features": [
         "İçerik Üretici (GPT-4o)",
-        "AI Görsel Üretici (DALL-E 3)",
+        "AI Görsel Üretici (GPT Image)",
         "Mevcut içerik için Otomatik Onarım",
         "Editörde Hızlı AI Düzenleme",
         "Aylık kullanım sınırı yok",
         "Kendi OpenAI API anahtarını kullan",
+        "AI Görünürlük (GEO) skoru + llms.txt üretici",
+        "WooCommerce içerik tarayıcı",
+        "Yoast SEO ve Rank Math entegrasyonu",
         "Topluluk desteği"
       ]
     },
@@ -158,16 +162,18 @@
       "badge": "En popüler",
       "features": [
         "Free plandaki her şey, ayrıca:",
+        "AI Görünürlük Onarıcı ve Otopilot (GEO)",
+        "WooCommerce AI Yazarı (toplu ürün metni)",
         "YouTube'dan Blog'a ve Ses'ten Blog'a",
-        "Potansiyel müşteri yakalamalı AI Chatbot",
         "İş Akışı Stüdyosu ve Çoklu Kaynak Üreticisi",
         "AI Yorum Yanıtlayıcı ve İç Bağlantı Aracı",
         "AI Not Defteri ve SEO Analizcisi",
         "Reddit Araştırması ve Marka İzleme",
         "Potansiyel Müşteri Yönetim paneli",
-        "Anthropic Claude, Google Gemini, Cohere",
-        "Stability AI, Replicate, Leonardo AI, DeepAI",
+        "Anthropic Claude, Google Gemini, OpenRouter, DeepSeek",
+        "Stability AI, Replicate, Leonardo AI",
         "Tüm OpenAI modelleri (GPT-4, o-series, vb.)",
+        "SEO başlıkları + AIOSEO ve The SEO Framework",
         "Öncelikli e-posta desteği"
       ]
     },
@@ -237,7 +243,7 @@
       },
       "thirdParty": {
         "title": "Üçüncü Taraf AI Hizmetleri",
-        "body": "Bir AI eylemi tetiklediğinde, Eklenti isteğini seçtiğin sağlayıcıya (OpenAI, Anthropic, Google, Cohere, Stability, Replicate, Leonardo AI, DeepAI, Bing, YouTube, Twitter/X veya Reddit) kendi verdiğin API anahtarı ile doğrudan gönderir. Her sağlayıcının kendi gizlilik politikası vardır. Eklenti readme'sinde doğrudan bağlantılarla tam bir liste yayınlanır."
+        "body": "Bir AI eylemi tetiklediğinde, Eklenti isteğini seçtiğin sağlayıcıya (OpenAI, Anthropic, Google, DeepSeek, Stability, Replicate, Leonardo AI, Bing, YouTube, Twitter/X veya Reddit) kendi verdiğin API anahtarı ile doğrudan gönderir. Her sağlayıcının kendi gizlilik politikası vardır. Eklenti readme'sinde doğrudan bağlantılarla tam bir liste yayınlanır."
       },
       "apiKeys": {
         "title": "API Anahtarların",

@@ -2,8 +2,8 @@
   "meta": {
     "siteName": "Auto RepAI",
     "tagline": "AI Content Generator for WordPress",
-    "description": "Auto RepAI is the all-in-one AI content generator for WordPress. Generate blog posts, images, transcribe YouTube videos, audio, and more with OpenAI, Claude, Gemini, and Cohere.",
-    "keywords": "WordPress AI plugin, AI content generator for WordPress, ChatGPT WordPress plugin, Claude WordPress, Gemini WordPress plugin, Cohere WordPress, AI blog writer, automatic blog post generator, YouTube to blog converter, audio to blog, podcast to blog, AI image generator WordPress, DALL-E WordPress, Stable Diffusion WordPress, AI chatbot for WordPress, SEO analyzer plugin, auto repair content, AI internal linker, AI comment reply, WordPress automation AI, OpenAI plugin, multi-source content generator, workflow automation WordPress, AI content tool, free AI plugin WordPress"
+    "description": "Generate blog posts and AI images, repair old content, and boost your visibility in ChatGPT and Google — all inside your WordPress dashboard, with your own API keys.",
+    "keywords": "WordPress AI plugin, AI content generator for WordPress, ChatGPT WordPress plugin, Claude WordPress, Gemini WordPress plugin, AI blog writer, automatic blog post generator, YouTube to blog converter, audio to blog, podcast to blog, AI image generator WordPress, DALL-E WordPress, Stable Diffusion WordPress, GEO WordPress plugin, llms.txt generator, SEO analyzer plugin, auto repair content, AI internal linker, AI comment reply, WordPress automation AI, OpenAI plugin, multi-source content generator, workflow automation WordPress, AI content tool, free AI plugin WordPress"
   },
   "nav": {
     "home": "Home",
@@ -17,10 +17,10 @@
     "language": "Language"
   },
   "hero": {
-    "badge": "WordPress Plugin · v1.2.6",
+    "badge": "WordPress Plugin · v2.1",
     "title": "Turn WordPress into an",
     "titleAccent": "AI Content Studio",
-    "subtitle": "Generate blog posts, AI images, transcribe videos, build chatbots, auto-reply to comments — all inside your WordPress dashboard. Powered by OpenAI, Claude, Gemini, and Cohere.",
+    "subtitle": "Generate blog posts and AI images, repair old content, and boost your visibility in ChatGPT and Google — all inside your WordPress dashboard, with your own API keys.",
     "ctaPrimary": "Install Free",
     "ctaSecondary": "See Features",
     "trustBadge": "Trusted by content creators worldwide",
@@ -39,7 +39,7 @@
     "subtitle": "18 powerful AI-driven tools in a single WordPress plugin",
     "contentGen": {
       "title": "Content Generator",
-      "desc": "Generate full-length, SEO-optimized blog posts from any topic using OpenAI, Claude, Gemini, or Cohere."
+      "desc": "Generate full-length, SEO-optimized blog posts from any topic using OpenAI, Claude, Gemini, or DeepSeek."
     },
     "autoRepair": {
       "title": "Auto Repair",
@@ -47,7 +47,7 @@
     },
     "imageGen": {
       "title": "AI Image Generator",
-      "desc": "Create featured images with DALL·E 3, Stable Diffusion, Flux, Leonardo AI, and DeepAI without leaving WordPress."
+      "desc": "Create featured images with GPT Image, Stable Diffusion, Flux, Leonardo AI without leaving WordPress."
     },
     "youtube": {
       "title": "YouTube to Blog",
@@ -57,9 +57,9 @@
       "title": "Audio to Blog",
       "desc": "Upload any audio file or podcast and turn it into a polished, publishable WordPress post using AI transcription."
     },
-    "chatbot": {
-      "title": "AI Chatbot",
-      "desc": "Embed an AI-powered chatbot on your site with your own knowledge base, lead capture, and ticket system."
+    "aiVisibility": {
+      "title": "AI Visibility (GEO)",
+      "desc": "Score every post for ChatGPT, Perplexity and Gemini citability — then repair the gaps with direct answers, FAQs and schema."
     },
     "commentReplier": {
       "title": "AI Comment Replier",
@@ -91,7 +91,7 @@
     },
     "leads": {
       "title": "Lead Management",
-      "desc": "Collect, tag, and follow up with leads captured by your chatbot directly from WordPress."
+      "desc": "Collect, tag, and follow up with your captured leads directly from WordPress."
     },
     "brand": {
       "title": "Brand Monitor",
@@ -124,7 +124,8 @@
   },
   "providers": {
     "title": "Works with every major AI provider",
-    "subtitle": "Bring your own API key. We never store or proxy your data."
+    "subtitle": "Bring your own API key. We never store or proxy your data.",
+    "seoCompat": "Plays nicely with your SEO stack"
   },
   "pricing": {
     "title": "Simple pricing",
@@ -137,11 +138,14 @@
       "cta": "Install now",
       "features": [
         "Content Generator (GPT-4o)",
-        "AI Image Generator (DALL-E 3)",
+        "AI Image Generator (GPT Image)",
         "Auto Repair for existing content",
         "Quick AI Edit in the editor",
         "No monthly usage limits",
         "Bring your own OpenAI API key",
+        "AI Visibility (GEO) score + llms.txt generator",
+        "WooCommerce content scanner",
+        "Yoast SEO & Rank Math integration",
         "Community support"
       ]
     },
@@ -158,16 +162,18 @@
       "badge": "Most popular",
       "features": [
         "Everything in Free, plus:",
+        "AI Visibility Fixer & Autopilot (GEO)",
+        "WooCommerce AI Writer (bulk product copy)",
         "YouTube to Blog & Audio to Blog",
-        "AI Chatbot with lead capture",
         "Workflow Studio & Multi-Source Generator",
         "AI Comment Replier & Internal Linker",
         "AI Notebook & SEO Analyzer",
         "Reddit Research & Brand Monitor",
         "Lead Management dashboard",
-        "Anthropic Claude, Google Gemini, Cohere",
-        "Stability AI, Replicate, Leonardo AI, DeepAI",
+        "Anthropic Claude, Google Gemini, OpenRouter, DeepSeek",
+        "Stability AI, Replicate, Leonardo AI",
         "All OpenAI models (GPT-4, o-series, etc.)",
+        "SEO titles + AIOSEO & The SEO Framework",
         "Priority email support"
       ]
     },
@@ -237,7 +243,7 @@
       },
       "thirdParty": {
         "title": "Third-Party AI Services",
-        "body": "When you trigger an AI action, the Plugin sends your prompt directly to the AI provider you selected (OpenAI, Anthropic, Google, Cohere, Stability, Replicate, Leonardo AI, DeepAI, Bing, YouTube, Twitter/X, or Reddit) using the API key you supplied. Each provider has its own privacy policy. A full list with direct links is published in the plugin readme."
+        "body": "When you trigger an AI action, the Plugin sends your prompt directly to the AI provider you selected (OpenAI, Anthropic, Google, DeepSeek, Stability, Replicate, Leonardo AI, Bing, YouTube, Twitter/X, or Reddit) using the API key you supplied. Each provider has its own privacy policy. A full list with direct links is published in the plugin readme."
       },
       "apiKeys": {
         "title": "Your API Keys",
