@@ -11,6 +11,18 @@ export type ChangelogEntry = {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: "2.5.0",
+    date: "2026-08-01",
+    tag: "new",
+    highlights: [
+      "Pro: the AI Chatbot is back, rebuilt from the ground up. It answers visitors from your Knowledge Base, remembers the conversation, and runs as a floating bubble or inline via the [autore82_chatbot] shortcode.",
+      "Pro: chat turns into pipeline — a visitor who leaves an email becomes a lead in Lead Management, and “Talk to a human” opens a support ticket with the transcript attached and emails your team.",
+      "Pro: cost controls you own — messages per minute per visitor, messages per visitor per day, and a site-wide daily token and spend budget. At the limit the widget offers the contact form instead of an AI answer and emails you.",
+      "Free: Bulk Content no longer has a daily topic limit — the whole list you paste is generated. Pro still adds CSV import with categories, authors, post types and scheduled publishing.",
+      "The free download no longer ships admin screens, scripts or AI provider classes that belong to Professional-only features."
+    ]
+  },
+  {
     version: "2.4.0",
     date: "2026-08-01",
     tag: "new",
@@ -42,7 +54,7 @@ export const CHANGELOG: ChangelogEntry[] = [
     date: "2026-07-31",
     tag: "new",
     highlights: [
-      "Bulk Content: paste a topic list and get queued, SEO-ready drafts (Free: 3/day · Pro: unlimited + CSV import with categories, authors, post types and scheduled publishing).",
+      "Bulk Content: paste a topic list and get queued, SEO-ready drafts (Pro adds CSV import with categories, authors, post types and scheduled publishing).",
       "AI Visibility column on the Posts list — every post's GEO score at a glance."
     ]
   },
