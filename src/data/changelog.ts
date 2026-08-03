@@ -11,6 +11,55 @@ export type ChangelogEntry = {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: "2.10.0",
+    date: "2026-08-04",
+    tag: "new",
+    highlights: [
+      "Free: Health Report — a printable website health report (GEO + accessibility findings), unlimited, saved as PDF straight from the browser.",
+      "Pro: White-label reports — your agency's name, logo and colors on client reports — plus an EAA deep-dive template mapped to WCAG 2.1 criteria with a remediation plan.",
+      "Pro: GEO Trend — a daily snapshot of your site-wide AI-visibility score with a chart and 28-day delta.",
+      "Pro: WooCommerce Catalog Autopilot rewrites thin product copy on a schedule, and the AI Product Advisor widget recommends products to visitors from your real catalog.",
+      "Pro: Settings export/import between sites (API keys never leave a site), and Knowledge Base semantic grounding — mark posts as AI reference and bulk-index them.",
+      "Cost estimates now appear before every batch action, and internal links get an applied-links archive."
+    ]
+  },
+  {
+    version: "2.9.0",
+    date: "2026-08-03",
+    tag: "new",
+    highlights: [
+      "Pro: AI Forms accept image and file uploads — vision-capable models actually look at the photo your visitor uploads.",
+      "Pro: Automations can use royalty-free stock photos (Pexels/Pixabay, your own free keys) as featured images."
+    ]
+  },
+  {
+    version: "2.8.0",
+    date: "2026-08-02",
+    tag: "new",
+    highlights: [
+      "Accessibility Repair — free WCAG/EAA content scanner with per-post scores; Pro fixes findings with AI, one click or on autopilot.",
+      "Pro: Live chat takeover — when a visitor asks for a human, reply in real time from your dashboard; the visitor sees your answers in the widget."
+    ]
+  },
+  {
+    version: "2.7.0",
+    date: "2026-08-02",
+    tag: "new",
+    highlights: [
+      "Pro: Automations — scheduled content from topic lists, RSS or URLs, content refresh rotation, fully automatic internal linking and AI comment replies, all through a monitored queue.",
+      "Pro: AI Forms — no-code AI tools for visitors with an AI form designer, templates, quotas and lead capture.",
+      "Pro: monthly spend/token limits (site-wide and per role), event webhooks for Zapier/Make/n8n, and a WhatsApp hand-off button in the chatbot."
+    ]
+  },
+  {
+    version: "2.6.0",
+    date: "2026-08-01",
+    tag: "improved",
+    highlights: [
+      "A complete design refresh across every admin screen, masked API keys, and accessibility improvements (focus states, reduced motion)."
+    ]
+  },
+  {
     version: "2.5.0",
     date: "2026-08-01",
     tag: "new",

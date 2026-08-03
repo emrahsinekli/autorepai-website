@@ -102,6 +102,46 @@
     "quickEdit": {
       "title": "AI 快速编辑",
       "desc": "右键点击任何文本，即可在编辑器内使用 AI 进行改写、摘要、扩写或翻译。"
+    },
+    "chatbot": {
+      "title": "AI 聊天机器人",
+      "desc": "基于您自有知识库的访客聊天机器人——线索收集、支持工单、真人实时接管以及 WhatsApp 转接。"
+    },
+    "automations": {
+      "title": "自动化",
+      "desc": "为 AI 排期：从主题列表、RSS 或网址创建文章，刷新旧内容并自动内链——一切通过可监控的队列执行。"
+    },
+    "aiForms": {
+      "title": "AI 表单",
+      "desc": "面向访客的无代码 AI 工具——报价估算、支持助手、简报生成——含配额、审核与线索收集。"
+    },
+    "accessibility": {
+      "title": "无障碍修复",
+      "desc": "按 WCAG/EAA 为文章打分，让 AI 修复替代文本、链接文字、标题层级与表头——还能自动驾驶。"
+    },
+    "healthReport": {
+      "title": "健康报告",
+      "desc": "可打印的网站健康报告——GEO 与无障碍检测结果——免费、无限制，浏览器直接存为 PDF。"
+    },
+    "whiteLabelReports": {
+      "title": "白标与 EAA 报告",
+      "desc": "在客户报告上使用您机构的名称、Logo 与配色，并附映射到 WCAG 标准的 EAA 深度报告。"
+    },
+    "geoTrend": {
+      "title": "GEO 趋势",
+      "desc": "每日记录全站 AI 可见度分数，用图表证明内容工作的回报。"
+    },
+    "catalogAutopilot": {
+      "title": "目录自动驾驶",
+      "desc": "按日或按周自动重写内容单薄的 WooCommerce 商品文案——优质商品保持原样。"
+    },
+    "productAdvisor": {
+      "title": "AI 商品顾问",
+      "desc": "访客描述需求，AI 从您的真实目录中推荐最多三件匹配商品。"
+    },
+    "knowledgeBase": {
+      "title": "知识库与内容锚定",
+      "desc": "将文章标记为 AI 参考并批量索引——聊天机器人与生成器以您的事实、价格与语气作答。"
     }
   },
   "showcase": {

@@ -102,6 +102,46 @@
     "quickEdit": {
       "title": "Quick AI Edit",
       "desc": "Right-click any text to rewrite, summarize, expand, or translate it with AI — inside the editor."
+    },
+    "chatbot": {
+      "title": "AI Chatbot",
+      "desc": "A visitor chatbot grounded in your own Knowledge Base — lead capture, support tickets, live human takeover and WhatsApp hand-off."
+    },
+    "automations": {
+      "title": "Automations",
+      "desc": "Schedule AI work: create posts from topic lists, RSS or URLs, refresh old content and auto-link internally — through a monitored queue."
+    },
+    "aiForms": {
+      "title": "AI Forms",
+      "desc": "No-code AI tools for your visitors — estimators, support helpers, brief generators — with quotas, moderation and lead capture."
+    },
+    "accessibility": {
+      "title": "Accessibility Repair",
+      "desc": "Score posts against WCAG/EAA and let AI fix alt text, link text, heading order and table headers — even on autopilot."
+    },
+    "healthReport": {
+      "title": "Health Report",
+      "desc": "A printable website health report — GEO and accessibility findings — free, unlimited, saved as PDF from your browser."
+    },
+    "whiteLabelReports": {
+      "title": "White-label & EAA Reports",
+      "desc": "Put your agency's name, logo and colors on client reports, including an EAA deep-dive mapped to WCAG criteria."
+    },
+    "geoTrend": {
+      "title": "GEO Trend",
+      "desc": "A daily snapshot of your site-wide AI-visibility score, with a chart that proves your content work pays off."
+    },
+    "catalogAutopilot": {
+      "title": "Catalog Autopilot",
+      "desc": "Rewrites thin WooCommerce product copy on a daily or weekly schedule — healthy products are left alone."
+    },
+    "productAdvisor": {
+      "title": "AI Product Advisor",
+      "desc": "Visitors describe what they need; your AI recommends up to three matching products from your real catalog."
+    },
+    "knowledgeBase": {
+      "title": "Knowledge Base & Grounding",
+      "desc": "Mark posts as AI reference and bulk-index them — the chatbot and generators answer with your facts, prices and voice."
     }
   },
   "showcase": {

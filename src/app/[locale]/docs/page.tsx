@@ -111,6 +111,19 @@ export default async function DocsPage({
           </h1>
           <p className="mt-4 text-lg text-ink-600">{t("subtitle")}</p>
 
+          {/* Full documentation site */}
+          <div className="mt-6">
+            <a
+              href="https://emrahsinekli.github.io/autorepai-docs/"
+              target="_blank"
+              rel="noopener"
+              className="inline-flex items-center gap-2 justify-center px-6 py-3 rounded-xl bg-gradient-to-r from-brand-600 to-brand-500 text-white font-semibold shadow-lg shadow-brand-500/25 hover:opacity-95 transition"
+            >
+              <BookOpen className="w-5 h-5" />
+              Open the full documentation — step-by-step guides for every module
+            </a>
+          </div>
+
           {/* Quick nav */}
           <nav className="mt-8 flex flex-wrap justify-center gap-2">
             {[

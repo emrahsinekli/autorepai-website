@@ -102,6 +102,46 @@
     "quickEdit": {
       "title": "Hızlı AI Düzenleme",
       "desc": "Herhangi bir metne sağ tıkla — AI ile yeniden yaz, özetle, genişlet veya çevir. Editör içinde."
+    },
+    "chatbot": {
+      "title": "AI Sohbet Botu",
+      "desc": "Kendi Bilgi Bankanıza dayanan ziyaretçi sohbet botu — potansiyel müşteri yakalama, destek talepleri, canlı insan devralması ve WhatsApp'a aktarım."
+    },
+    "automations": {
+      "title": "Otomasyonlar",
+      "desc": "AI işlerini zamanlayın: konu listelerinden, RSS'ten veya URL'lerden yazı üretin, eski içeriği tazeleyin ve otomatik iç bağlantı kurun — izlenebilir bir kuyrukla."
+    },
+    "aiForms": {
+      "title": "AI Formlar",
+      "desc": "Ziyaretçileriniz için kodsuz AI araçları — fiyat tahmincileri, destek yardımcıları, brief üreticileri — kota, moderasyon ve müşteri yakalama ile."
+    },
+    "accessibility": {
+      "title": "Erişilebilirlik Onarımı",
+      "desc": "Yazıları WCAG/EAA'ya göre puanlayın; alt metin, bağlantı metni, başlık sırası ve tablo başlıklarını AI onarsın — otomatik pilotta bile."
+    },
+    "healthReport": {
+      "title": "Sağlık Raporu",
+      "desc": "Yazdırılabilir site sağlık raporu — GEO ve erişilebilirlik bulguları — ücretsiz, sınırsız, tarayıcıdan PDF olarak kaydedilir."
+    },
+    "whiteLabelReports": {
+      "title": "Beyaz Etiket ve EAA Raporları",
+      "desc": "Müşteri raporlarına ajansınızın adını, logosunu ve renklerini ekleyin; WCAG kriterlerine eşlenmiş EAA derin raporu dahil."
+    },
+    "geoTrend": {
+      "title": "GEO Trendi",
+      "desc": "Site genelindeki AI görünürlük puanınızın günlük kaydı — içerik çalışmanızın karşılığını kanıtlayan grafikle."
+    },
+    "catalogAutopilot": {
+      "title": "Katalog Otomatiği",
+      "desc": "Zayıf WooCommerce ürün metinlerini günlük veya haftalık programla yeniden yazar — sağlıklı ürünlere dokunmaz."
+    },
+    "productAdvisor": {
+      "title": "AI Ürün Danışmanı",
+      "desc": "Ziyaretçiler ihtiyacını anlatır; AI gerçek kataloğunuzdan en uygun üç ürünü önerir."
+    },
+    "knowledgeBase": {
+      "title": "Bilgi Bankası ve Temellendirme",
+      "desc": "Yazıları AI referansı olarak işaretleyip toplu indeksleyin — bot ve üreticiler sizin bilgilerinizle, fiyatlarınızla ve üslubunuzla yanıtlar."
     }
   },
   "showcase": {

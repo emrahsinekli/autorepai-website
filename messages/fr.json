@@ -102,6 +102,46 @@
     "quickEdit": {
       "title": "Édition rapide IA",
       "desc": "Faites un clic droit sur n'importe quel texte pour le réécrire, le résumer, l'étendre ou le traduire avec l'IA, directement dans l'éditeur."
+    },
+    "chatbot": {
+      "title": "Chatbot IA",
+      "desc": "Un chatbot visiteur ancré dans votre base de connaissances : capture de leads, tickets de support, reprise humaine en direct et transfert WhatsApp."
+    },
+    "automations": {
+      "title": "Automatisations",
+      "desc": "Planifiez le travail de l'IA : créez des articles depuis des listes de sujets, des flux RSS ou des URL, rafraîchissez l'ancien contenu et maillez automatiquement — via une file supervisée."
+    },
+    "aiForms": {
+      "title": "Formulaires IA",
+      "desc": "Des outils IA sans code pour vos visiteurs — estimateurs, assistants support, générateurs de briefs — avec quotas, modération et capture de leads."
+    },
+    "accessibility": {
+      "title": "Réparation d'accessibilité",
+      "desc": "Évaluez vos contenus selon WCAG/EAA et laissez l'IA corriger alt, textes de liens, ordre des titres et en-têtes de tableaux — même en pilote automatique."
+    },
+    "healthReport": {
+      "title": "Rapport de santé",
+      "desc": "Un rapport imprimable du site — constats GEO et accessibilité — gratuit, illimité, en PDF depuis le navigateur."
+    },
+    "whiteLabelReports": {
+      "title": "Rapports marque blanche & EAA",
+      "desc": "Apposez le nom, le logo et les couleurs de votre agence sur les rapports clients, avec une analyse EAA reliée aux critères WCAG."
+    },
+    "geoTrend": {
+      "title": "Tendance GEO",
+      "desc": "Un relevé quotidien de votre score de visibilité IA, avec un graphique qui prouve le retour sur effort."
+    },
+    "catalogAutopilot": {
+      "title": "Pilote automatique catalogue",
+      "desc": "Réécrit les fiches produits WooCommerce trop maigres chaque jour ou semaine — les produits sains restent intacts."
+    },
+    "productAdvisor": {
+      "title": "Conseiller produit IA",
+      "desc": "Le visiteur décrit son besoin ; l'IA recommande jusqu'à trois produits de votre vrai catalogue."
+    },
+    "knowledgeBase": {
+      "title": "Base de connaissances",
+      "desc": "Marquez des articles comme référence IA et indexez-les en masse — chatbot et générateurs répondent avec vos faits et votre ton."
     }
   },
   "showcase": {

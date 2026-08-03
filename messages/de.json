@@ -102,6 +102,46 @@
     "quickEdit": {
       "title": "Schnelle KI-Bearbeitung",
       "desc": "Klicke mit der rechten Maustaste auf beliebigen Text, um ihn mit KI umzuschreiben, zusammenzufassen, zu erweitern oder zu übersetzen – direkt im Editor."
+    },
+    "chatbot": {
+      "title": "KI-Chatbot",
+      "desc": "Ein Besucher-Chatbot auf Basis Ihrer eigenen Wissensdatenbank — Lead-Erfassung, Support-Tickets, Live-Übernahme durch Menschen und WhatsApp-Übergabe."
+    },
+    "automations": {
+      "title": "Automatisierungen",
+      "desc": "Planen Sie KI-Arbeit: Beiträge aus Themenlisten, RSS oder URLs erstellen, alte Inhalte auffrischen und automatisch intern verlinken — mit überwachter Warteschlange."
+    },
+    "aiForms": {
+      "title": "KI-Formulare",
+      "desc": "No-Code-KI-Tools für Ihre Besucher — Kostenrechner, Support-Helfer, Briefing-Generatoren — mit Kontingenten, Moderation und Lead-Erfassung."
+    },
+    "accessibility": {
+      "title": "Barrierefreiheits-Reparatur",
+      "desc": "Beiträge nach WCAG/EAA bewerten; die KI korrigiert Alt-Texte, Linktexte, Überschriftenreihenfolge und Tabellenköpfe — auch per Autopilot."
+    },
+    "healthReport": {
+      "title": "Gesundheitsbericht",
+      "desc": "Ein druckbarer Website-Bericht — GEO- und Barrierefreiheits-Befunde — kostenlos, unbegrenzt, als PDF aus dem Browser."
+    },
+    "whiteLabelReports": {
+      "title": "White-Label- & EAA-Berichte",
+      "desc": "Kundenberichte mit Name, Logo und Farben Ihrer Agentur — inklusive EAA-Tiefenbericht mit WCAG-Zuordnung."
+    },
+    "geoTrend": {
+      "title": "GEO-Trend",
+      "desc": "Tägliche Aufzeichnung Ihres siteweiten KI-Sichtbarkeits-Scores — mit einem Diagramm, das den Erfolg belegt."
+    },
+    "catalogAutopilot": {
+      "title": "Katalog-Autopilot",
+      "desc": "Schreibt dünne WooCommerce-Produkttexte täglich oder wöchentlich neu — gesunde Produkte bleiben unberührt."
+    },
+    "productAdvisor": {
+      "title": "KI-Produktberater",
+      "desc": "Besucher beschreiben ihren Bedarf; die KI empfiehlt bis zu drei passende Produkte aus Ihrem echten Katalog."
+    },
+    "knowledgeBase": {
+      "title": "Wissensdatenbank & Grounding",
+      "desc": "Beiträge als KI-Referenz markieren und massenhaft indexieren — Chatbot und Generatoren antworten mit Ihren Fakten und Ihrer Stimme."
     }
   },
   "showcase": {
