@@ -233,7 +233,16 @@
         "Soporte prioritario por email"
       ]
     },
-    "note": "El plugin gratuito es completo y sin límites: Pro solo añade módulos aparte. En ambos casos usas tu propia clave de IA y pagas al proveedor. Licencia de un sitio, garantía de devolución de 7 días; en el checkout hay opción de licencia vitalicia."
+    "note": "El plugin gratuito es completo y sin límites: Pro solo añade módulos aparte. En ambos casos usas tu propia clave de IA y pagas al proveedor. Licencia de un sitio, garantía de devolución de 7 días; en el checkout hay opción de licencia vitalicia.",
+    "tiers": {
+      "title": "¿Necesitas más de un sitio?",
+      "subtitle": "El mismo plan Professional, más activaciones. Precios en USD.",
+      "sites": "Sitios",
+      "monthly": "Mensual",
+      "annual": "Anual",
+      "lifetime": "De por vida",
+      "cta": "Elige tu licencia"
+    }
   },
   "cta": {
     "title": "¿Listo para poner la IA a trabajar?",
@@ -414,5 +423,16 @@
       "sources": "Fuentes de contenido",
       "workflow": "Flujo y alertas"
     }
+  },
+  "proof": {
+    "title": "Comprobado donde importa: WordPress.org",
+    "subtitle": "Datos en vivo del directorio oficial de plugins: aquí no hay marketing escrito a mano.",
+    "downloads": "descargas",
+    "version": "versión actual",
+    "rating": "valoración",
+    "verified": "Verificado",
+    "noReviewsTitle": "Aún no hay reseñas, ¿quieres ser el primero?",
+    "noReviewsBody": "Auto RepAI es joven y cada reseña es pública y permanente, así que aquí solo mostramos reseñas reales. Si el plugin te reparó algo, unas frases honestas en WordPress.org ayudan más que cualquier anuncio.",
+    "leaveReview": "Escribir una reseña en WordPress.org"
   }
 }

@@ -233,7 +233,16 @@
         "Priorisierter E-Mail-Support"
       ]
     },
-    "note": "Das kostenlose Plugin ist vollständig und ohne Limits — Pro ergänzt lediglich separate Module. In beiden Fällen nutzen Sie Ihren eigenen KI-Schlüssel und zahlen direkt beim Anbieter. Einzelseiten-Lizenz, 7 Tage Geld-zurück-Garantie; eine Lifetime-Option gibt es im Checkout."
+    "note": "Das kostenlose Plugin ist vollständig und ohne Limits — Pro ergänzt lediglich separate Module. In beiden Fällen nutzen Sie Ihren eigenen KI-Schlüssel und zahlen direkt beim Anbieter. Einzelseiten-Lizenz, 7 Tage Geld-zurück-Garantie; eine Lifetime-Option gibt es im Checkout.",
+    "tiers": {
+      "title": "Mehr als eine Website?",
+      "subtitle": "Gleicher Professional-Plan, mehr Aktivierungen. Preise in USD.",
+      "sites": "Websites",
+      "monthly": "Monatlich",
+      "annual": "Jährlich",
+      "lifetime": "Lifetime",
+      "cta": "Lizenz wählen"
+    }
   },
   "cta": {
     "title": "Bereit, die KI für dich arbeiten zu lassen?",
@@ -414,5 +423,16 @@
       "sources": "Inhaltsquellen",
       "workflow": "Workflow & Alerts"
     }
+  },
+  "proof": {
+    "title": "Belegt, wo es zählt: WordPress.org",
+    "subtitle": "Live-Zahlen direkt aus dem offiziellen Plugin-Verzeichnis — nichts davon ist handgeschriebenes Marketing.",
+    "downloads": "Downloads",
+    "version": "aktuelle Version",
+    "rating": "Bewertung",
+    "verified": "Verifiziert",
+    "noReviewsTitle": "Noch keine Bewertungen — möchten Sie die erste schreiben?",
+    "noReviewsBody": "Auto RepAI ist jung, und weil jede Bewertung öffentlich und dauerhaft ist, zeigen wir hier ausschließlich echte. Wenn das Plugin etwas für Sie repariert hat, helfen ein paar ehrliche Sätze auf WordPress.org anderen mehr als jede Anzeige.",
+    "leaveReview": "Bewertung auf WordPress.org schreiben"
   }
 }

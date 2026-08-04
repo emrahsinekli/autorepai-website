@@ -38,6 +38,8 @@ import {
 import { IntegrationStrip } from "@/components/Integrations";
 import { FreemiusBuy } from "@/components/FreemiusBuy";
 import { BrandMark } from "@/components/BrandLogos";
+import { SocialProof } from "@/components/SocialProof";
+import { REVIEWS } from "@/data/reviews";
 
 const FEATURE_ICONS = {
   contentGen: Sparkles,
@@ -83,6 +85,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const tCta = await getTranslations("cta");
   const tHow = await getTranslations("how");
   const tInteg = await getTranslations("integrations");
+  const tProof = await getTranslations("proof");
 
   const stats = [
     { label: tStats("providers"), value: "8+" },
@@ -375,6 +378,22 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </div>
       </section>
 
+      {/* SOCIAL PROOF (live WordPress.org data + real reviews only) */}
+      <SocialProof
+        reviews={REVIEWS}
+        labels={{
+          title: tProof("title"),
+          subtitle: tProof("subtitle"),
+          downloads: tProof("downloads"),
+          version: tProof("version"),
+          rating: tProof("rating"),
+          noReviewsTitle: tProof("noReviewsTitle"),
+          noReviewsBody: tProof("noReviewsBody"),
+          leaveReview: tProof("leaveReview"),
+          verified: tProof("verified")
+        }}
+      />
+
       {/* PRICING */}
       <section id="pricing" className="py-20 lg:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -409,6 +428,45 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               highlighted={true}
             />
           </div>
+          {/* Multi-site licence tiers — real Freemius pricing */}
+          <div className="mt-12 max-w-4xl mx-auto">
+            <h3 className="text-center font-display text-lg font-bold">{tPricing("tiers.title")}</h3>
+            <p className="mt-1 text-center text-sm text-ink-500">{tPricing("tiers.subtitle")}</p>
+            <div className="mt-6 overflow-x-auto">
+              <table className="w-full min-w-[520px] border-separate border-spacing-0 overflow-hidden rounded-2xl border border-ink-100 text-sm">
+                <thead>
+                  <tr className="bg-ink-50 text-left text-xs uppercase tracking-wider text-ink-500">
+                    <th className="px-4 py-3 font-semibold">{tPricing("tiers.sites")}</th>
+                    <th className="px-4 py-3 font-semibold">{tPricing("tiers.monthly")}</th>
+                    <th className="px-4 py-3 font-semibold">{tPricing("tiers.annual")}</th>
+                    <th className="px-4 py-3 font-semibold">{tPricing("tiers.lifetime")}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    { sites: "1", m: "$8.99", a: "$83.88", l: "$259.99" },
+                    { sites: "2", m: "$11.99", a: "$119.88", l: "$359.99" },
+                    { sites: "5", m: "$22.99", a: "$215.88", l: "$649.99" },
+                    { sites: "10", m: "$39.99", a: "$383.88", l: "$1,159.99" }
+                  ].map((row) => (
+                    <tr key={row.sites} className="border-t border-ink-100">
+                      <td className="px-4 py-3 font-semibold text-ink-900">{row.sites}</td>
+                      <td className="px-4 py-3 text-ink-700">{row.m}</td>
+                      <td className="px-4 py-3 font-semibold text-ink-900">{row.a}</td>
+                      <td className="px-4 py-3 text-ink-700">{row.l}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="mt-5 text-center">
+              <FreemiusBuy className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-brand-500 to-brand-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand-500/25 hover:opacity-95 transition">
+                <Rocket className="h-4 w-4" />
+                {tPricing("tiers.cta")}
+              </FreemiusBuy>
+            </div>
+          </div>
+
           <p className="mt-8 text-center text-sm text-ink-500 max-w-xl mx-auto">
             {tPricing("note")}
           </p>

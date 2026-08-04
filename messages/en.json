@@ -233,7 +233,16 @@
         "Priority email support"
       ]
     },
-    "note": "The free plugin is complete and has no usage caps — Pro simply adds separate modules. Either way you use your own AI API keys and pay your provider directly. Single-site license, 7-day money-back guarantee; a lifetime option is available at checkout."
+    "note": "The free plugin is complete and has no usage caps — Pro simply adds separate modules. Either way you use your own AI API keys and pay your provider directly. Single-site license, 7-day money-back guarantee; a lifetime option is available at checkout.",
+    "tiers": {
+      "title": "Need more than one site?",
+      "subtitle": "Same Professional plan, more activations. Prices in USD.",
+      "sites": "Sites",
+      "monthly": "Monthly",
+      "annual": "Annual",
+      "lifetime": "Lifetime",
+      "cta": "Choose your licence"
+    }
   },
   "cta": {
     "title": "Ready to put AI to work?",
@@ -414,5 +423,16 @@
       "sources": "Content sources",
       "workflow": "Workflow & alerts"
     }
+  },
+  "proof": {
+    "title": "Trusted where it counts: WordPress.org",
+    "subtitle": "Live numbers straight from the official plugin directory — nothing here is hand-written marketing.",
+    "downloads": "downloads",
+    "version": "current version",
+    "rating": "rating",
+    "verified": "Verified",
+    "noReviewsTitle": "No reviews yet — want to be the first?",
+    "noReviewsBody": "Auto RepAI is young and every review is public and permanent, so we only show real ones here. If the plugin repaired something for you, a couple of honest sentences on WordPress.org helps other site owners more than any ad we could buy.",
+    "leaveReview": "Write a review on WordPress.org"
   }
 }

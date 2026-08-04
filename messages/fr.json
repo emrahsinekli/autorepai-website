@@ -233,7 +233,16 @@
         "Support e-mail prioritaire"
       ]
     },
-    "note": "L’extension gratuite est complète et sans limite — Pro ajoute simplement des modules séparés. Dans les deux cas vous utilisez votre clé IA et payez le fournisseur directement. Licence mono-site, garantie satisfait ou remboursé 7 jours ; une option à vie est proposée au paiement."
+    "note": "L’extension gratuite est complète et sans limite — Pro ajoute simplement des modules séparés. Dans les deux cas vous utilisez votre clé IA et payez le fournisseur directement. Licence mono-site, garantie satisfait ou remboursé 7 jours ; une option à vie est proposée au paiement.",
+    "tiers": {
+      "title": "Besoin de plusieurs sites ?",
+      "subtitle": "Même plan Professional, plus d’activations. Prix en USD.",
+      "sites": "Sites",
+      "monthly": "Mensuel",
+      "annual": "Annuel",
+      "lifetime": "À vie",
+      "cta": "Choisir votre licence"
+    }
   },
   "cta": {
     "title": "Prêt à mettre l'IA au travail ?",
@@ -414,5 +423,16 @@
       "sources": "Sources de contenu",
       "workflow": "Workflow & alertes"
     }
+  },
+  "proof": {
+    "title": "La preuve là où elle compte : WordPress.org",
+    "subtitle": "Chiffres en direct depuis l’annuaire officiel — aucun texte marketing écrit à la main.",
+    "downloads": "téléchargements",
+    "version": "version actuelle",
+    "rating": "note",
+    "verified": "Vérifié",
+    "noReviewsTitle": "Pas encore d’avis — vous voulez être le premier ?",
+    "noReviewsBody": "Auto RepAI est jeune et chaque avis est public et permanent : nous n’affichons donc que des avis réels. Si l’extension a réparé quelque chose pour vous, quelques phrases honnêtes sur WordPress.org aident plus que n’importe quelle publicité.",
+    "leaveReview": "Laisser un avis sur WordPress.org"
   }
 }

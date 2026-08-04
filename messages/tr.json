@@ -233,7 +233,16 @@
         "Öncelikli e-posta desteği"
       ]
     },
-    "note": "Ücretsiz eklenti eksiksizdir ve kullanım sınırı yoktur — Pro yalnızca ayrı modüller ekler. Her durumda kendi yapay zekâ anahtarınızı kullanır, sağlayıcıya doğrudan ödersiniz. Tek site lisansı, 7 gün para iade garantisi; ödeme ekranında ömür boyu seçeneği mevcuttur."
+    "note": "Ücretsiz eklenti eksiksizdir ve kullanım sınırı yoktur — Pro yalnızca ayrı modüller ekler. Her durumda kendi yapay zekâ anahtarınızı kullanır, sağlayıcıya doğrudan ödersiniz. Tek site lisansı, 7 gün para iade garantisi; ödeme ekranında ömür boyu seçeneği mevcuttur.",
+    "tiers": {
+      "title": "Birden fazla site mi lazım?",
+      "subtitle": "Aynı Professional planı, daha fazla aktivasyon. Fiyatlar USD.",
+      "sites": "Site",
+      "monthly": "Aylık",
+      "annual": "Yıllık",
+      "lifetime": "Ömür boyu",
+      "cta": "Lisansını seç"
+    }
   },
   "cta": {
     "title": "AI'ı işe koşmaya hazır mısın?",
@@ -414,5 +423,16 @@
       "sources": "İçerik kaynakları",
       "workflow": "İş akışı ve bildirim"
     }
+  },
+  "proof": {
+    "title": "Sayıların konuştuğu yer: WordPress.org",
+    "subtitle": "Doğrudan resmî eklenti dizininden canlı veriler — burada elle yazılmış pazarlama cümlesi yok.",
+    "downloads": "indirme",
+    "version": "güncel sürüm",
+    "rating": "puan",
+    "verified": "Doğrulanmış",
+    "noReviewsTitle": "Henüz yorum yok — ilk sen olmak ister misin?",
+    "noReviewsBody": "Auto RepAI yeni bir eklenti ve her yorum herkese açık ve kalıcı olduğu için burada yalnızca gerçek yorumları gösteriyoruz. Eklenti sende bir şeyi onardıysa, WordPress.org’a yazacağın birkaç dürüst cümle, satın alabileceğimiz her reklamdan daha çok işe yarar.",
+    "leaveReview": "WordPress.org’da yorum yaz"
   }
 }
