@@ -103,12 +103,6 @@ export function Header() {
         <div className="flex items-center justify-between h-16">
           <Logo />
           <nav className="hidden md:flex items-center gap-1">
-            <Link
-              href="/"
-              className="px-3.5 py-2 rounded-lg text-sm font-medium text-ink-600 hover:text-ink-900 hover:bg-ink-100 transition"
-            >
-              {t("home")}
-            </Link>
 
             {/* FEATURES DROPDOWN */}
             <div ref={ddRef} className="relative">
@@ -224,13 +218,7 @@ export function Header() {
 
         {open && (
           <div className="md:hidden pb-4 flex flex-col gap-1">
-            <Link
-              href="/"
-              onClick={() => setOpen(false)}
-              className="px-3.5 py-2.5 rounded-lg text-sm font-medium text-ink-700 hover:bg-ink-100"
-            >
-              {t("home")}
-            </Link>
+
             <div className="px-3.5 pt-2 pb-1 text-xs font-semibold uppercase tracking-wider text-ink-400">
               {t("features")}
             </div>

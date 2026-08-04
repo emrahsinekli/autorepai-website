@@ -1,7 +1,9 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { DemoTool, type DemoField } from "@/components/DemoTool";
 import { FreemiusBuy } from "@/components/FreemiusBuy";
-import { Sparkles, Rocket, Download } from "lucide-react";
+import { ChatDemo } from "@/components/ChatDemo";
+import { Link } from "@/i18n/routing";
+import { Sparkles, Rocket, Download, ClipboardList, MessageCircle, ArrowRight } from "lucide-react";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -14,6 +16,25 @@ export default async function DemosPage({ params }: { params: Promise<{ locale: 
   setRequestLocale(locale);
   const t = await getTranslations("demos");
   const tc = await getTranslations("cta");
+  const tChat = await getTranslations("chat");
+
+  const chatLabels = {
+    open: tChat("open"),
+    title: tChat("title"),
+    subtitle: tChat("subtitle"),
+    greeting: tChat("greeting"),
+    placeholder: tChat("placeholder"),
+    send: tChat("send"),
+    errorRate: tChat("errorRate"),
+    errorOffline: tChat("errorOffline"),
+    errorGeneric: tChat("errorGeneric"),
+    footer: tChat("footer"),
+    suggestions: tChat.raw("suggestions") as string[],
+    online: tChat("online"),
+    reset: tChat("reset"),
+    typing: tChat("typing"),
+    hint: tChat("hint")
+  };
 
   const labels = {
     generate: t("run"),
@@ -92,15 +113,84 @@ export default async function DemosPage({ params }: { params: Promise<{ locale: 
         </div>
       </section>
 
-      <section className="pb-20">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-          {tools.map((tool) => (
-            <div key={tool.id} id={tool.id} className="scroll-mt-24">
-              <h2 className="font-display text-2xl font-bold">{tool.title}</h2>
-              <p className="mt-1 mb-4 text-ink-600">{tool.desc}</p>
-              <DemoTool tool={tool.id} fields={tool.fields} labels={labels} />
+      {/* MODULE 1 — AI CHATBOT */}
+      <section id="chatbot" className="scroll-mt-24 pb-16">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-6 flex flex-wrap items-center gap-3">
+            <span className="grid h-11 w-11 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 text-white shadow-md shadow-brand-500/25">
+              <MessageCircle className="h-5 w-5" />
+            </span>
+            <div>
+              <div className="flex items-center gap-2">
+                <h2 className="font-display text-2xl font-bold">{t("modChatbot.title")}</h2>
+                <span className="rounded-full bg-gradient-to-r from-brand-500 to-purple-600 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-white">
+                  Pro
+                </span>
+              </div>
+              <p className="mt-0.5 text-ink-600">{t("modChatbot.desc")}</p>
             </div>
-          ))}
+          </div>
+          <div className="grid gap-6 lg:grid-cols-[1.1fr_1fr] lg:items-start">
+            <ChatDemo labels={chatLabels} />
+            <div className="rounded-2xl border border-ink-100 bg-ink-50/60 p-6">
+              <h3 className="font-display text-sm font-bold uppercase tracking-wider text-ink-500">
+                {t("modChatbot.whatTitle")}
+              </h3>
+              <ul className="mt-4 space-y-3 text-sm text-ink-700">
+                {(t.raw("modChatbot.points") as string[]).map((p) => (
+                  <li key={p} className="flex gap-2.5">
+                    <span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brand-500" />
+                    <span>{p}</span>
+                  </li>
+                ))}
+              </ul>
+              <Link
+                href="/features#chatbot"
+                className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 hover:text-brand-800"
+              >
+                {t("modChatbot.more")}
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* MODULE 2 — AI FORMS */}
+      <section id="ai-forms" className="scroll-mt-24 border-t border-ink-100 bg-ink-50/40 py-16">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-8 flex flex-wrap items-center gap-3">
+            <span className="grid h-11 w-11 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 text-white shadow-md shadow-brand-500/25">
+              <ClipboardList className="h-5 w-5" />
+            </span>
+            <div>
+              <div className="flex items-center gap-2">
+                <h2 className="font-display text-2xl font-bold">{t("modForms.title")}</h2>
+                <span className="rounded-full bg-gradient-to-r from-brand-500 to-purple-600 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-white">
+                  Pro
+                </span>
+              </div>
+              <p className="mt-0.5 text-ink-600">{t("modForms.desc")}</p>
+            </div>
+          </div>
+
+          <div className="space-y-10">
+            {tools.map((tool) => (
+              <div key={tool.id} id={tool.id} className="scroll-mt-24">
+                <h3 className="font-display text-xl font-bold">{tool.title}</h3>
+                <p className="mt-1 mb-4 text-sm text-ink-600">{tool.desc}</p>
+                <DemoTool tool={tool.id} fields={tool.fields} labels={labels} />
+              </div>
+            ))}
+          </div>
+
+          <Link
+            href="/features#aiForms"
+            className="mt-8 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 hover:text-brand-800"
+          >
+            {t("modForms.more")}
+            <ArrowRight className="h-4 w-4" />
+          </Link>
         </div>
       </section>
 

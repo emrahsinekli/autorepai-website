@@ -504,7 +504,24 @@
       "phKeyword": "örn. ürün açıklaması SEO",
       "phAudience": "örn. WooCommerce mağaza sahipleri"
     },
-    "exampleBadge": "Örnek çıktı"
+    "exampleBadge": "Örnek çıktı",
+    "modChatbot": {
+      "title": "AI Sohbet Botu demosu",
+      "desc": "Bu, Pro sohbet botu modülüdür; kendi dokümantasyonumuzla temellendirilmiştir — Auto RepAI hakkında her şeyi sorun.",
+      "whatTitle": "Burada ne görüyorsunuz",
+      "points": [
+        "Yanıtlar yalnızca sizin doldurduğunuz bilgi bankasından gelir — bilmediğini uydurmaz, bilmediğini söyler.",
+        "Sizin sitenizde müşteri adayı yakalar, destek talebi açar ve gerçek zamanlı olarak bir insana devreder.",
+        "Ziyaretçi başına limit ve günlük harcama tavanı faturayı öngörülebilir tutar.",
+        "Kendi API anahtarınızla çalışır; sohbetler sizin WordPress veritabanınızda kalır."
+      ],
+      "more": "Sohbet botunun tüm özellikleri"
+    },
+    "modForms": {
+      "title": "AI Formlar demosu",
+      "desc": "Çalışan dört AI Form. WordPress’te bunları kendiniz kurarsınız — aracı tarif edin, yapay zekâ formu tasarlasın.",
+      "more": "AI Formların tüm özellikleri"
+    }
   },
   "chat": {
     "open": "Yapay zekâya sor",
@@ -521,6 +538,10 @@
       "Ücretsiz sürümde neler var?",
       "Pro ne kadar?",
       "AI Görünürlük (GEO) nedir?"
-    ]
+    ],
+    "online": "Çevrimiçi · dokümantasyonumuzdan yanıtlar",
+    "reset": "Yeni sohbet",
+    "typing": "Yazıyor",
+    "hint": "Göndermek için Enter · yeni satır için Shift+Enter"
   }
 }

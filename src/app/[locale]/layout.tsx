@@ -118,7 +118,11 @@ export default async function LocaleLayout({
     errorOffline: tChat("errorOffline"),
     errorGeneric: tChat("errorGeneric"),
     footer: tChat("footer"),
-    suggestions: tChat.raw("suggestions") as string[]
+    suggestions: tChat.raw("suggestions") as string[],
+    online: tChat("online"),
+    reset: tChat("reset"),
+    typing: tChat("typing"),
+    hint: tChat("hint")
   };
 
   return (

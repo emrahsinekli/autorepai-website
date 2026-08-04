@@ -504,7 +504,24 @@
       "phKeyword": "e.g. product description SEO",
       "phAudience": "e.g. WooCommerce store owners"
     },
-    "exampleBadge": "示例输出"
+    "exampleBadge": "示例输出",
+    "modChatbot": {
+      "title": "AI Chatbot demo",
+      "desc": "This is the Pro chatbot module, grounded in our own documentation — ask it anything about Auto RepAI.",
+      "whatTitle": "What you are seeing",
+      "points": [
+        "Answers come only from the knowledge base you fill in — it declines what it does not know instead of inventing it.",
+        "On your site it captures leads, opens support tickets and hands over to a human in real time.",
+        "Per-visitor rate limits and a daily spend cap keep the bill predictable.",
+        "Runs on your own API key; conversations stay in your WordPress database."
+      ],
+      "more": "See everything the chatbot does"
+    },
+    "modForms": {
+      "title": "AI Forms demo",
+      "desc": "Four working AI Forms. In WordPress you build these yourself — describe the tool and the AI designs the form.",
+      "more": "See everything AI Forms can do"
+    }
   },
   "chat": {
     "open": "问 AI",
@@ -521,6 +538,10 @@
       "What does the free version include?",
       "How much is Pro?",
       "What is AI Visibility (GEO)?"
-    ]
+    ],
+    "online": "在线 · answers来自我们的文档",
+    "reset": "新对话",
+    "typing": "正在输入",
+    "hint": "Enter 发送 · Shift+Enter 换行"
   }
 }
