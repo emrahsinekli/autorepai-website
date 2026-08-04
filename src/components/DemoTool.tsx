@@ -34,6 +34,7 @@ export function DemoTool({
     errorOffline: string;
     errorGeneric: string;
     disclaimer: string;
+    exampleBadge: string;
   };
 }) {
   const [values, setValues] = useState<Record<string, string>>(
@@ -43,6 +44,7 @@ export function DemoTool({
   const [out, setOut] = useState("");
   const [err, setErr] = useState("");
   const [copied, setCopied] = useState(false);
+  const [isExample, setIsExample] = useState(false);
 
   const set = (n: string, v: string) => setValues((s) => ({ ...s, [n]: v }));
 
@@ -61,7 +63,10 @@ export function DemoTool({
       if (res.status === 429) setErr(labels.errorRate);
       else if (res.status === 503) setErr(labels.errorOffline);
       else if (!res.ok) setErr(labels.errorGeneric);
-      else setOut(data.text || "");
+      else {
+        setIsExample(Boolean(data.example));
+        setOut(data.text || "");
+      }
     } catch {
       setErr(labels.errorGeneric);
     } finally {
@@ -133,8 +138,15 @@ export function DemoTool({
 
       {out && (
         <div className="mt-5">
-          <div className="flex items-center justify-between">
-            <h4 className="text-sm font-bold text-ink-900">{labels.result}</h4>
+          <div className="flex items-center justify-between gap-3">
+            <h4 className="flex items-center gap-2 text-sm font-bold text-ink-900">
+              {labels.result}
+              {isExample && (
+                <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-semibold text-amber-800">
+                  {labels.exampleBadge}
+                </span>
+              )}
+            </h4>
             <button
               type="button"
               onClick={() => {

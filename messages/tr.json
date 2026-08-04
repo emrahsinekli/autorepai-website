@@ -503,7 +503,8 @@
       "phPage": "örn. Zayıf ürün açıklamalarını düzeltme rehberi",
       "phKeyword": "örn. ürün açıklaması SEO",
       "phAudience": "örn. WooCommerce mağaza sahipleri"
-    }
+    },
+    "exampleBadge": "Örnek çıktı"
   },
   "chat": {
     "open": "Yapay zekâya sor",

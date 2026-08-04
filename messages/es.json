@@ -503,7 +503,8 @@
       "phPage": "e.g. Guide to fixing thin product descriptions",
       "phKeyword": "e.g. product description SEO",
       "phAudience": "e.g. WooCommerce store owners"
-    }
+    },
+    "exampleBadge": "Salida de ejemplo"
   },
   "chat": {
     "open": "Pregunta a la IA",

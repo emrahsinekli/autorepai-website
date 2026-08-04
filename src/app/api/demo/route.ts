@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { clean, clientIp, complete, rateLimit } from "@/lib/ai";
+import { SAMPLES } from "@/lib/demo-samples";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -77,6 +78,12 @@ export async function POST(req: Request) {
 
   const result = await complete(tool.system, tool.build(fields));
   if (!result.ok) {
+    // No provider configured yet: show a clearly-labelled example so the page
+    // still demonstrates the output shape instead of erroring.
+    const sample = SAMPLES[clean(body.tool, 40)];
+    if (result.error === "not_configured" && sample) {
+      return NextResponse.json({ text: sample, example: true });
+    }
     return NextResponse.json({ error: result.error }, { status: result.error === "not_configured" ? 503 : 502 });
   }
   return NextResponse.json({ text: result.text });

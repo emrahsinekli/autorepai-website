@@ -24,7 +24,8 @@ export default async function DemosPage({ params }: { params: Promise<{ locale: 
     errorRate: t("errorRate"),
     errorOffline: t("errorOffline"),
     errorGeneric: t("errorGeneric"),
-    disclaimer: t("disclaimer")
+    disclaimer: t("disclaimer"),
+    exampleBadge: t("exampleBadge")
   };
 
   const tools: { id: string; title: string; desc: string; fields: DemoField[] }[] = [
