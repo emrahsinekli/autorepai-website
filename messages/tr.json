@@ -16,7 +16,14 @@
     "closeMenu": "Menüyü kapat",
     "language": "Dil",
     "changelog": "Sürüm Notları",
-    "allFeatures": "Tüm özellikler"
+    "allFeatures": "Tüm özellikler",
+    "getPro": "Pro'yu al",
+    "menuGroups": {
+      "create": "Üret",
+      "repair": "Onar ve yüksel",
+      "visitors": "Ziyaretçi ve müşteri",
+      "agency": "Ajans ve raporlama"
+    }
   },
   "hero": {
     "badge": "WordPress Eklentisi · v2.1",
@@ -162,6 +169,14 @@
     "autoRepair": {
       "title": "Eski içeriği onar ve optimize et",
       "desc": "Mevcut yazıları tek tıkla daha iyi SEO, etiket ve okunabilirlik için yenileyin."
+    },
+    "aiVisibility": {
+      "title": "AI Görünürlüğü (GEO)",
+      "desc": "Her yazıyı yapay zekâ aramalarında alıntılanabilirlik için puanlayın, site geneli trendi izleyin."
+    },
+    "healthReport": {
+      "title": "Sağlık Raporu",
+      "desc": "Yazdırılabilir GEO + erişilebilirlik raporu — Pro’da kendi ajans markanızla beyaz etiketleyin."
     }
   },
   "providers": {
@@ -368,5 +383,38 @@
     "bonus": "llms.txt yayınlamak AI tarayıcılarının en iyi içeriğinizi bulmasına yardım eder; ama alıntılamaları için bir sebep de gerekir. Aynı ücretsiz eklenti her yazıyı alıntılanabilirlik için puanlar ve neyi düzeltmeniz gerektiğini gösterir.",
     "ctaTitle": "llms.txt dosyanızı ücretsiz üretin",
     "ctaText": "Hesap yok, abonelik yok. Eklentiyi kurun ve tek butona basın."
+  },
+  "how": {
+    "eyebrow": "Auto RepAI nasıl çalışır",
+    "title": "Üret, onar ve kanıtla — hepsi WordPress içinde",
+    "subtitle": "Auto RepAI sadece “bana yazı yaz” butonu değil. Var olan içeriğinizi puanlar, yapay zekâ ile onarır, programlı çalışarak onarılmış tutar ve ilerlemeyi gösteren raporu elinize verir.",
+    "note": "İstekleriniz kendi anahtarınızla, sunucunuzdan doğrudan yapay zekâ sağlayıcısına gider. Hiçbir veri bizim sunucularımızdan geçmez ve ücretsiz sürümde kullanım sınırı yoktur.",
+    "install": {
+      "title": "Ücretsiz eklentiyi kurun",
+      "desc": "WordPress.org’dan iki dakika — hesap yok, kredi kartı yok, abonelik yok."
+    },
+    "connect": {
+      "title": "Kendi anahtarınızı bağlayın",
+      "desc": "OpenAI anahtarınızı yapıştırıp bağlantıyı test edin (Pro 7 sağlayıcı daha ekler). Kullandığınız kadarını doğrudan sağlayıcıya ödersiniz."
+    },
+    "scan": {
+      "title": "Tarayın ve onarın",
+      "desc": "Her yazıyı AI görünürlüğü ve erişilebilirlik için puanlayın; zayıf ürün sayfalarını ve alt metni olmayan görselleri bulun — sonra yapay zekâ onarsın."
+    },
+    "automate": {
+      "title": "Otomatikleştirin ve raporlayın",
+      "desc": "Onarımları otomatik pilota alın, programlı yayınlayın ve müşteriniz için markalı sağlık raporu yazdırın."
+    }
+  },
+  "integrations": {
+    "title": "Zaten kullandığınız araçlarla çalışır",
+    "subtitle": "Auto RepAI SEO eklentinize yazar, sevdiğiniz kaynaklardan okur ve ekibinizin yaşadığı araçlara bildirim gönderir.",
+    "trademarks": "Tüm ürün adları, logolar ve markalar ilgili sahiplerine aittir; yalnızca uyumluluğu belirtmek için gösterilmektedir.",
+    "groups": {
+      "platform": "Platform",
+      "seo": "SEO eklentileri",
+      "sources": "İçerik kaynakları",
+      "workflow": "İş akışı ve bildirim"
+    }
   }
 }

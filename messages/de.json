@@ -16,7 +16,14 @@
     "closeMenu": "Menü schließen",
     "language": "Sprache",
     "changelog": "Changelog",
-    "allFeatures": "Alle Funktionen"
+    "allFeatures": "Alle Funktionen",
+    "getPro": "Pro holen",
+    "menuGroups": {
+      "create": "Erstellen",
+      "repair": "Reparieren & ranken",
+      "visitors": "Besucher & Leads",
+      "agency": "Agentur & Reporting"
+    }
   },
   "hero": {
     "badge": "WordPress-Plugin · v2.1",
@@ -162,6 +169,14 @@
     "autoRepair": {
       "title": "Alte Inhalte reparieren & optimieren",
       "desc": "Aktualisiere bestehende Beiträge mit einem Klick für besseres SEO und bessere Lesbarkeit."
+    },
+    "aiVisibility": {
+      "title": "KI-Sichtbarkeit (GEO)",
+      "desc": "Bewerten Sie jeden Beitrag auf Zitierbarkeit in KI-Antworten und verfolgen Sie den Trend."
+    },
+    "healthReport": {
+      "title": "Gesundheitsbericht",
+      "desc": "Druckbarer GEO- und Barrierefreiheitsbericht — in Pro mit Ihrer Agenturmarke."
     }
   },
   "providers": {
@@ -368,5 +383,38 @@
     "bonus": "llms.txt hilft KI-Crawlern, deine besten Inhalte zu finden — zitiert werden sie deshalb noch nicht. Dasselbe kostenlose Plugin bewertet jeden Beitrag und zeigt, was fehlt.",
     "ctaTitle": "Erzeuge deine llms.txt kostenlos",
     "ctaText": "Kein Konto, kein Abo. Plugin installieren, einmal klicken."
+  },
+  "how": {
+    "eyebrow": "So funktioniert Auto RepAI",
+    "title": "Erstellen, reparieren und belegen — direkt in WordPress",
+    "subtitle": "Auto RepAI ist kein weiterer „Schreib mir einen Beitrag“-Button. Es bewertet Ihre vorhandenen Inhalte, repariert sie mit KI, hält sie per Zeitplan instand und liefert den Bericht, der den Fortschritt zeigt.",
+    "note": "Ihre Anfragen gehen mit Ihrem eigenen Schlüssel direkt von Ihrem Server zum KI-Anbieter. Nichts läuft über unsere Server, und die kostenlose Version hat keine Nutzungsgrenzen.",
+    "install": {
+      "title": "Kostenloses Plugin installieren",
+      "desc": "Zwei Minuten über WordPress.org — kein Konto, keine Kreditkarte, kein Abo."
+    },
+    "connect": {
+      "title": "Eigenen Schlüssel verbinden",
+      "desc": "OpenAI-Schlüssel einfügen und Verbindung testen (Pro ergänzt 7 weitere Anbieter). Sie zahlen direkt beim Anbieter."
+    },
+    "scan": {
+      "title": "Scannen und reparieren",
+      "desc": "Jeden Beitrag auf KI-Sichtbarkeit und Barrierefreiheit bewerten, dünne Produktseiten und Bilder ohne Alt-Text finden — und von der KI beheben lassen."
+    },
+    "automate": {
+      "title": "Automatisieren und berichten",
+      "desc": "Reparaturen auf Autopilot, geplante Veröffentlichung und ein gebrandeter Gesundheitsbericht für Kunden oder Chefs."
+    }
+  },
+  "integrations": {
+    "title": "Funktioniert mit Ihren vorhandenen Tools",
+    "subtitle": "Auto RepAI schreibt in Ihr SEO-Plugin, liest aus Ihren Lieblingsquellen und benachrichtigt die Tools Ihres Teams.",
+    "trademarks": "Alle Produktnamen, Logos und Marken gehören ihren jeweiligen Eigentümern und dienen nur der Kompatibilitätsangabe.",
+    "groups": {
+      "platform": "Plattform",
+      "seo": "SEO-Plugins",
+      "sources": "Inhaltsquellen",
+      "workflow": "Workflow & Alerts"
+    }
   }
 }

@@ -16,7 +16,14 @@
     "closeMenu": "Fermer le menu",
     "language": "Langue",
     "changelog": "Nouveautés",
-    "allFeatures": "Toutes les fonctionnalités"
+    "allFeatures": "Toutes les fonctionnalités",
+    "getPro": "Passer à Pro",
+    "menuGroups": {
+      "create": "Créer",
+      "repair": "Réparer & classer",
+      "visitors": "Visiteurs & leads",
+      "agency": "Agence & rapports"
+    }
   },
   "hero": {
     "badge": "Plugin WordPress · v2.1",
@@ -162,6 +169,14 @@
     "autoRepair": {
       "title": "Réparez et optimisez d'anciens contenus",
       "desc": "Actualisez vos articles existants pour un meilleur SEO et une meilleure lisibilité en un clic."
+    },
+    "aiVisibility": {
+      "title": "Visibilité IA (GEO)",
+      "desc": "Notez chaque article pour être cité par l’IA et suivez la tendance du site."
+    },
+    "healthReport": {
+      "title": "Rapport de santé",
+      "desc": "Rapport GEO et accessibilité imprimable — à votre marque en Pro."
     }
   },
   "providers": {
@@ -368,5 +383,38 @@
     "bonus": "Publier llms.txt aide les IA à trouver vos meilleurs contenus, mais il leur faut une raison de vous citer. La même extension gratuite note chaque article et montre quoi améliorer.",
     "ctaTitle": "Générez votre llms.txt gratuitement",
     "ctaText": "Sans compte ni abonnement. Installez l'extension et cliquez."
+  },
+  "how": {
+    "eyebrow": "Comment fonctionne Auto RepAI",
+    "title": "Générez, réparez et prouvez-le — dans WordPress",
+    "subtitle": "Auto RepAI n’est pas un énième bouton « écris-moi un article ». Il note l’existant, le répare avec l’IA, le maintient réparé selon un planning et vous remet le rapport qui prouve les progrès.",
+    "note": "Vos requêtes vont directement de votre serveur au fournisseur d’IA avec votre propre clé. Rien ne transite par nos serveurs et la version gratuite n’a aucune limite d’usage.",
+    "install": {
+      "title": "Installez l’extension gratuite",
+      "desc": "Deux minutes depuis WordPress.org — sans compte, sans carte, sans abonnement."
+    },
+    "connect": {
+      "title": "Connectez votre clé",
+      "desc": "Collez une clé OpenAI et testez la connexion (Pro ajoute 7 fournisseurs). Vous payez le fournisseur à l’usage."
+    },
+    "scan": {
+      "title": "Analysez et réparez",
+      "desc": "Notez chaque article en visibilité IA et accessibilité, repérez les fiches produits pauvres et les images sans alt — puis laissez l’IA corriger."
+    },
+    "automate": {
+      "title": "Automatisez et rapportez",
+      "desc": "Mettez les réparations en pilote automatique, publiez selon un planning et imprimez un rapport à votre marque."
+    }
+  },
+  "integrations": {
+    "title": "Compatible avec vos outils actuels",
+    "subtitle": "Auto RepAI écrit dans votre extension SEO, lit vos sources préférées et notifie les outils de votre équipe.",
+    "trademarks": "Tous les noms, logos et marques appartiennent à leurs propriétaires respectifs et n’indiquent que la compatibilité.",
+    "groups": {
+      "platform": "Plateforme",
+      "seo": "Extensions SEO",
+      "sources": "Sources de contenu",
+      "workflow": "Workflow & alertes"
+    }
   }
 }

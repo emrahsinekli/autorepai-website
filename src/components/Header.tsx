@@ -13,20 +13,65 @@ import {
   Eye,
   Image as ImageIcon,
   Youtube,
-  Workflow,
-  ArrowRight
+  ArrowRight,
+  MessageCircle,
+  CalendarClock,
+  ClipboardList,
+  Accessibility,
+  FileText,
+  Award,
+  TrendingUp,
+  ShoppingBag,
+  Database,
+  Users,
+  Link as LinkIcon,
+  Rocket
 } from "lucide-react";
+import { FreemiusBuy } from "./FreemiusBuy";
 import { Logo } from "./Logo";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 
-const MENU_FEATURES = [
-  { key: "contentGen", icon: Sparkles },
-  { key: "autoRepair", icon: Wrench },
-  { key: "aiVisibility", icon: Eye },
-  { key: "imageGen", icon: ImageIcon },
-  { key: "youtube", icon: Youtube },
-  { key: "workflow", icon: Workflow }
-] as const;
+/** Feature mega-menu, grouped by what the user is trying to get done. */
+const MENU_GROUPS = [
+  {
+    key: "create",
+    items: [
+      { key: "contentGen", icon: Sparkles },
+      { key: "imageGen", icon: ImageIcon },
+      { key: "automations", icon: CalendarClock },
+      { key: "youtube", icon: Youtube }
+    ]
+  },
+  {
+    key: "repair",
+    items: [
+      { key: "autoRepair", icon: Wrench },
+      { key: "aiVisibility", icon: Eye },
+      { key: "accessibility", icon: Accessibility },
+      { key: "internalLinker", icon: LinkIcon }
+    ]
+  },
+  {
+    key: "visitors",
+    items: [
+      { key: "chatbot", icon: MessageCircle },
+      { key: "aiForms", icon: ClipboardList },
+      { key: "productAdvisor", icon: ShoppingBag },
+      { key: "leads", icon: Users }
+    ]
+  },
+  {
+    key: "agency",
+    items: [
+      { key: "healthReport", icon: FileText },
+      { key: "whiteLabelReports", icon: Award },
+      { key: "geoTrend", icon: TrendingUp },
+      { key: "knowledgeBase", icon: Database }
+    ]
+  }
+];
+
+const MENU_FEATURES = MENU_GROUPS.flatMap((g) => g.items);
 
 export function Header() {
   const t = useTranslations("nav");
@@ -81,38 +126,52 @@ export function Header() {
               </button>
 
               {featOpen && (
-                <div className="absolute left-1/2 -translate-x-1/2 top-full pt-2 w-[540px]">
-                  <div className="rounded-2xl border border-ink-100 bg-white shadow-2xl shadow-ink-900/10 p-3">
-                    <div className="grid grid-cols-2 gap-1">
-                      {MENU_FEATURES.map(({ key, icon: Icon }) => (
-                        <Link
-                          key={key}
-                          href={`/features#${key}`}
-                          onClick={() => setFeatOpen(false)}
-                          className="group flex items-start gap-3 rounded-xl p-3 hover:bg-brand-50 transition"
-                        >
-                          <span className="mt-0.5 flex-shrink-0 w-9 h-9 rounded-lg bg-gradient-to-br from-brand-100 to-brand-200 text-brand-700 grid place-items-center group-hover:from-brand-500 group-hover:to-brand-600 group-hover:text-white transition">
-                            <Icon className="w-4.5 h-4.5 w-[18px] h-[18px]" />
-                          </span>
-                          <span>
-                            <span className="block text-sm font-semibold text-ink-900">
-                              {tf(`${key}.title` as any)}
-                            </span>
-                            <span className="mt-0.5 block text-xs leading-snug text-ink-500 line-clamp-2">
-                              {tf(`${key}.desc` as any)}
-                            </span>
-                          </span>
-                        </Link>
+                <div className="absolute left-1/2 -translate-x-1/2 top-full pt-2 w-[min(92vw,940px)]">
+                  <div className="rounded-2xl border border-ink-100 bg-white shadow-2xl shadow-ink-900/10 p-4">
+                    <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-1">
+                      {MENU_GROUPS.map((group) => (
+                        <div key={group.key}>
+                          <div className="px-2 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-ink-400">
+                            {t(`menuGroups.${group.key}` as any)}
+                          </div>
+                          {group.items.map(({ key, icon: Icon }) => (
+                            <Link
+                              key={key}
+                              href={`/features#${key}`}
+                              onClick={() => setFeatOpen(false)}
+                              className="group flex items-center gap-2.5 rounded-xl px-2 py-2 hover:bg-brand-50 transition"
+                            >
+                              <span className="flex-shrink-0 w-8 h-8 rounded-lg bg-gradient-to-br from-brand-100 to-brand-200 text-brand-700 grid place-items-center group-hover:from-brand-500 group-hover:to-brand-600 group-hover:text-white transition">
+                                <Icon className="w-[16px] h-[16px]" />
+                              </span>
+                              <span className="block text-sm font-semibold text-ink-800 leading-tight">
+                                {tf(`${key}.title` as any)}
+                              </span>
+                            </Link>
+                          ))}
+                        </div>
                       ))}
                     </div>
-                    <Link
-                      href="/features"
-                      onClick={() => setFeatOpen(false)}
-                      className="mt-2 flex items-center justify-center gap-1.5 rounded-xl border border-ink-100 px-3 py-2.5 text-sm font-semibold text-brand-700 hover:bg-brand-50 transition"
-                    >
-                      {t("allFeatures")}
-                      <ArrowRight className="w-4 h-4" />
-                    </Link>
+                    <div className="mt-3 flex flex-col sm:flex-row gap-2">
+                      <Link
+                        href="/features"
+                        onClick={() => setFeatOpen(false)}
+                        className="flex-1 flex items-center justify-center gap-1.5 rounded-xl border border-ink-100 px-3 py-2.5 text-sm font-semibold text-brand-700 hover:bg-brand-50 transition"
+                      >
+                        {t("allFeatures")}
+                        <ArrowRight className="w-4 h-4" />
+                      </Link>
+                      <a
+                        href="https://doc.autorepai.com"
+                        target="_blank"
+                        rel="noopener"
+                        onClick={() => setFeatOpen(false)}
+                        className="flex-1 flex items-center justify-center gap-1.5 rounded-xl border border-ink-100 px-3 py-2.5 text-sm font-semibold text-ink-700 hover:bg-ink-50 transition"
+                      >
+                        {t("docs")}
+                        <ArrowRight className="w-4 h-4" />
+                      </a>
+                    </div>
                   </div>
                 </div>
               )}
@@ -136,6 +195,10 @@ export function Header() {
 
           <div className="flex items-center gap-2">
             <LanguageSwitcher />
+            <FreemiusBuy className="hidden lg:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-ink-200 text-ink-800 text-sm font-semibold hover:border-brand-300 hover:text-brand-700 transition">
+              <Rocket className="w-4 h-4" />
+              {t("getPro")}
+            </FreemiusBuy>
             <a
               href="https://wordpress.org/plugins/auto-repai-ai-content-generator/"
               target="_blank"
@@ -210,6 +273,10 @@ export function Header() {
               <Download className="w-4 h-4" />
               {t("install")}
             </a>
+            <FreemiusBuy className="mt-1 inline-flex items-center gap-1.5 justify-center px-4 py-2.5 rounded-lg border border-ink-200 text-ink-800 text-sm font-semibold">
+              <Rocket className="w-4 h-4" />
+              {t("getPro")}
+            </FreemiusBuy>
           </div>
         )}
       </div>

@@ -16,7 +16,14 @@
     "closeMenu": "Close menu",
     "language": "Language",
     "changelog": "Changelog",
-    "allFeatures": "All features"
+    "allFeatures": "All features",
+    "getPro": "Get Pro",
+    "menuGroups": {
+      "create": "Create",
+      "repair": "Repair & rank",
+      "visitors": "Visitors & leads",
+      "agency": "Agency & reporting"
+    }
   },
   "hero": {
     "badge": "WordPress Plugin · v2.1",
@@ -162,6 +169,14 @@
     "autoRepair": {
       "title": "Repair & optimize old content",
       "desc": "Refresh existing posts for better SEO, tags and readability in one click."
+    },
+    "aiVisibility": {
+      "title": "AI Visibility (GEO)",
+      "desc": "Score every post for AI-search citability and watch the site-wide trend climb."
+    },
+    "healthReport": {
+      "title": "Health Report",
+      "desc": "A printable GEO + accessibility report — white-label it with your agency brand in Pro."
     }
   },
   "providers": {
@@ -368,5 +383,38 @@
     "bonus": "Publishing llms.txt helps AI crawlers find your best content, but they still need a reason to quote it. The same free plugin scores each post for citability and shows exactly what to improve.",
     "ctaTitle": "Generate your llms.txt free",
     "ctaText": "No account, no subscription. Install the plugin and click one button."
+  },
+  "how": {
+    "eyebrow": "How Auto RepAI works",
+    "title": "Generate, repair and prove it — inside WordPress",
+    "subtitle": "Auto RepAI is not another “write me a post” button. It scores what you already have, repairs it with AI, keeps it repaired on a schedule, and hands you a report that shows the progress.",
+    "note": "Your prompts go straight from your server to your AI provider using your own key. Nothing passes through our servers, and there are no usage caps in the free plugin.",
+    "install": {
+      "title": "Install the free plugin",
+      "desc": "Two minutes from WordPress.org — no account, no credit card, no subscription."
+    },
+    "connect": {
+      "title": "Connect your own key",
+      "desc": "Paste an OpenAI key (Pro adds 7 more providers) and click Test Connection. You pay the provider directly for what you use."
+    },
+    "scan": {
+      "title": "Scan and repair",
+      "desc": "Score every post for AI visibility and accessibility, find thin product pages and images with no alt text — then let AI fix them."
+    },
+    "automate": {
+      "title": "Automate and report",
+      "desc": "Put repairs on autopilot, publish on a schedule, and print a branded health report for your client or your boss."
+    }
+  },
+  "integrations": {
+    "title": "Works with the tools you already use",
+    "subtitle": "Auto RepAI writes into your SEO plugin, reads from your favourite sources and notifies the tools your team lives in.",
+    "trademarks": "All product names, logos and brands are property of their respective owners and are shown to indicate compatibility only.",
+    "groups": {
+      "platform": "Platform",
+      "seo": "SEO plugins",
+      "sources": "Content sources",
+      "workflow": "Workflow & alerts"
+    }
   }
 }

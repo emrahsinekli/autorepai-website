@@ -16,7 +16,14 @@
     "closeMenu": "关闭菜单",
     "language": "语言",
     "changelog": "更新日志",
-    "allFeatures": "全部功能"
+    "allFeatures": "全部功能",
+    "getPro": "获取 Pro",
+    "menuGroups": {
+      "create": "创作",
+      "repair": "修复与排名",
+      "visitors": "访客与线索",
+      "agency": "代理与报告"
+    }
   },
   "hero": {
     "badge": "WordPress 插件 · v2.1",
@@ -162,6 +169,14 @@
     "autoRepair": {
       "title": "修复并优化旧内容",
       "desc": "一键刷新现有文章，提升 SEO、标签和可读性。"
+    },
+    "aiVisibility": {
+      "title": "AI 可见度 (GEO)",
+      "desc": "为每篇文章的被引用潜力打分，并观察全站趋势。"
+    },
+    "healthReport": {
+      "title": "健康报告",
+      "desc": "可打印的 GEO 与无障碍报告——Pro 支持白标。"
     }
   },
   "providers": {
@@ -368,5 +383,38 @@
     "bonus": "发布 llms.txt 有助于 AI 找到你最好的内容，但它们还需要引用你的理由。同一个免费插件会为每篇文章评分并指出改进点。",
     "ctaTitle": "免费生成你的 llms.txt",
     "ctaText": "无需账号，无需订阅。安装插件，点一下按钮。"
+  },
+  "how": {
+    "eyebrow": "Auto RepAI 如何工作",
+    "title": "生成、修复并用数据证明——全部在 WordPress 内",
+    "subtitle": "Auto RepAI 不只是又一个“帮我写文章”的按钮。它为你已有的内容打分，用 AI 修复，按计划持续维护，并交付能证明成效的报告。",
+    "note": "请求使用你自己的密钥，从你的服务器直连 AI 提供商。数据不经过我们的服务器，免费版没有使用上限。",
+    "install": {
+      "title": "安装免费插件",
+      "desc": "从 WordPress.org 两分钟搞定——无需账号、无需信用卡、无需订阅。"
+    },
+    "connect": {
+      "title": "连接你的密钥",
+      "desc": "粘贴 OpenAI 密钥并测试连接（Pro 再增加 7 家）。用多少直接付给提供商。"
+    },
+    "scan": {
+      "title": "扫描并修复",
+      "desc": "为每篇文章的 AI 可见度与无障碍打分，找出内容单薄的商品页和缺少替代文本的图片——交给 AI 修复。"
+    },
+    "automate": {
+      "title": "自动化并出具报告",
+      "desc": "让修复自动驾驶、按计划发布，并打印带你品牌的健康报告。"
+    }
+  },
+  "integrations": {
+    "title": "与你现有的工具协同",
+    "subtitle": "Auto RepAI 会写入你的 SEO 插件、读取你常用的内容源，并通知团队日常使用的工具。",
+    "trademarks": "所有产品名称、标识与品牌均归各自所有者所有，此处仅用于说明兼容性。",
+    "groups": {
+      "platform": "平台",
+      "seo": "SEO 插件",
+      "sources": "内容来源",
+      "workflow": "流程与通知"
+    }
   }
 }
