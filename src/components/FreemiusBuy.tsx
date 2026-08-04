@@ -10,7 +10,13 @@ import { useCallback, useEffect, useRef, useState } from "react";
 
 const PLUGIN_ID = "18557";
 const PUBLIC_KEY = "pk_e60948582b074a3cd02fdd35a345a";
+/** Freemius plan ids: free download opt-in vs. the paid Professional plan. */
+const PLAN_FREE = "30681";
+const PLAN_PRO = "37154";
 const FALLBACK_URL = `https://checkout.freemius.com/plugin/${PLUGIN_ID}/`;
+const FALLBACK_FREE = `https://checkout.freemius.com/mode/dialog/plugin/${PLUGIN_ID}/plan/${PLAN_FREE}/`;
+const WPORG_URL =
+  "https://wordpress.org/plugins/auto-repai-ai-content-generator/";
 
 declare global {
   interface Window {
@@ -27,11 +33,14 @@ declare global {
 export function FreemiusBuy({
   children,
   className,
-  trial = true
+  trial = true,
+  plan = "pro"
 }: {
   children: React.ReactNode;
   className?: string;
   trial?: boolean;
+  /** "pro" opens the paid checkout, "free" opens the email-gated download. */
+  plan?: "pro" | "free";
 }) {
   const [ready, setReady] = useState(false);
   const handler = useRef<{ open: (o?: Record<string, unknown>) => void } | null>(null);
@@ -66,17 +75,35 @@ export function FreemiusBuy({
           public_key: PUBLIC_KEY
         });
       }
+      if (plan === "free") {
+        // Email-gated free download: same dialog customers see for Pro, but
+        // it hands over the wordpress.org build instead of taking payment.
+        handler.current.open({
+          name: "Auto RepAI",
+          plan_id: PLAN_FREE,
+          licenses: 1,
+          success: () => window.open(WPORG_URL, "_blank", "noopener")
+        });
+        return;
+      }
       handler.current.open({
         name: "Auto RepAI Professional",
+        plan_id: PLAN_PRO,
         licenses: 1,
         ...(trial ? { trial: "free" } : {})
       });
     },
-    [ready, trial]
+    [ready, trial, plan]
   );
 
   return (
-    <a href={FALLBACK_URL} target="_blank" rel="noopener" onClick={open} className={className}>
+    <a
+      href={plan === "free" ? FALLBACK_FREE : FALLBACK_URL}
+      target="_blank"
+      rel="noopener"
+      onClick={open}
+      className={className}
+    >
       {children}
     </a>
   );

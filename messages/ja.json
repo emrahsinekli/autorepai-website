@@ -23,7 +23,8 @@
       "repair": "修復と上位表示",
       "visitors": "訪問者とリード",
       "agency": "代理店・レポート"
-    }
+    },
+    "demos": "デモ"
   },
   "hero": {
     "badge": "WordPressプラグイン · v2.1",
@@ -434,5 +435,91 @@
     "noReviewsTitle": "まだレビューがありません — 最初の一件を書きませんか？",
     "noReviewsBody": "Auto RepAI はまだ新しく、レビューは公開・永続的なものなので、ここには本物のレビューだけを掲載します。もし本プラグインが役に立ったなら、WordPress.org での率直な数行がどんな広告よりも他のサイト運営者の助けになります。",
     "leaveReview": "WordPress.org にレビューを書く"
+  },
+  "demos": {
+    "badge": "Live demos",
+    "title": "Try the AI before you install anything",
+    "subtitle": "These are the same AI Forms you get inside WordPress — running here on our key so you can judge the output, not a screenshot.",
+    "note": "No sign-up. A few runs per visitor per hour; the plugin itself has no limits and uses your own API key.",
+    "run": "生成",
+    "working": "生成中…",
+    "result": "結果",
+    "copy": "コピー",
+    "copied": "コピーしました",
+    "errorRate": "Demo limit reached for now — try again in an hour, or install the free plugin and run it with your own key (no limits).",
+    "errorOffline": "The live demo is temporarily unavailable. The plugin itself is unaffected.",
+    "errorGeneric": "Something went wrong. Please try again.",
+    "disclaimer": "Output is AI-generated — review before publishing.",
+    "ctaTitle": "Like what it wrote?",
+    "ctaBody": "Install the free plugin and run this on your own site with your own API key — no caps, no subscription.",
+    "ctaPro": "See Pro",
+    "f": {
+      "topic": "Topic",
+      "audience": "Audience",
+      "goal": "Goal",
+      "tone": "Tone",
+      "keywords": "Keywords",
+      "product": "Product",
+      "benefits": "Key facts & benefits",
+      "message": "Customer message",
+      "context": "What we know",
+      "next": "Next step we can offer",
+      "page": "Page / product",
+      "keyword": "Focus keyword"
+    },
+    "opt": {
+      "educate": "Educate",
+      "convert": "Convert",
+      "rank": "Rank",
+      "practical": "Clear and practical",
+      "friendly": "Friendly",
+      "formal": "Formal",
+      "premium": "Premium"
+    },
+    "blogBrief": {
+      "title": "Blog Brief Builder",
+      "desc": "Turn a topic into an outline, search intent, key points and FAQs.",
+      "phTopic": "e.g. AI chatbots for WooCommerce stores",
+      "phAudience": "e.g. store owners",
+      "phKeywords": "e.g. chatbot, support, product questions"
+    },
+    "productCopy": {
+      "title": "Product Copy Generator",
+      "desc": "Generate product page copy from real facts — never invented specs.",
+      "phProduct": "e.g. Linen tea towel set (4 pieces)",
+      "phBenefits": "e.g. 100% European linen, 50x70cm, quick-drying, machine washable at 40°",
+      "phAudience": "e.g. home cooks who care about materials"
+    },
+    "supportReply": {
+      "title": "Support Reply Writer",
+      "desc": "Draft a clear customer reply from the message, context and next step.",
+      "phMessage": "e.g. My order arrived with one item missing and nobody answered my email.",
+      "phContext": "e.g. Order shipped in two parcels; second parcel is delayed at customs",
+      "phNext": "e.g. Send tracking for parcel 2 and offer a refund if it does not arrive in 5 days"
+    },
+    "seoSnippet": {
+      "title": "Search Snippet Generator",
+      "desc": "Title tags, meta descriptions, slug and an excerpt that earn the click.",
+      "phPage": "e.g. Guide to fixing thin product descriptions",
+      "phKeyword": "e.g. product description SEO",
+      "phAudience": "e.g. WooCommerce store owners"
+    }
+  },
+  "chat": {
+    "open": "AI に質問",
+    "title": "Auto RepAI assistant",
+    "subtitle": "Answers from our documentation",
+    "greeting": "Hi! Ask me anything about Auto RepAI — features, pricing, or how a module works. I answer only from our documentation.",
+    "placeholder": "質問を入力…",
+    "send": "送信",
+    "errorRate": "I have hit the demo limit for now. Please try again in an hour or email support@autorepai.com.",
+    "errorOffline": "The assistant is temporarily unavailable — email support@autorepai.com and a human will answer.",
+    "errorGeneric": "Something went wrong. Please try again.",
+    "footer": "This is the same chatbot module you get in Pro.",
+    "suggestions": [
+      "What does the free version include?",
+      "How much is Pro?",
+      "What is AI Visibility (GEO)?"
+    ]
   }
 }

@@ -23,7 +23,8 @@
       "repair": "Onar ve yüksel",
       "visitors": "Ziyaretçi ve müşteri",
       "agency": "Ajans ve raporlama"
-    }
+    },
+    "demos": "Demolar"
   },
   "hero": {
     "badge": "WordPress Eklentisi · v2.1",
@@ -434,5 +435,91 @@
     "noReviewsTitle": "Henüz yorum yok — ilk sen olmak ister misin?",
     "noReviewsBody": "Auto RepAI yeni bir eklenti ve her yorum herkese açık ve kalıcı olduğu için burada yalnızca gerçek yorumları gösteriyoruz. Eklenti sende bir şeyi onardıysa, WordPress.org’a yazacağın birkaç dürüst cümle, satın alabileceğimiz her reklamdan daha çok işe yarar.",
     "leaveReview": "WordPress.org’da yorum yaz"
+  },
+  "demos": {
+    "badge": "Canlı demolar",
+    "title": "Kurmadan önce yapay zekâyı deneyin",
+    "subtitle": "Bunlar WordPress içinde aldığınız AI Formların aynısı — ekran görüntüsü değil, gerçek çıktı görün diye bizim anahtarımızla çalışıyor.",
+    "note": "Kayıt yok. Ziyaretçi başına saatte birkaç deneme; eklentinin kendisinde sınır yoktur ve kendi anahtarınızı kullanır.",
+    "run": "Üret",
+    "working": "Üretiliyor…",
+    "result": "Sonuç",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "errorRate": "Demo limitine ulaşıldı — bir saat sonra tekrar deneyin ya da ücretsiz eklentiyi kurup kendi anahtarınızla sınırsız çalıştırın.",
+    "errorOffline": "Canlı demo geçici olarak kullanılamıyor. Eklentinin kendisi bundan etkilenmez.",
+    "errorGeneric": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
+    "disclaimer": "Çıktı yapay zekâ üretimidir — yayınlamadan önce gözden geçirin.",
+    "ctaTitle": "Yazdığını beğendiniz mi?",
+    "ctaBody": "Ücretsiz eklentiyi kurun ve bunu kendi sitenizde, kendi API anahtarınızla çalıştırın — sınır yok, abonelik yok.",
+    "ctaPro": "Pro'yu gör",
+    "f": {
+      "topic": "Konu",
+      "audience": "Hedef kitle",
+      "goal": "Amaç",
+      "tone": "Üslup",
+      "keywords": "Anahtar kelimeler",
+      "product": "Ürün",
+      "benefits": "Gerçek özellikler ve faydalar",
+      "message": "Müşteri mesajı",
+      "context": "Bildiklerimiz",
+      "next": "Sunabileceğimiz adım",
+      "page": "Sayfa / ürün",
+      "keyword": "Odak kelime"
+    },
+    "opt": {
+      "educate": "Bilgilendir",
+      "convert": "Dönüşüm",
+      "rank": "Sıralama",
+      "practical": "Net ve pratik",
+      "friendly": "Samimi",
+      "formal": "Resmî",
+      "premium": "Premium"
+    },
+    "blogBrief": {
+      "title": "Blog Brief Oluşturucu",
+      "desc": "Bir konuyu başlık planı, arama niyeti, ana noktalar ve SSS’ye dönüştürün.",
+      "phTopic": "örn. WooCommerce mağazaları için AI sohbet botları",
+      "phAudience": "örn. mağaza sahipleri",
+      "phKeywords": "örn. chatbot, destek, ürün soruları"
+    },
+    "productCopy": {
+      "title": "Ürün Metni Üretici",
+      "desc": "Gerçek bilgilerden ürün metni üretin — uydurma özellik yok.",
+      "phProduct": "örn. Keten mutfak havlusu seti (4 parça)",
+      "phBenefits": "örn. %100 Avrupa keteni, 50x70 cm, çabuk kurur, 40°’de makinede yıkanır",
+      "phAudience": "örn. malzemeye önem veren ev aşçıları"
+    },
+    "supportReply": {
+      "title": "Destek Yanıtı Yazarı",
+      "desc": "Mesaj, bağlam ve sonraki adımdan net bir müşteri yanıtı hazırlayın.",
+      "phMessage": "örn. Siparişim bir ürün eksik geldi ve e-postama kimse dönmedi.",
+      "phContext": "örn. Sipariş iki kolide gönderildi; ikinci koli gümrükte bekliyor",
+      "phNext": "örn. 2. koli takip numarasını gönder, 5 günde ulaşmazsa iade teklif et"
+    },
+    "seoSnippet": {
+      "title": "Arama Snippet Üretici",
+      "desc": "Tıklanma getiren başlık etiketleri, meta açıklamalar, slug ve özet.",
+      "phPage": "örn. Zayıf ürün açıklamalarını düzeltme rehberi",
+      "phKeyword": "örn. ürün açıklaması SEO",
+      "phAudience": "örn. WooCommerce mağaza sahipleri"
+    }
+  },
+  "chat": {
+    "open": "Yapay zekâya sor",
+    "title": "Auto RepAI asistanı",
+    "subtitle": "Dokümantasyonumuzdan yanıtlar",
+    "greeting": "Merhaba! Auto RepAI hakkında her şeyi sorabilirsiniz — özellikler, fiyatlar veya bir modülün nasıl çalıştığı. Yalnızca kendi dokümantasyonumuzdan yanıtlarım.",
+    "placeholder": "Sorunuzu yazın…",
+    "send": "Gönder",
+    "errorRate": "Şimdilik demo limitine ulaştım. Bir saat sonra tekrar deneyin veya support@autorepai.com adresine yazın.",
+    "errorOffline": "Asistan geçici olarak kullanılamıyor — support@autorepai.com adresine yazın, bir insan yanıtlasın.",
+    "errorGeneric": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
+    "footer": "Bu, Pro'da aldığınız sohbet botu modülünün aynısıdır.",
+    "suggestions": [
+      "Ücretsiz sürümde neler var?",
+      "Pro ne kadar?",
+      "AI Görünürlük (GEO) nedir?"
+    ]
   }
 }

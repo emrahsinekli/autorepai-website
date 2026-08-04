@@ -177,6 +177,12 @@ export function Header() {
               )}
             </div>
 
+            <Link
+              href="/demos"
+              className="px-3.5 py-2 rounded-lg text-sm font-medium text-ink-600 hover:text-ink-900 hover:bg-ink-100 transition"
+            >
+              {t("demos")}
+            </Link>
             <a
               href="https://doc.autorepai.com"
               target="_blank"
@@ -199,15 +205,13 @@ export function Header() {
               <Rocket className="w-4 h-4" />
               {t("getPro")}
             </FreemiusBuy>
-            <a
-              href="https://wordpress.org/plugins/auto-repai-ai-content-generator/"
-              target="_blank"
-              rel="noopener"
+            <FreemiusBuy
+              plan="free"
               className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-gradient-to-r from-brand-500 to-brand-600 text-white text-sm font-semibold shadow-md shadow-brand-500/20 hover:shadow-lg hover:shadow-brand-500/40 transition"
             >
               <Download className="w-4 h-4" />
               {t("install")}
-            </a>
+            </FreemiusBuy>
             <button
               onClick={() => setOpen(!open)}
               aria-label={open ? t("closeMenu") : t("openMenu")}
@@ -248,6 +252,13 @@ export function Header() {
             >
               {t("allFeatures")} →
             </Link>
+            <Link
+              href="/demos"
+              onClick={() => setOpen(false)}
+              className="px-3.5 py-2.5 rounded-lg text-sm font-medium text-ink-700 hover:bg-ink-100"
+            >
+              {t("demos")}
+            </Link>
             <a
               href="https://doc.autorepai.com"
               target="_blank"
@@ -264,15 +275,13 @@ export function Header() {
             >
               {t("changelog")}
             </Link>
-            <a
-              href="https://wordpress.org/plugins/auto-repai-ai-content-generator/"
-              target="_blank"
-              rel="noopener"
+            <FreemiusBuy
+              plan="free"
               className="mt-2 inline-flex items-center gap-1.5 justify-center px-4 py-2.5 rounded-lg bg-gradient-to-r from-brand-500 to-brand-600 text-white text-sm font-semibold"
             >
               <Download className="w-4 h-4" />
               {t("install")}
-            </a>
+            </FreemiusBuy>
             <FreemiusBuy className="mt-1 inline-flex items-center gap-1.5 justify-center px-4 py-2.5 rounded-lg border border-ink-200 text-ink-800 text-sm font-semibold">
               <Rocket className="w-4 h-4" />
               {t("getPro")}

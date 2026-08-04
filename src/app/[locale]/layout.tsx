@@ -8,6 +8,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { StructuredData } from "@/components/StructuredData";
 import { HashScroll } from "@/components/HashScroll";
+import { ChatWidget } from "@/components/ChatWidget";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import "../globals.css";
@@ -105,6 +106,20 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   const dir = localeNames[locale]?.dir ?? "ltr";
+  const tChat = await getTranslations({ locale, namespace: "chat" });
+  const chatLabels = {
+    open: tChat("open"),
+    title: tChat("title"),
+    subtitle: tChat("subtitle"),
+    greeting: tChat("greeting"),
+    placeholder: tChat("placeholder"),
+    send: tChat("send"),
+    errorRate: tChat("errorRate"),
+    errorOffline: tChat("errorOffline"),
+    errorGeneric: tChat("errorGeneric"),
+    footer: tChat("footer"),
+    suggestions: tChat.raw("suggestions") as string[]
+  };
 
   return (
     <html lang={locale} dir={dir} className={inter.variable}>
@@ -119,6 +134,7 @@ export default async function LocaleLayout({
             <main className="flex-1">{children}</main>
             <Footer />
           </div>
+          <ChatWidget labels={chatLabels} />
         </NextIntlClientProvider>
         <Analytics />
         <SpeedInsights />
