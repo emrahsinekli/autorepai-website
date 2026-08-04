@@ -118,12 +118,14 @@ export function Header() {
               )}
             </div>
 
-            <Link
-              href="/docs"
+            <a
+              href="https://doc.autorepai.com"
+              target="_blank"
+              rel="noopener"
               className="px-3.5 py-2 rounded-lg text-sm font-medium text-ink-600 hover:text-ink-900 hover:bg-ink-100 transition"
             >
               {t("docs")}
-            </Link>
+            </a>
             <Link
               href="/changelog"
               className="px-3.5 py-2 rounded-lg text-sm font-medium text-ink-600 hover:text-ink-900 hover:bg-ink-100 transition"
@@ -183,13 +185,15 @@ export function Header() {
             >
               {t("allFeatures")} →
             </Link>
-            <Link
-              href="/docs"
+            <a
+              href="https://doc.autorepai.com"
+              target="_blank"
+              rel="noopener"
               onClick={() => setOpen(false)}
               className="px-3.5 py-2.5 rounded-lg text-sm font-medium text-ink-700 hover:bg-ink-100"
             >
               {t("docs")}
-            </Link>
+            </a>
             <Link
               href="/changelog"
               onClick={() => setOpen(false)}

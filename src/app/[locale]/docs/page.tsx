@@ -114,7 +114,7 @@ export default async function DocsPage({
           {/* Full documentation site */}
           <div className="mt-6">
             <a
-              href="https://emrahsinekli.github.io/autorepai-docs/"
+              href="https://doc.autorepai.com"
               target="_blank"
               rel="noopener"
               className="inline-flex items-center gap-2 justify-center px-6 py-3 rounded-xl bg-gradient-to-r from-brand-600 to-brand-500 text-white font-semibold shadow-lg shadow-brand-500/25 hover:opacity-95 transition"

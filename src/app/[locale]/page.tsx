@@ -346,13 +346,15 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   <Download className="w-5 h-5" />
                   {tCta("button")}
                 </a>
-                <Link
-                  href="/docs"
+                <a
+                  href="https://doc.autorepai.com"
+                  target="_blank"
+                  rel="noopener"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 text-white font-semibold border border-white/20 hover:bg-white/20 transition"
                 >
                   {tCta("secondary")}
                   <ArrowRight className="w-4 h-4" />
-                </Link>
+                </a>
               </div>
             </div>
           </div>

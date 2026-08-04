@@ -35,9 +35,14 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/docs" className="text-ink-600 hover:text-ink-900">
+                <a
+                  href="https://doc.autorepai.com"
+                  target="_blank"
+                  rel="noopener"
+                  className="text-ink-600 hover:text-ink-900"
+                >
                   {t("docs")}
-                </Link>
+                </a>
               </li>
               <li>
                 <Link href="/changelog" className="text-ink-600 hover:text-ink-900">
