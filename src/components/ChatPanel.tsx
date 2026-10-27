@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Send, Loader2, RefreshCw, Sparkles } from "lucide-react";
+import { Markdown } from "./Markdown";
 
 export type ChatLabels = {
   open: string;
@@ -35,59 +36,6 @@ export function BotAvatar({ className = "h-8 w-8" }: { className?: string }) {
         <path d="M8.5 13h7" />
       </svg>
     </span>
-  );
-}
-
-/** Minimal, safe formatter: **bold**, `code`, bullet lines, paragraphs. */
-function Rich({ text }: { text: string }) {
-  const blocks = text.split(/\n{2,}/);
-  const inline = (s: string, key: number) => {
-    const parts = s.split(/(\*\*[^*]+\*\*|`[^`]+`)/g).filter(Boolean);
-    return (
-      <span key={key}>
-        {parts.map((p, i) =>
-          p.startsWith("**") && p.endsWith("**") ? (
-            <strong key={i} className="font-semibold">
-              {p.slice(2, -2)}
-            </strong>
-          ) : p.startsWith("`") && p.endsWith("`") ? (
-            <code key={i} className="rounded bg-ink-100 px-1 py-0.5 text-[12px]">
-              {p.slice(1, -1)}
-            </code>
-          ) : (
-            <span key={i}>{p}</span>
-          )
-        )}
-      </span>
-    );
-  };
-
-  return (
-    <>
-      {blocks.map((b, bi) => {
-        const lines = b.split("\n");
-        const isList = lines.every((l) => /^\s*[-*•]\s+/.test(l)) && lines.length > 1;
-        if (isList) {
-          return (
-            <ul key={bi} className="my-1 list-disc space-y-1 pl-4">
-              {lines.map((l, li) => (
-                <li key={li}>{inline(l.replace(/^\s*[-*•]\s+/, ""), li)}</li>
-              ))}
-            </ul>
-          );
-        }
-        return (
-          <p key={bi} className={bi ? "mt-2" : ""}>
-            {lines.map((l, li) => (
-              <span key={li}>
-                {inline(l, li)}
-                {li < lines.length - 1 && <br />}
-              </span>
-            ))}
-          </p>
-        );
-      })}
-    </>
   );
 }
 
@@ -148,6 +96,14 @@ export function ChatPanel({
     if (autoFocus) inputRef.current?.focus();
   }, [autoFocus]);
 
+  // Grow the box with the text instead of showing a scrollbar in a 1-line field.
+  useEffect(() => {
+    const el = inputRef.current;
+    if (!el) return;
+    el.style.height = "auto";
+    el.style.height = Math.min(el.scrollHeight, 120) + "px";
+  }, [input]);
+
   const ask = useCallback(
     async (text: string) => {
       const question = text.trim();
@@ -202,7 +158,11 @@ export function ChatPanel({
                     : "rounded-tl-sm bg-white text-ink-800 shadow-sm ring-1 ring-ink-100"
                 }`}
               >
-                {m.role === "assistant" ? <Rich text={m.content} /> : m.content}
+                {m.role === "assistant" ? (
+                  <Markdown text={m.content} className="!text-[13.5px] text-ink-800" />
+                ) : (
+                  m.content
+                )}
               </div>
               <div className="mt-1 px-1 text-[10px] text-ink-400">{timeOf(m.at)}</div>
             </div>
@@ -212,15 +172,17 @@ export function ChatPanel({
         {busy && (
           <div className="flex gap-2.5">
             <BotAvatar className="h-8 w-8" />
-            <div className="inline-flex items-center gap-1.5 rounded-2xl rounded-tl-sm bg-white px-4 py-3 shadow-sm ring-1 ring-ink-100">
-              <span className="sr-only">{labels.typing}</span>
-              {[0, 150, 300].map((d) => (
-                <span
-                  key={d}
-                  className="h-1.5 w-1.5 animate-bounce rounded-full bg-ink-300"
-                  style={{ animationDelay: `${d}ms` }}
-                />
-              ))}
+            <div className="inline-flex items-center gap-2 rounded-2xl rounded-tl-sm bg-white px-3.5 py-2.5 shadow-sm ring-1 ring-ink-100">
+              <span className="flex items-center gap-1" aria-hidden="true">
+                {[0, 180, 360].map((d) => (
+                  <span
+                    key={d}
+                    className="block h-2 w-2 animate-typing rounded-full bg-brand-500"
+                    style={{ animationDelay: `${d}ms` }}
+                  />
+                ))}
+              </span>
+              <span className="text-[12px] font-medium text-ink-500">{labels.typing}</span>
             </div>
           </div>
         )}
@@ -232,7 +194,7 @@ export function ChatPanel({
                 key={s}
                 type="button"
                 onClick={() => ask(s)}
-                className="inline-flex items-center gap-1.5 rounded-full border border-ink-200 bg-white px-3 py-1.5 text-[12px] font-medium text-ink-600 transition hover:border-brand-300 hover:text-brand-700"
+                className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-ink-200 bg-white px-3.5 py-2 text-[12px] font-medium text-ink-600 transition hover:border-brand-300 hover:text-brand-700"
               >
                 <Sparkles className="h-3 w-3 text-brand-400" />
                 {s}
@@ -254,11 +216,7 @@ export function ChatPanel({
             ref={inputRef}
             value={input}
             rows={1}
-            onChange={(e) => {
-              setInput(e.target.value);
-              e.target.style.height = "auto";
-              e.target.style.height = Math.min(e.target.scrollHeight, 120) + "px";
-            }}
+            onChange={(e) => setInput(e.target.value)}
             onKeyDown={(e) => {
               if (e.key === "Enter" && !e.shiftKey) {
                 e.preventDefault();
@@ -267,7 +225,7 @@ export function ChatPanel({
             }}
             placeholder={labels.placeholder}
             maxLength={500}
-            className="max-h-[120px] flex-1 resize-none rounded-xl border border-ink-200 px-3.5 py-2.5 text-sm leading-relaxed outline-none transition focus:border-brand-400 focus:ring-2 focus:ring-brand-100"
+            className="no-scrollbar max-h-[120px] min-h-[42px] flex-1 resize-none overflow-y-auto rounded-xl border border-ink-200 px-3.5 py-2.5 text-sm leading-relaxed outline-none transition focus:border-brand-400 focus:ring-2 focus:ring-brand-100"
           />
           <button
             type="submit"
@@ -278,12 +236,12 @@ export function ChatPanel({
             {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
           </button>
         </div>
-        <div className="mt-1.5 flex items-center justify-between px-1">
-          <span className="text-[10px] text-ink-400">{labels.hint}</span>
+        <div className="mt-0.5 flex items-center justify-between px-1">
+          <span className="text-[11px] text-ink-400">{labels.hint}</span>
           <button
             type="button"
             onClick={() => setMsgs([{ ...greeting, at: Date.now() }])}
-            className="inline-flex items-center gap-1 text-[10px] text-ink-400 transition hover:text-ink-600"
+            className="inline-flex min-h-[36px] items-center gap-1 px-1 text-[11px] text-ink-400 transition hover:text-ink-600"
           >
             <RefreshCw className="h-3 w-3" />
             {labels.reset}

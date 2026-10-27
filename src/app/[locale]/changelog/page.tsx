@@ -34,7 +34,7 @@ export default async function ChangelogPage({
           {t("changelog")}
         </h1>
         <p className="mt-4 text-lg text-ink-600">
-          Auto RepAI — release notes.
+          AISiteVolt — release notes.
         </p>
 
         <ol className="mt-12 relative border-l-2 border-ink-100 space-y-10">

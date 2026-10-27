@@ -1,6 +1,6 @@
-# Auto RepAI Website
+# AISiteVolt Website
 
-Marketing website for the Auto RepAI WordPress plugin, built with Next.js 16, TypeScript, Tailwind, and next-intl.
+Marketing website for the AISiteVolt WordPress plugin, built with Next.js 16, TypeScript, Tailwind, and next-intl.
 
 ## Features
 
@@ -42,7 +42,7 @@ Or connect the GitHub repo in Vercel dashboard — no env vars required.
 
 ## Custom domain
 
-Point `autorepai.com` to Vercel:
+Point `aisitevolt.com` to Vercel:
 
 - A record: `76.76.21.21`
 - CNAME (www): `cname.vercel-dns.com`

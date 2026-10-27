@@ -30,6 +30,7 @@ import {
 import { FreemiusBuy } from "./FreemiusBuy";
 import { Logo } from "./Logo";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { useBodyScrollLock } from "@/lib/useBodyScrollLock";
 
 /** Feature mega-menu, grouped by what the user is trying to get done. */
 const MENU_GROUPS = [
@@ -97,6 +98,32 @@ export function Header() {
     };
   }, []);
 
+  useBodyScrollLock(open);
+
+  // The floating chat button would otherwise sit on top of the open drawer.
+  useEffect(() => {
+    if (open) document.body.setAttribute("data-nav-open", "");
+    else document.body.removeAttribute("data-nav-open");
+    return () => document.body.removeAttribute("data-nav-open");
+  }, [open]);
+
+  // Escape closes it, and growing past the md breakpoint makes the drawer
+  // irrelevant — leaving it open would strand the scroll lock.
+  useEffect(() => {
+    if (!open) return;
+    function onKey(e: KeyboardEvent) {
+      if (e.key === "Escape") setOpen(false);
+    }
+    const mq = window.matchMedia("(min-width: 768px)");
+    const onDesktop = () => mq.matches && setOpen(false);
+    document.addEventListener("keydown", onKey);
+    mq.addEventListener("change", onDesktop);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      mq.removeEventListener("change", onDesktop);
+    };
+  }, [open]);
+
   return (
     <header className="sticky top-0 z-40 glass border-b border-ink-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -156,7 +183,7 @@ export function Header() {
                         <ArrowRight className="w-4 h-4" />
                       </Link>
                       <a
-                        href="https://doc.autorepai.com"
+                        href="https://doc.aisitevolt.com"
                         target="_blank"
                         rel="noopener"
                         onClick={() => setFeatOpen(false)}
@@ -178,7 +205,7 @@ export function Header() {
               {t("demos")}
             </Link>
             <a
-              href="https://doc.autorepai.com"
+              href="https://doc.aisitevolt.com"
               target="_blank"
               rel="noopener"
               className="px-3.5 py-2 rounded-lg text-sm font-medium text-ink-600 hover:text-ink-900 hover:bg-ink-100 transition"
@@ -209,7 +236,9 @@ export function Header() {
             <button
               onClick={() => setOpen(!open)}
               aria-label={open ? t("closeMenu") : t("openMenu")}
-              className="md:hidden p-2 rounded-lg hover:bg-ink-100"
+              aria-expanded={open}
+              aria-controls="mobile-nav"
+              className="md:hidden relative z-50 p-2 rounded-lg hover:bg-ink-100"
             >
               {open ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -217,7 +246,21 @@ export function Header() {
         </div>
 
         {open && (
-          <div className="md:hidden pb-4 flex flex-col gap-1">
+          <>
+            {/* The list is long enough to be taller than a phone screen. Kept in
+                the normal flow it stretched the sticky header itself, so it is a
+                fixed drawer under the bar with its own scroll instead. */}
+            <button
+              type="button"
+              aria-label={t("closeMenu")}
+              onClick={() => setOpen(false)}
+              className="md:hidden fixed inset-x-0 bottom-0 top-16 z-30 bg-ink-900/40 backdrop-blur-[2px]"
+            />
+            <div
+              id="mobile-nav"
+              className="md:hidden fixed inset-x-0 top-16 z-40 flex max-h-[calc(100dvh-4rem)] flex-col gap-1 overflow-y-auto overscroll-contain border-t border-ink-100 bg-white px-4 pb-4 shadow-xl"
+              style={{ paddingBottom: "max(1rem, env(safe-area-inset-bottom))" }}
+            >
 
             <div className="px-3.5 pt-2 pb-1 text-xs font-semibold uppercase tracking-wider text-ink-400">
               {t("features")}
@@ -248,7 +291,7 @@ export function Header() {
               {t("demos")}
             </Link>
             <a
-              href="https://doc.autorepai.com"
+              href="https://doc.aisitevolt.com"
               target="_blank"
               rel="noopener"
               onClick={() => setOpen(false)}
@@ -274,7 +317,8 @@ export function Header() {
               <Rocket className="w-4 h-4" />
               {t("getPro")}
             </FreemiusBuy>
-          </div>
+            </div>
+          </>
         )}
       </div>
     </header>

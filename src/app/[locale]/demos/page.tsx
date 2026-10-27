@@ -146,7 +146,7 @@ export default async function DemosPage({ params }: { params: Promise<{ locale: 
               </ul>
               <Link
                 href="/features#chatbot"
-                className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 hover:text-brand-800"
+                className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 min-h-[44px] py-2 hover:text-brand-800"
               >
                 {t("modChatbot.more")}
                 <ArrowRight className="h-4 w-4" />
@@ -186,7 +186,7 @@ export default async function DemosPage({ params }: { params: Promise<{ locale: 
 
           <Link
             href="/features#aiForms"
-            className="mt-8 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 hover:text-brand-800"
+            className="mt-8 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 min-h-[44px] py-2 hover:text-brand-800"
           >
             {t("modForms.more")}
             <ArrowRight className="h-4 w-4" />

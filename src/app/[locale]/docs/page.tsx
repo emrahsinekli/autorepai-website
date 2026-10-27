@@ -26,10 +26,10 @@ export async function generateMetadata({
 const FAQ = [
   {
     q: "Do I need to pay for AI usage?",
-    a: "You bring your own API key from any supported provider and pay that provider directly for what you use. Auto RepAI adds no markup and never proxies your requests."
+    a: "You bring your own API key from any supported provider and pay that provider directly for what you use. AISiteVolt adds no markup and never proxies your requests."
   },
   {
-    q: "Is my data sent to Auto RepAI servers?",
+    q: "Is my data sent to AISiteVolt servers?",
     a: "No. Every request goes straight from your WordPress site to the provider you chose, using your own key. We never store or see your prompts, content, or API keys."
   },
   {
@@ -114,7 +114,7 @@ export default async function DocsPage({
           {/* Full documentation site */}
           <div className="mt-6">
             <a
-              href="https://doc.autorepai.com"
+              href="https://doc.aisitevolt.com"
               target="_blank"
               rel="noopener"
               className="inline-flex items-center gap-2 justify-center px-6 py-3 rounded-xl bg-gradient-to-r from-brand-600 to-brand-500 text-white font-semibold shadow-lg shadow-brand-500/25 hover:opacity-95 transition"
@@ -136,7 +136,7 @@ export default async function DocsPage({
               <a
                 key={l.href}
                 href={l.href}
-                className="rounded-lg border border-ink-200 bg-white px-3.5 py-1.5 text-sm font-medium text-ink-600 hover:border-brand-300 hover:text-ink-900 transition"
+                className="inline-flex min-h-[44px] items-center rounded-lg border border-ink-200 bg-white px-3.5 py-1.5 text-sm font-medium text-ink-600 hover:border-brand-300 hover:text-ink-900 transition"
               >
                 {l.label}
               </a>
@@ -182,7 +182,7 @@ export default async function DocsPage({
               AI Providers &amp; Models
             </h2>
             <p className="mt-3 text-ink-600 leading-relaxed">
-              Auto RepAI works with every major AI provider. Bring your own API key — your prompts and
+              AISiteVolt works with every major AI provider. Bring your own API key — your prompts and
               content go straight to the provider you choose and never pass through our servers.
             </p>
             <div className="mt-6">

@@ -149,7 +149,7 @@ export default async function FeaturesPage({
                 {tCta("button")}
               </a>
               <a
-                href="https://doc.autorepai.com"
+                href="https://doc.aisitevolt.com"
                 target="_blank"
                 rel="noopener"
                 className="inline-flex items-center gap-2 justify-center px-6 py-3.5 rounded-xl bg-white/10 text-white font-semibold border border-white/20 hover:bg-white/20 transition"

@@ -4,7 +4,7 @@ import { BrandMark } from "./BrandLogos";
 /**
  * Supported AI providers & models, shown with each provider's real brand mark.
  * Model names and provider names are proper nouns and are intentionally not
- * translated. Bring-your-own-key — Auto RepAI never proxies or stores requests.
+ * translated. Bring-your-own-key — AISiteVolt never proxies or stores requests.
  */
 
 type Cap = "text" | "image";

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteName": "Auto RepAI",
+    "siteName": "AISiteVolt",
     "tagline": "Générateur de contenu IA pour WordPress",
     "description": "Générez des articles et des images IA, réparez vos anciens contenus et augmentez votre visibilité dans ChatGPT et Google — le tout dans votre tableau de bord WordPress, avec vos propres clés API.",
     "keywords": "plugin IA WordPress, plugin intelligence artificielle WordPress, générateur contenu IA WordPress, ChatGPT WordPress plugin, Claude WordPress, Gemini WordPress, rédacteur blog IA, convertisseur YouTube vers article, générateur images IA WordPress, DALL-E WordPress, chatbot IA WordPress, analyseur SEO WordPress, plugin IA gratuit, rédaction automatique articles, podcast vers blog IA, maillage interne IA, OpenAI plugin WordPress, automatisation contenu WordPress, extension IA WordPress gratuite, générateur articles IA, outil création contenu IA, transcription audio en texte, réponse commentaires IA, Stable Diffusion WordPress"
@@ -153,7 +153,7 @@
     }
   },
   "showcase": {
-    "title": "Découvrez Auto RepAI en action",
+    "title": "Découvrez AISiteVolt en action",
     "subtitle": "Des résultats réels du plugin : un article de blog complet et une image à la une, générés en quelques secondes dans WordPress.",
     "dashboard": {
       "title": "Un tableau de bord, tous les outils IA",
@@ -183,7 +183,9 @@
   "providers": {
     "title": "Compatible avec tous les grands fournisseurs d'IA",
     "subtitle": "Utilisez votre propre clé API. Nous ne stockons ni ne relayons jamais vos données.",
-    "seoCompat": "Compatible avec votre stack SEO"
+    "seoCompat": "Compatible avec votre stack SEO",
+    "local": "Votre propre serveur",
+    "localNote": "Ou faites tourner les modèles vous-même : pointez AISiteVolt vers Ollama, LM Studio, vLLM ou LiteLLM sur votre machine — aucune facture d'API, rien ne quitte votre serveur."
   },
   "pricing": {
     "title": "Une tarification simple",
@@ -197,7 +199,7 @@
       "features": [
         "Générateur de contenu — tous les modèles OpenAI",
         "Générateur d’images IA (GPT Image)",
-        "Auto Repair pour vos articles + scanner de fraîcheur",
+        "Content Repair pour vos articles + scanner de fraîcheur",
         "Édition IA rapide dans l’éditeur",
         "Contenu en masse — lots de sujets illimités",
         "Score de visibilité IA (GEO) + générateur llms.txt",
@@ -205,6 +207,7 @@
         "Rapport de santé — PDF GEO et accessibilité imprimable",
         "Scanners de contenu et de textes alternatifs WooCommerce",
         "Intégration Yoast SEO et Rank Math",
+        "Serveur IA local — Ollama ou LM Studio sur votre machine, sans coût d'API",
         "Aucune limite d’usage — vous utilisez votre propre clé OpenAI"
       ]
     },
@@ -234,20 +237,31 @@
         "Support e-mail prioritaire"
       ]
     },
-    "note": "L’extension gratuite est complète et sans limite — Pro ajoute simplement des modules séparés. Dans les deux cas vous utilisez votre clé IA et payez le fournisseur directement. Licence mono-site, garantie satisfait ou remboursé 7 jours ; une option à vie est proposée au paiement.",
+    "note": "L’extension gratuite est complète et sans limite — Pro ajoute simplement des modules séparés. Dans les deux cas vous utilisez votre clé IA et payez le fournisseur directement. Choisissez ci-dessus 1 à 10 activations, en mensuel, annuel ou à vie. Garantie 7 jours.",
     "tiers": {
       "title": "Besoin de plusieurs sites ?",
       "subtitle": "Même plan Professional, plus d’activations. Prix en USD.",
-      "sites": "Sites",
+      "sites": "Combien de sites ?",
       "monthly": "Mensuel",
       "annual": "Annuel",
       "lifetime": "À vie",
-      "cta": "Choisir votre licence"
+      "cta": "Choisir votre licence",
+      "perMonth": "/ mois",
+      "perYear": "/ an",
+      "once": "paiement unique",
+      "site": "site",
+      "sitesPlural": "sites",
+      "save": "Économisez %d%",
+      "billedAnnually": "ou %s / an en paiement annuel",
+      "equivalent": "%s / mois",
+      "ctaLifetime": "Acheter à vie",
+      "trialNote": "7 jours d'essai gratuit · annulable à tout moment",
+      "guarantee": "Payez une fois, utilisez à vie · garantie 7 jours"
     }
   },
   "cta": {
     "title": "Prêt à mettre l'IA au travail ?",
-    "subtitle": "Installez Auto RepAI sur n'importe quel site WordPress en 60 secondes. Gratuit à vie avec vos propres clés API.",
+    "subtitle": "Installez AISiteVolt sur n'importe quel site WordPress en 60 secondes. Gratuit à vie avec vos propres clés API.",
     "button": "Télécharger depuis WordPress.org",
     "secondary": "Lire la documentation"
   },
@@ -268,25 +282,25 @@
   },
   "docs": {
     "title": "Documentation",
-    "subtitle": "Tout ce qu'il vous faut pour démarrer avec Auto RepAI.",
+    "subtitle": "Tout ce qu'il vous faut pour démarrer avec AISiteVolt.",
     "gettingStarted": {
       "title": "Premiers pas",
       "install": {
         "title": "Installation",
-        "body": "Téléchargez Auto RepAI depuis WordPress.org ou installez-le directement depuis votre tableau de bord WordPress via Extensions → Ajouter. Activez le plugin et vous verrez le menu Auto RepAI dans la barre latérale d'administration."
+        "body": "Téléchargez AISiteVolt depuis WordPress.org ou installez-le directement depuis votre tableau de bord WordPress via Extensions → Ajouter. Activez le plugin et vous verrez le menu AISiteVolt dans la barre latérale d'administration."
       },
       "apiKeys": {
         "title": "Ajout des clés API",
-        "body": "Rendez-vous dans Auto RepAI → Réglages → Clés API. Collez la clé d'au moins un fournisseur (OpenAI est recommandé pour démarrer). Les clés sont stockées chiffrées dans votre base de données WordPress et ne sont jamais envoyées aux serveurs d'Auto RepAI."
+        "body": "Rendez-vous dans AISiteVolt → Réglages → Clés API. Collez la clé d'au moins un fournisseur (OpenAI est recommandé pour démarrer). Les clés sont stockées chiffrées dans votre base de données WordPress et ne sont jamais envoyées aux serveurs d'AISiteVolt."
       },
       "firstPost": {
         "title": "Générer votre premier article",
-        "body": "Ouvrez Auto RepAI → Générateur de contenu. Saisissez un sujet, choisissez un fournisseur et un modèle, puis cliquez sur Générer. Le résultat apparaît dans l'éditeur Gutenberg, prêt à être relu et publié."
+        "body": "Ouvrez AISiteVolt → Générateur de contenu. Saisissez un sujet, choisissez un fournisseur et un modèle, puis cliquez sur Générer. Le résultat apparaît dans l'éditeur Gutenberg, prêt à être relu et publié."
       }
     },
     "modules": {
       "title": "Tous les modules",
-      "body": "Auto RepAI est livré avec 18 modules. Chaque module dispose de sa propre page dans le menu d'administration Auto RepAI, avec une documentation intégrée et des exemples."
+      "body": "AISiteVolt est livré avec 18 modules. Chaque module dispose de sa propre page dans le menu d'administration AISiteVolt, avec une documentation intégrée et des exemples."
     },
     "support": {
       "title": "Support",
@@ -301,11 +315,11 @@
   "privacy": {
     "title": "Politique de confidentialité",
     "updated": "Dernière mise à jour",
-    "intro": "Cette politique de confidentialité explique comment Auto RepAI (le « Plugin », « nous ») traite les données. Auto RepAI fonctionne entièrement au sein de votre propre installation WordPress.",
+    "intro": "Cette politique de confidentialité explique comment AISiteVolt (le « Plugin », « nous ») traite les données. AISiteVolt fonctionne entièrement au sein de votre propre installation WordPress.",
     "sections": {
       "noCollection": {
         "title": "Données que nous collectons",
-        "body": "Auto RepAI ne collecte, ne transmet ni ne stocke aucune donnée personnelle sur nos serveurs. Tout le contenu que vous générez, modifiez ou importez reste sur votre site et votre base de données WordPress."
+        "body": "AISiteVolt ne collecte, ne transmet ni ne stocke aucune donnée personnelle sur nos serveurs. Tout le contenu que vous générez, modifiez ou importez reste sur votre site et votre base de données WordPress."
       },
       "thirdParty": {
         "title": "Services d'IA tiers",
@@ -317,7 +331,7 @@
       },
       "website": {
         "title": "Ce site web",
-        "body": "autorepai.com utilise des analyses respectueuses de la vie privée (Vercel Analytics) qui ne stockent ni cookies ni identifiants personnels. Le site n'utilise aucun traqueur publicitaire."
+        "body": "aisitevolt.com utilise des analyses respectueuses de la vie privée (Vercel Analytics) qui ne stockent ni cookies ni identifiants personnels. Le site n'utilise aucun traqueur publicitaire."
       },
       "contact": {
         "title": "Contact",
@@ -328,15 +342,15 @@
   "terms": {
     "title": "Conditions d'utilisation",
     "updated": "Dernière mise à jour",
-    "intro": "En installant ou en utilisant le plugin Auto RepAI et ce site web, vous acceptez les conditions suivantes.",
+    "intro": "En installant ou en utilisant le plugin AISiteVolt et ce site web, vous acceptez les conditions suivantes.",
     "sections": {
       "license": {
         "title": "Licence",
-        "body": "Auto RepAI est publié sous licence GPLv2, identique à celle de WordPress. Vous pouvez utiliser, modifier et redistribuer librement le plugin selon ces termes."
+        "body": "AISiteVolt est publié sous licence GPLv2, identique à celle de WordPress. Vous pouvez utiliser, modifier et redistribuer librement le plugin selon ces termes."
       },
       "apiResponsibility": {
         "title": "Utilisation d'API tierces",
-        "body": "Auto RepAI se connecte aux services d'IA à l'aide de vos propres clés API. Vous êtes seul responsable du respect des conditions d'utilisation de chaque fournisseur d'IA et des coûts qu'ils facturent."
+        "body": "AISiteVolt se connecte aux services d'IA à l'aide de vos propres clés API. Vous êtes seul responsable du respect des conditions d'utilisation de chaque fournisseur d'IA et des coûts qu'ils facturent."
       },
       "noWarranty": {
         "title": "Aucune garantie",
@@ -359,10 +373,10 @@
   "geo": {
     "badge": "GEO · Optimisation pour moteurs génératifs",
     "title": "ChatGPT ignore-t-il votre site ?",
-    "subtitle": "Les gens interrogent l'IA au lieu de chercher. Si vos articles ne sont pas écrits pour être cités, vous disparaissez de ces réponses. Auto RepAI note chaque article et répare les manques.",
+    "subtitle": "Les gens interrogent l'IA au lieu de chercher. Si vos articles ne sont pas écrits pour être cités, vous disparaissez de ces réponses. AISiteVolt note chaque article et répare les manques.",
     "problemTitle": "Le basculement que personne n'a optimisé",
     "problem": "Google vous envoie des clics. ChatGPT, Perplexity et Gemini ne vous envoient rien s'ils ne vous citent pas. Être classé n'est plus être cité.",
-    "howTitle": "Comment Auto RepAI le corrige",
+    "howTitle": "Comment AISiteVolt le corrige",
     "s1t": "1. Noter chaque article",
     "s1d": "Un scan gratuit note de 0 à 100 : accroche citable, FAQ, schema, structure, faits chiffrés.",
     "s2t": "2. Réparer les manques",
@@ -370,19 +384,19 @@
     "s3t": "3. Rester réparé",
     "s3d": "L'autopilote rescanne régulièrement, corrige vos articles les plus faibles et vous envoie un rapport hebdomadaire.",
     "llmsTitle": "En plus : llms.txt en un clic",
-    "llms": "llms.txt est le robots.txt de l'ère IA : il indique aux crawlers IA le sujet de votre site. Auto RepAI le génère gratuitement.",
+    "llms": "llms.txt est le robots.txt de l'ère IA : il indique aux crawlers IA le sujet de votre site. AISiteVolt le génère gratuitement.",
     "ctaTitle": "Découvrez votre score de visibilité IA",
     "ctaText": "Installez gratuitement, scannez vos articles et voyez à quel point votre contenu est citable."
   },
   "llmstxt": {
     "badge": "Outil gratuit",
     "title": "Générateur llms.txt pour WordPress",
-    "subtitle": "llms.txt est le robots.txt de l'ère IA. Il indique à ChatGPT, Perplexity, Claude et aux autres robots IA le sujet de votre site et les pages importantes. Auto RepAI l'écrit et le publie gratuitement.",
+    "subtitle": "llms.txt est le robots.txt de l'ère IA. Il indique à ChatGPT, Perplexity, Claude et aux autres robots IA le sujet de votre site et les pages importantes. AISiteVolt l'écrit et le publie gratuitement.",
     "whatTitle": "Qu'est-ce que llms.txt ?",
     "what": "Un fichier Markdown à la racine du site (votresite.com/llms.txt) qui présente votre site aux IA : description courte, pages clés et meilleurs articles résumés en une ligne. Contrairement à robots.txt, il ne bloque rien — il explique.",
     "howTitle": "Comment fonctionne le générateur",
     "s1t": "1. Installez l'extension gratuite",
-    "s1d": "Auto RepAI ajoute une page Visibilité IA à votre tableau de bord WordPress.",
+    "s1d": "AISiteVolt ajoute une page Visibilité IA à votre tableau de bord WordPress.",
     "s2t": "2. Cliquez sur Générer llms.txt",
     "s2d": "Le fichier est construit à partir de votre site réel : nom, slogan, pages clés et articles récents résumés.",
     "s3t": "3. Publié à la racine",
@@ -393,9 +407,9 @@
     "ctaText": "Sans compte ni abonnement. Installez l'extension et cliquez."
   },
   "how": {
-    "eyebrow": "Comment fonctionne Auto RepAI",
+    "eyebrow": "Comment fonctionne AISiteVolt",
     "title": "Générez, réparez et prouvez-le — dans WordPress",
-    "subtitle": "Auto RepAI n’est pas un énième bouton « écris-moi un article ». Il note l’existant, le répare avec l’IA, le maintient réparé selon un planning et vous remet le rapport qui prouve les progrès.",
+    "subtitle": "AISiteVolt n’est pas un énième bouton « écris-moi un article ». Il note l’existant, le répare avec l’IA, le maintient réparé selon un planning et vous remet le rapport qui prouve les progrès.",
     "note": "Vos requêtes vont directement de votre serveur au fournisseur d’IA avec votre propre clé. Rien ne transite par nos serveurs et la version gratuite n’a aucune limite d’usage.",
     "install": {
       "title": "Installez l’extension gratuite",
@@ -416,7 +430,7 @@
   },
   "integrations": {
     "title": "Compatible avec vos outils actuels",
-    "subtitle": "Auto RepAI écrit dans votre extension SEO, lit vos sources préférées et notifie les outils de votre équipe.",
+    "subtitle": "AISiteVolt écrit dans votre extension SEO, lit vos sources préférées et notifie les outils de votre équipe.",
     "trademarks": "Tous les noms, logos et marques appartiennent à leurs propriétaires respectifs et n’indiquent que la compatibilité.",
     "groups": {
       "platform": "Plateforme",
@@ -433,7 +447,7 @@
     "rating": "note",
     "verified": "Vérifié",
     "noReviewsTitle": "Pas encore d’avis — vous voulez être le premier ?",
-    "noReviewsBody": "Auto RepAI est jeune et chaque avis est public et permanent : nous n’affichons donc que des avis réels. Si l’extension a réparé quelque chose pour vous, quelques phrases honnêtes sur WordPress.org aident plus que n’importe quelle publicité.",
+    "noReviewsBody": "AISiteVolt est jeune et chaque avis est public et permanent : nous n’affichons donc que des avis réels. Si l’extension a réparé quelque chose pour vous, quelques phrases honnêtes sur WordPress.org aident plus que n’importe quelle publicité.",
     "leaveReview": "Laisser un avis sur WordPress.org"
   },
   "demos": {
@@ -507,7 +521,7 @@
     "exampleBadge": "Exemple de sortie",
     "modChatbot": {
       "title": "AI Chatbot demo",
-      "desc": "This is the Pro chatbot module, grounded in our own documentation — ask it anything about Auto RepAI.",
+      "desc": "This is the Pro chatbot module, grounded in our own documentation — ask it anything about AISiteVolt.",
       "whatTitle": "What you are seeing",
       "points": [
         "Answers come only from the knowledge base you fill in — it declines what it does not know instead of inventing it.",
@@ -525,13 +539,13 @@
   },
   "chat": {
     "open": "Demander à l'IA",
-    "title": "Auto RepAI assistant",
+    "title": "AISiteVolt assistant",
     "subtitle": "Answers from our documentation",
-    "greeting": "Hi! Ask me anything about Auto RepAI — features, pricing, or how a module works. I answer only from our documentation.",
+    "greeting": "Hi! Ask me anything about AISiteVolt — features, pricing, or how a module works. I answer only from our documentation.",
     "placeholder": "Votre question…",
     "send": "Envoyer",
-    "errorRate": "I have hit the demo limit for now. Please try again in an hour or email support@autorepai.com.",
-    "errorOffline": "The assistant is temporarily unavailable — email support@autorepai.com and a human will answer.",
+    "errorRate": "I have hit the demo limit for now. Please try again in an hour or email support@aisitevolt.com.",
+    "errorOffline": "The assistant is temporarily unavailable — email support@aisitevolt.com and a human will answer.",
     "errorGeneric": "Something went wrong. Please try again.",
     "footer": "This is the same chatbot module you get in Pro.",
     "suggestions": [
@@ -543,5 +557,63 @@
     "reset": "Nouvelle conversation",
     "typing": "Écrit",
     "hint": "Entrée pour envoyer · Maj+Entrée nouvelle ligne"
+  },
+  "faq": {
+    "title": "Les questions vraiment posées",
+    "subtitle": "Réponses courtes. Ce qui manque à la version gratuite est indiqué.",
+    "items": [
+      {
+        "q": "AISiteVolt est-il vraiment gratuit ?",
+        "a": "Oui. L'extension sur WordPress.org est gratuite, sans plafond d'utilisation et sans limite de durée. Vous utilisez votre propre clé IA, nous ne facturons jamais au mot. La version Professional ajoute des modules distincts — pilotes automatiques, chatbot, rapports d'agence — elle ne débloque pas de limites."
+      },
+      {
+        "q": "Ai-je besoin d'une clé API ?",
+        "a": "Il vous faut votre propre clé OpenAI, ou un modèle sur votre machine. AISiteVolt parle à Ollama, LM Studio, vLLM ou LiteLLM en local : dans ce cas, ni clé ni coût."
+      },
+      {
+        "q": "Combien coûte l'IA ?",
+        "a": "Vous payez directement votre fournisseur. Avec OpenAI, un article complet coûte généralement quelques centimes. Avec un modèle local, rien."
+      },
+      {
+        "q": "Mon contenu passe-t-il par vos serveurs ?",
+        "a": "Non. Les requêtes vont de votre serveur WordPress directement au fournisseur choisi. Nous ne voyons ni vos prompts ni votre contenu, et avec un modèle local rien ne quitte votre machine."
+      },
+      {
+        "q": "Qu'est-ce que le GEO et llms.txt ?",
+        "a": "Le GEO consiste à optimiser pour les réponses des IA, pas seulement pour les liens bleus : AISiteVolt note chaque article selon la probabilité que ChatGPT, Perplexity ou Gemini le cite, et montre ce qui manque. llms.txt est le fichier qui présente votre site aux robots d'IA ; l'extension le génère en un clic."
+      },
+      {
+        "q": "Est-ce compatible avec WooCommerce, Yoast et Rank Math ?",
+        "a": "Oui. Les méta-descriptions et mots-clés générés sont écrits dans les champs de Yoast SEO et Rank Math, et la version gratuite analyse les produits WooCommerce à la recherche de descriptions trop courtes et de métadonnées SEO manquantes."
+      },
+      {
+        "q": "Aide-t-il pour la loi sur l'accessibilité (EAA / WCAG) ?",
+        "a": "La version gratuite analyse articles et pages : textes alternatifs manquants, liens peu explicites, ordre des titres incorrect, tableaux sans en-tête. Professional corrige ces problèmes avec l'IA, dans le contenu lui-même et non derrière une surcouche."
+      }
+    ]
+  },
+  "localAi": {
+    "badge": "Fonction gratuite",
+    "title": "Faites tourner l'IA sur votre machine",
+    "subtitle": "Pointez AISiteVolt vers Ollama, LM Studio, vLLM ou LiteLLM. Aucune clé API, aucune facture au mot, et aucun prompt ne quitte votre serveur.",
+    "ctaGuide": "Lire le guide",
+    "ctaInstall": "Installer l'extension gratuite",
+    "v1t": "Aucune facture d'IA",
+    "v1d": "Un modèle local ne coûte rien à l'usage. Cent brouillons plus tard, la facture est toujours à zéro.",
+    "v2t": "Rien ne quitte votre serveur",
+    "v2d": "Prompts et contenus vont à une adresse sur votre propre machine. Pas chez nous, pas chez OpenAI, nulle part.",
+    "v3t": "Fonctionne hors ligne",
+    "v3d": "Pas d'internet, pas de problème. Pratique sur un portable, dans un avion ou derrière le pare-feu d'un client.",
+    "howTitle": "Quatre étapes",
+    "s1": "Installez Ollama et téléchargez un modèle — une commande : ollama pull llama3.2",
+    "s2": "Dans WordPress, ouvrez AISiteVolt → Réglages → Clés API",
+    "s3": "Saisissez http://localhost:11434 et le nom du modèle, puis cliquez sur Tester",
+    "s4": "Choisissez « Serveur IA local » comme fournisseur et écrivez normalement",
+    "worksTitle": "Tout serveur compatible OpenAI",
+    "worksNote": "S'il parle l'API de chat OpenAI, il fonctionne. Les plus courants :",
+    "limitsTitle": "Ce qu'il ne fait pas",
+    "limitsBody": "Les modèles locaux gèrent le texte : articles, réécritures, fiches produit, FAQ, corrections GEO. La génération d'images, la transcription et la synthèse vocale nécessitent toujours un fournisseur cloud — et un petit modèle local écrit des textes longs nettement plus faibles qu'un modèle de pointe. Le fournisseur se change tâche par tâche.",
+    "agencyTitle": "Adapté au travail des agences",
+    "agencyBody": "Construisez le site en local, générez tout le contenu hors ligne et sans coût, puis passez à un modèle cloud pour les pages décisives. Le matériel du client ne quitte jamais votre portable."
   }
 }

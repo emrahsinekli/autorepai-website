@@ -2,7 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/routing";
 import { Download, ArrowRight, Search, Wrench, RefreshCw, FileText } from "lucide-react";
 
-const SITE = "https://autorepai.com";
+const SITE = "https://aisitevolt.com";
 
 export async function generateMetadata({
   params

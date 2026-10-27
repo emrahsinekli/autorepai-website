@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 /**
- * Opens the official Freemius checkout for Auto RepAI Professional in a modal.
+ * Opens the official Freemius checkout for AISiteVolt Professional in a modal.
  * The plugin id and public key are public by design (they ship inside the free
  * plugin). Falls back to the hosted checkout page if the SDK can't load.
  */
@@ -18,15 +18,33 @@ const FALLBACK_FREE = `https://checkout.freemius.com/mode/dialog/plugin/${PLUGIN
 const WPORG_URL =
   "https://wordpress.org/plugins/auto-repai-ai-content-generator/";
 
+type CheckoutHandler = { open: (opts?: Record<string, unknown>) => void };
+
+/**
+ * Freemius ships two generations of the SDK: the legacy `FS.Checkout.configure()`
+ * factory and the current `new FS.Checkout()` constructor. Support both so an
+ * upstream swap can't break the buy buttons again.
+ */
+type CheckoutApi = {
+  configure?: (opts: Record<string, unknown>) => CheckoutHandler;
+  new (opts: Record<string, unknown>): CheckoutHandler;
+};
+
 declare global {
   interface Window {
-    FS?: {
-      Checkout: {
-        configure: (opts: Record<string, unknown>) => {
-          open: (opts?: Record<string, unknown>) => void;
-        };
-      };
-    };
+    FS?: { Checkout?: CheckoutApi };
+  }
+}
+
+function createHandler(): CheckoutHandler | null {
+  const api = window.FS?.Checkout;
+  if (!api) return null;
+  const opts = { plugin_id: PLUGIN_ID, product_id: PLUGIN_ID, public_key: PUBLIC_KEY };
+  try {
+    if (typeof api.configure === "function") return api.configure(opts);
+    return new api(opts);
+  } catch {
+    return null;
   }
 }
 
@@ -34,13 +52,19 @@ export function FreemiusBuy({
   children,
   className,
   trial = true,
-  plan = "pro"
+  plan = "pro",
+  licenses = 1,
+  billingCycle
 }: {
   children: React.ReactNode;
   className?: string;
   trial?: boolean;
   /** "pro" opens the paid checkout, "free" opens the email-gated download. */
   plan?: "pro" | "free";
+  /** Number of site activations to preselect in the checkout. */
+  licenses?: number;
+  /** Preselect the billing period in the checkout. */
+  billingCycle?: "monthly" | "annual" | "lifetime";
 }) {
   const [ready, setReady] = useState(false);
   const handler = useRef<{ open: (o?: Record<string, unknown>) => void } | null>(null);
@@ -68,18 +92,14 @@ export function FreemiusBuy({
   const open = useCallback(
     (e: React.MouseEvent) => {
       if (!ready || !window.FS?.Checkout) return; // let the anchor navigate
+      if (!handler.current) handler.current = createHandler();
+      if (!handler.current) return; // SDK shape unknown — fall back to the hosted page
       e.preventDefault();
-      if (!handler.current) {
-        handler.current = window.FS.Checkout.configure({
-          plugin_id: PLUGIN_ID,
-          public_key: PUBLIC_KEY
-        });
-      }
       if (plan === "free") {
         // Email-gated free download: same dialog customers see for Pro, but
         // it hands over the wordpress.org build instead of taking payment.
         handler.current.open({
-          name: "Auto RepAI",
+          name: "AISiteVolt",
           plan_id: PLAN_FREE,
           licenses: 1,
           success: () => window.open(WPORG_URL, "_blank", "noopener")
@@ -87,13 +107,15 @@ export function FreemiusBuy({
         return;
       }
       handler.current.open({
-        name: "Auto RepAI Professional",
+        name: "AISiteVolt Professional",
         plan_id: PLAN_PRO,
-        licenses: 1,
-        ...(trial ? { trial: "free" } : {})
+        licenses,
+        ...(billingCycle ? { billing_cycle: billingCycle } : {}),
+        // A trial only makes sense on a subscription, never on a one-off.
+        ...(trial && billingCycle !== "lifetime" ? { trial: "free" } : {})
       });
     },
-    [ready, trial, plan]
+    [ready, trial, plan, licenses, billingCycle]
   );
 
   return (

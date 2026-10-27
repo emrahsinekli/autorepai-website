@@ -28,24 +28,24 @@ export function Footer() {
             <h4 className="text-xs font-semibold uppercase tracking-wider text-ink-400 mb-4">
               {t("product")}
             </h4>
-            <ul className="space-y-2.5 text-sm">
+            <ul className="space-y-0.5 text-sm">
               <li>
-                <Link href="/features" className="text-ink-600 hover:text-ink-900">
+                <Link href="/features" className="inline-block py-2 text-ink-600 hover:text-ink-900">
                   {t("docs" as any) !== "docs" ? "Features" : "Features"}
                 </Link>
               </li>
               <li>
                 <a
-                  href="https://doc.autorepai.com"
+                  href="https://doc.aisitevolt.com"
                   target="_blank"
                   rel="noopener"
-                  className="text-ink-600 hover:text-ink-900"
+                  className="inline-block py-2 text-ink-600 hover:text-ink-900"
                 >
                   {t("docs")}
                 </a>
               </li>
               <li>
-                <Link href="/changelog" className="text-ink-600 hover:text-ink-900">
+                <Link href="/changelog" className="inline-block py-2 text-ink-600 hover:text-ink-900">
                   {t("changelog")}
                 </Link>
               </li>
@@ -54,7 +54,7 @@ export function Footer() {
                   href="https://wordpress.org/plugins/auto-repai-ai-content-generator/"
                   target="_blank"
                   rel="noopener"
-                  className="text-ink-600 hover:text-ink-900"
+                  className="inline-block py-2 text-ink-600 hover:text-ink-900"
                 >
                   {t("wordpress")}
                 </a>
@@ -65,19 +65,19 @@ export function Footer() {
             <h4 className="text-xs font-semibold uppercase tracking-wider text-ink-400 mb-4">
               {t("legal")}
             </h4>
-            <ul className="space-y-2.5 text-sm">
+            <ul className="space-y-0.5 text-sm">
               <li>
-                <Link href="/privacy" className="text-ink-600 hover:text-ink-900">
+                <Link href="/privacy" className="inline-block py-2 text-ink-600 hover:text-ink-900">
                   {t("privacy")}
                 </Link>
               </li>
               <li>
-                <Link href="/terms" className="text-ink-600 hover:text-ink-900">
+                <Link href="/terms" className="inline-block py-2 text-ink-600 hover:text-ink-900">
                   {t("terms")}
                 </Link>
               </li>
               <li>
-                <a href="mailto:emrahsinekli@gmail.com" className="text-ink-600 hover:text-ink-900">
+                <a href="mailto:emrahsinekli@gmail.com" className="inline-block py-2 text-ink-600 hover:text-ink-900">
                   {t("contact")}
                 </a>
               </li>
@@ -86,7 +86,7 @@ export function Footer() {
         </div>
         <div className="mt-10 pt-6 border-t border-ink-100 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-ink-400">
           <span>
-            © {new Date().getFullYear()} Auto RepAI. {t("rights")}
+            © {new Date().getFullYear()} AISiteVolt. {t("rights")}
           </span>
           <span>{t("madeWith")}</span>
         </div>

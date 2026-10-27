@@ -2,7 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/routing";
 import { Download, FileText, Download as Dl, Rocket, MousePointerClick, Globe, ArrowRight } from "lucide-react";
 
-const SITE = "https://autorepai.com";
+const SITE = "https://aisitevolt.com";
 
 export async function generateMetadata({
   params
@@ -120,7 +120,7 @@ export default async function LlmsTxtPage({
             <p className="mt-2 text-ink-600 leading-relaxed">{t("bonus")}</p>
             <Link
               href="/geo"
-              className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 hover:text-brand-800"
+              className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 min-h-[44px] py-2 hover:text-brand-800"
             >
               {t("howTitle")}
               <ArrowRight className="w-4 h-4" />

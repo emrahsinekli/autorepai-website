@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Loader2, Sparkles, Copy, Check } from "lucide-react";
+import { Markdown } from "./Markdown";
 
 export type DemoField = {
   name: string;
@@ -160,9 +161,9 @@ export function DemoTool({
               {copied ? labels.copied : labels.copy}
             </button>
           </div>
-          <pre className="mt-2 max-h-[420px] overflow-auto whitespace-pre-wrap rounded-xl bg-ink-50 p-4 text-[13px] leading-relaxed text-ink-800">
-            {out}
-          </pre>
+          <div className="mt-2 max-h-[460px] overflow-auto rounded-xl border border-ink-100 bg-white p-5">
+            <Markdown text={out} />
+          </div>
         </div>
       )}
     </div>

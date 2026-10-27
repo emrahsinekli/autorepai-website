@@ -38,3 +38,20 @@ body {
   opacity: 0.04;
   pointer-events: none;
 }
+
+/* Chat composer: grows with the text, never shows a scrollbar chrome. */
+.no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+.no-scrollbar::-webkit-scrollbar { width: 0; height: 0; display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .gradient-text,
+  [class*="animate-"] { animation: none !important; }
+}
+
+/* The mobile nav drawer owns the screen while it is open; the floating chat
+   button must not float above it. */
+body[data-nav-open] [data-chat-fab] { display: none; }
+
+/* Nothing may push the page sideways on a phone — one stray decorative blob or
+   a wide table is enough to make every section scrollable off-centre. */
+html, body { overflow-x: clip; }

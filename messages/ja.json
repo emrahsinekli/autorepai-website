@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteName": "Auto RepAI",
+    "siteName": "AISiteVolt",
     "tagline": "WordPress向けAIコンテンツジェネレーター",
     "description": "ブログ記事とAI画像を生成し、古いコンテンツを修復し、ChatGPTとGoogleでの可視性を高めましょう — すべてWordPressダッシュボード内で、ご自身のAPIキーで。",
     "keywords": "WordPress AIプラグイン, AIコンテンツ生成 WordPress, 人工知能 WordPress プラグイン, ChatGPT WordPress プラグイン, Claude WordPress, Gemini WordPress, AIブログ自動生成, YouTube ブログ 変換, AI画像生成 WordPress, DALL-E WordPress, AIチャットボット WordPress, SEO分析ツール WordPress, 無料 AI プラグイン, 記事自動作成 AI, ポッドキャスト ブログ 変換 AI, 内部リンク AI, OpenAI WordPress プラグイン, コンテンツ自動化 WordPress, AIライター ツール, ブログ記事 AI 作成, AI文章生成, 音声 文字起こし AI, コメント自動返信 AI, Stable Diffusion WordPress"
@@ -153,7 +153,7 @@
     }
   },
   "showcase": {
-    "title": "Auto RepAI を実際に見る",
+    "title": "AISiteVolt を実際に見る",
     "subtitle": "プラグインの実際の出力 — 完全なブログ記事とアイキャッチ画像を、WordPress 内で数秒で生成。",
     "dashboard": {
       "title": "1つのダッシュボードで全AIツール",
@@ -183,7 +183,9 @@
   "providers": {
     "title": "すべての主要AIプロバイダーに対応",
     "subtitle": "ご自身のAPIキーをお使いください。データの保存やプロキシは一切行いません。",
-    "seoCompat": "お使いのSEOプラグインと連携"
+    "seoCompat": "お使いのSEOプラグインと連携",
+    "local": "自分のサーバー",
+    "localNote": "モデルを自分で動かすこともできます。自分のマシンの Ollama、LM Studio、vLLM、LiteLLM を指定するだけ — API 料金はゼロ、データはサーバーから出ません。"
   },
   "pricing": {
     "title": "シンプルな料金体系",
@@ -197,7 +199,7 @@
       "features": [
         "コンテンツ生成 — OpenAI 全モデル対応",
         "AI 画像生成（GPT Image）",
-        "既存記事の Auto Repair ＋ 鮮度スキャナー",
+        "既存記事の Content Repair ＋ 鮮度スキャナー",
         "エディター内のクイック AI 編集",
         "一括コンテンツ — トピック数無制限",
         "AI 可視性（GEO）スコア ＋ llms.txt 生成",
@@ -205,6 +207,7 @@
         "ヘルスレポート — 印刷可能な GEO・アクセシビリティ PDF",
         "WooCommerce コンテンツ・代替テキスト スキャナー",
         "Yoast SEO・Rank Math 連携",
+        "ローカル AI サーバー対応 — 自分のマシンの Ollama や LM Studio を利用、API 費用ゼロ",
         "利用上限なし — ご自身の OpenAI キーを使用"
       ]
     },
@@ -234,7 +237,7 @@
         "優先メールサポート"
       ]
     },
-    "note": "無料版は機能制限のない完全版で、Pro は別モジュールを追加するだけです。いずれもご自身の AI キーを使い、プロバイダーへ直接支払います。シングルサイトライセンス、7 日間返金保証。買い切りオプションはチェックアウトで選べます。",
+    "note": "無料版は機能制限のない完全版で、Pro は別モジュールを追加するだけです。いずれもご自身の AI キーを使い、プロバイダーへ直接支払います。 上で 1〜10 サイトの利用数を選べます（月額・年額・買い切り）。7日間返金保証。",
     "tiers": {
       "title": "複数サイトで使いますか？",
       "subtitle": "同じ Professional プラン、アクティベーション数のみ増加。表示は USD。",
@@ -242,12 +245,23 @@
       "monthly": "月額",
       "annual": "年額",
       "lifetime": "買い切り",
-      "cta": "ライセンスを選ぶ"
+      "cta": "ライセンスを選ぶ",
+      "perMonth": "/ 月",
+      "perYear": "/ 年",
+      "once": "一括",
+      "site": "サイト",
+      "sitesPlural": "サイト",
+      "save": "%d% お得",
+      "billedAnnually": "年払いなら %s / 年",
+      "equivalent": "月あたり %s",
+      "ctaLifetime": "買い切りで購入",
+      "trialNote": "7日間無料トライアル・いつでも解約可能",
+      "guarantee": "一度の支払いでずっと利用可能・7日間返金保証"
     }
   },
   "cta": {
     "title": "AIを活用する準備はできましたか？",
-    "subtitle": "Auto RepAIはどのWordPressサイトにも60秒でインストール可能。ご自身のAPIキーで永久無料。",
+    "subtitle": "AISiteVoltはどのWordPressサイトにも60秒でインストール可能。ご自身のAPIキーで永久無料。",
     "button": "WordPress.orgからダウンロード",
     "secondary": "ドキュメントを読む"
   },
@@ -268,25 +282,25 @@
   },
   "docs": {
     "title": "ドキュメント",
-    "subtitle": "Auto RepAIを使い始めるために必要なすべて。",
+    "subtitle": "AISiteVoltを使い始めるために必要なすべて。",
     "gettingStarted": {
       "title": "はじめに",
       "install": {
         "title": "インストール",
-        "body": "Auto RepAIをWordPress.orgからダウンロードするか、WordPress管理画面の「プラグイン → 新規追加」から直接インストールします。プラグインを有効化すると、管理サイドバーにAuto RepAIメニューが表示されます。"
+        "body": "AISiteVoltをWordPress.orgからダウンロードするか、WordPress管理画面の「プラグイン → 新規追加」から直接インストールします。プラグインを有効化すると、管理サイドバーにAISiteVoltメニューが表示されます。"
       },
       "apiKeys": {
         "title": "APIキーの追加",
-        "body": "Auto RepAI → 設定 → APIキー に進みます。少なくとも1つのプロバイダーのキーを貼り付けてください（はじめはOpenAIがおすすめです）。キーはWordPressデータベース内で暗号化して保存され、Auto RepAIのサーバーに送信されることはありません。"
+        "body": "AISiteVolt → 設定 → APIキー に進みます。少なくとも1つのプロバイダーのキーを貼り付けてください（はじめはOpenAIがおすすめです）。キーはWordPressデータベース内で暗号化して保存され、AISiteVoltのサーバーに送信されることはありません。"
       },
       "firstPost": {
         "title": "最初の記事を生成する",
-        "body": "Auto RepAI → コンテンツジェネレーター を開きます。トピックを入力し、プロバイダーとモデルを選択して「生成」をクリック。結果はGutenbergエディタに表示され、確認して公開できます。"
+        "body": "AISiteVolt → コンテンツジェネレーター を開きます。トピックを入力し、プロバイダーとモデルを選択して「生成」をクリック。結果はGutenbergエディタに表示され、確認して公開できます。"
       }
     },
     "modules": {
       "title": "すべてのモジュール",
-      "body": "Auto RepAIには18のモジュールが含まれています。各モジュールはAuto RepAI管理メニュー配下に独自のページを持ち、インラインドキュメントとサンプルを備えています。"
+      "body": "AISiteVoltには18のモジュールが含まれています。各モジュールはAISiteVolt管理メニュー配下に独自のページを持ち、インラインドキュメントとサンプルを備えています。"
     },
     "support": {
       "title": "サポート",
@@ -301,11 +315,11 @@
   "privacy": {
     "title": "プライバシーポリシー",
     "updated": "最終更新日",
-    "intro": "本プライバシーポリシーは、Auto RepAI（以下「本プラグイン」「当方」）がデータをどのように取り扱うかを説明するものです。Auto RepAIはお客様のWordPressインストール内で完全に動作します。",
+    "intro": "本プライバシーポリシーは、AISiteVolt（以下「本プラグイン」「当方」）がデータをどのように取り扱うかを説明するものです。AISiteVoltはお客様のWordPressインストール内で完全に動作します。",
     "sections": {
       "noCollection": {
         "title": "収集するデータ",
-        "body": "Auto RepAIは当方のサーバー上で個人データを収集、送信、保存することは一切ありません。生成、編集、インポートされたすべてのコンテンツは、お客様のWordPressサイトとデータベース内に留まります。"
+        "body": "AISiteVoltは当方のサーバー上で個人データを収集、送信、保存することは一切ありません。生成、編集、インポートされたすべてのコンテンツは、お客様のWordPressサイトとデータベース内に留まります。"
       },
       "thirdParty": {
         "title": "サードパーティAIサービス",
@@ -317,7 +331,7 @@
       },
       "website": {
         "title": "本ウェブサイトについて",
-        "body": "autorepai.comは、Cookieや個人識別子を保存しないプライバシー重視の分析ツール（Vercel Analytics）を使用しています。本サイトは広告トラッカーを一切実行していません。"
+        "body": "aisitevolt.comは、Cookieや個人識別子を保存しないプライバシー重視の分析ツール（Vercel Analytics）を使用しています。本サイトは広告トラッカーを一切実行していません。"
       },
       "contact": {
         "title": "お問い合わせ",
@@ -328,15 +342,15 @@
   "terms": {
     "title": "利用規約",
     "updated": "最終更新日",
-    "intro": "Auto RepAIプラグインおよび本ウェブサイトをインストールまたは使用することにより、お客様は以下の規約に同意したものとみなされます。",
+    "intro": "AISiteVoltプラグインおよび本ウェブサイトをインストールまたは使用することにより、お客様は以下の規約に同意したものとみなされます。",
     "sections": {
       "license": {
         "title": "ライセンス",
-        "body": "Auto RepAIはWordPress本体と同じくGPLv2ライセンスの下でリリースされています。その条件のもと、プラグインを自由に使用、改変、再配布することができます。"
+        "body": "AISiteVoltはWordPress本体と同じくGPLv2ライセンスの下でリリースされています。その条件のもと、プラグインを自由に使用、改変、再配布することができます。"
       },
       "apiResponsibility": {
         "title": "サードパーティAPIの使用",
-        "body": "Auto RepAIはお客様ご自身のAPIキーを使用してAIサービスに接続します。各AIプロバイダーの利用規約への準拠、およびプロバイダーから請求される料金については、お客様が単独で責任を負います。"
+        "body": "AISiteVoltはお客様ご自身のAPIキーを使用してAIサービスに接続します。各AIプロバイダーの利用規約への準拠、およびプロバイダーから請求される料金については、お客様が単独で責任を負います。"
       },
       "noWarranty": {
         "title": "無保証",
@@ -359,10 +373,10 @@
   "geo": {
     "badge": "GEO · 生成AI検索最適化",
     "title": "ChatGPTはあなたのサイトを無視していませんか？",
-    "subtitle": "人々は検索せずAIに尋ねます。引用される書き方でなければ、その回答からあなたは消えます。Auto RepAIは全記事を採点し、不足を修復します。",
+    "subtitle": "人々は検索せずAIに尋ねます。引用される書き方でなければ、その回答からあなたは消えます。AISiteVoltは全記事を採点し、不足を修復します。",
     "problemTitle": "誰も最適化してこなかった転換",
     "problem": "Googleはクリックを届けます。ChatGPT・Perplexity・Geminiは、引用されない限り何も届けません。順位に入ることと引用されることは別物です。",
-    "howTitle": "Auto RepAIの解決方法",
+    "howTitle": "AISiteVoltの解決方法",
     "s1t": "1. 全記事を採点",
     "s1d": "無料スキャンが0〜100で採点：引用しやすい導入、FAQ、スキーマ、構成、具体的な数値。",
     "s2t": "2. 不足を修復",
@@ -370,19 +384,19 @@
     "s3t": "3. 修復を維持",
     "s3d": "オートパイロットが定期的に再スキャンし、弱い記事を自動修復して週次レポートを送ります。",
     "llmsTitle": "さらに：ワンクリックのllms.txt",
-    "llms": "llms.txtはAI時代のrobots.txt。サイトの概要と重要ページをAIクローラーに伝えます。Auto RepAIが無料で生成します。",
+    "llms": "llms.txtはAI時代のrobots.txt。サイトの概要と重要ページをAIクローラーに伝えます。AISiteVoltが無料で生成します。",
     "ctaTitle": "AI可視性スコアを確認",
     "ctaText": "無料でインストールし、記事をスキャンして、コンテンツの引用されやすさを確かめましょう。"
   },
   "llmstxt": {
     "badge": "無料ツール",
     "title": "WordPress用 llms.txt ジェネレーター",
-    "subtitle": "llms.txt はAI時代の robots.txt です。ChatGPT・Perplexity・Claude などのAIクローラーに、サイトの概要と重要なページを伝えます。Auto RepAI が無料で作成・公開します。",
+    "subtitle": "llms.txt はAI時代の robots.txt です。ChatGPT・Perplexity・Claude などのAIクローラーに、サイトの概要と重要なページを伝えます。AISiteVolt が無料で作成・公開します。",
     "whatTitle": "llms.txt とは？",
     "what": "サイトのルートに置くMarkdownファイル（yoursite.com/llms.txt）で、AIにサイトを紹介します：短い説明、主要ページ、主要記事の一行要約。robots.txt と違い、何もブロックしません——説明します。",
     "howTitle": "ジェネレーターの仕組み",
     "s1t": "1. 無料プラグインを導入",
-    "s1d": "Auto RepAI が WordPress 管理画面に「AI可視性」ページを追加します。",
+    "s1d": "AISiteVolt が WordPress 管理画面に「AI可視性」ページを追加します。",
     "s2t": "2. llms.txt を生成をクリック",
     "s2d": "実際のサイトから生成：サイト名、キャッチコピー、主要ページ、最新記事の要約。",
     "s3t": "3. ルートに公開",
@@ -393,9 +407,9 @@
     "ctaText": "アカウント不要、サブスク不要。プラグインを入れてボタンを押すだけ。"
   },
   "how": {
-    "eyebrow": "Auto RepAI の仕組み",
+    "eyebrow": "AISiteVolt の仕組み",
     "title": "生成し、修復し、成果を示す — すべて WordPress 内で",
-    "subtitle": "Auto RepAI は「記事を書いて」だけのボタンではありません。既存コンテンツを採点し、AI で修復し、スケジュールで良好な状態を維持し、進捗を示すレポートを提供します。",
+    "subtitle": "AISiteVolt は「記事を書いて」だけのボタンではありません。既存コンテンツを採点し、AI で修復し、スケジュールで良好な状態を維持し、進捗を示すレポートを提供します。",
     "note": "リクエストはご自身のキーでサーバーから AI プロバイダーへ直接送信されます。当社サーバーを経由せず、無料版に利用上限はありません。",
     "install": {
       "title": "無料プラグインを導入",
@@ -416,7 +430,7 @@
   },
   "integrations": {
     "title": "今お使いのツールと連携",
-    "subtitle": "Auto RepAI は SEO プラグインに書き込み、好みのソースから読み込み、チームのツールへ通知します。",
+    "subtitle": "AISiteVolt は SEO プラグインに書き込み、好みのソースから読み込み、チームのツールへ通知します。",
     "trademarks": "製品名・ロゴ・ブランドは各所有者に帰属し、互換性を示す目的でのみ表示しています。",
     "groups": {
       "platform": "プラットフォーム",
@@ -433,7 +447,7 @@
     "rating": "評価",
     "verified": "確認済み",
     "noReviewsTitle": "まだレビューがありません — 最初の一件を書きませんか？",
-    "noReviewsBody": "Auto RepAI はまだ新しく、レビューは公開・永続的なものなので、ここには本物のレビューだけを掲載します。もし本プラグインが役に立ったなら、WordPress.org での率直な数行がどんな広告よりも他のサイト運営者の助けになります。",
+    "noReviewsBody": "AISiteVolt はまだ新しく、レビューは公開・永続的なものなので、ここには本物のレビューだけを掲載します。もし本プラグインが役に立ったなら、WordPress.org での率直な数行がどんな広告よりも他のサイト運営者の助けになります。",
     "leaveReview": "WordPress.org にレビューを書く"
   },
   "demos": {
@@ -507,7 +521,7 @@
     "exampleBadge": "出力例",
     "modChatbot": {
       "title": "AI Chatbot demo",
-      "desc": "This is the Pro chatbot module, grounded in our own documentation — ask it anything about Auto RepAI.",
+      "desc": "This is the Pro chatbot module, grounded in our own documentation — ask it anything about AISiteVolt.",
       "whatTitle": "What you are seeing",
       "points": [
         "Answers come only from the knowledge base you fill in — it declines what it does not know instead of inventing it.",
@@ -525,13 +539,13 @@
   },
   "chat": {
     "open": "AI に質問",
-    "title": "Auto RepAI assistant",
+    "title": "AISiteVolt assistant",
     "subtitle": "Answers from our documentation",
-    "greeting": "Hi! Ask me anything about Auto RepAI — features, pricing, or how a module works. I answer only from our documentation.",
+    "greeting": "Hi! Ask me anything about AISiteVolt — features, pricing, or how a module works. I answer only from our documentation.",
     "placeholder": "質問を入力…",
     "send": "送信",
-    "errorRate": "I have hit the demo limit for now. Please try again in an hour or email support@autorepai.com.",
-    "errorOffline": "The assistant is temporarily unavailable — email support@autorepai.com and a human will answer.",
+    "errorRate": "I have hit the demo limit for now. Please try again in an hour or email support@aisitevolt.com.",
+    "errorOffline": "The assistant is temporarily unavailable — email support@aisitevolt.com and a human will answer.",
     "errorGeneric": "Something went wrong. Please try again.",
     "footer": "This is the same chatbot module you get in Pro.",
     "suggestions": [
@@ -543,5 +557,63 @@
     "reset": "新しいチャット",
     "typing": "入力中",
     "hint": "Enter で送信 · Shift+Enter で改行"
+  },
+  "faq": {
+    "title": "実際によくある質問",
+    "subtitle": "短い回答です。無料版にない機能はその旨を明記しています。",
+    "items": [
+      {
+        "q": "AISiteVolt は本当に無料ですか？",
+        "a": "はい。WordPress.org のプラグインは無料で、利用回数の上限も期限もありません。ご自身の AI キーを使うため、当社が単語単位で課金することはありません。有料の Professional 版は別モジュール（自動化、チャットボット、代理店向けレポート）を追加するもので、無料機能の制限を解除するものではありません。"
+      },
+      {
+        "q": "API キーは必要ですか？",
+        "a": "ご自身の OpenAI キー、またはご自身のマシンで動くモデルが必要です。AISiteVolt は localhost の Ollama、LM Studio、vLLM、LiteLLM と通信できます。その場合キーも費用も不要です。"
+      },
+      {
+        "q": "AI の費用はどれくらいですか？",
+        "a": "料金はプロバイダーへ直接支払います。OpenAI なら記事 1 本あたり通常数セントです。ローカルモデルなら費用はかかりません。"
+      },
+      {
+        "q": "コンテンツは御社のサーバーを経由しますか？",
+        "a": "いいえ。リクエストはお使いの WordPress サーバーから選択したプロバイダーへ直接送られます。プロンプトも本文も当社は見ません。ローカルモデルならデータは一切マシンの外へ出ません。"
+      },
+      {
+        "q": "GEO と llms.txt とは何ですか？",
+        "a": "GEO は青いリンクだけでなく AI の回答に向けた最適化です。AISiteVolt は各記事が ChatGPT・Perplexity・Gemini に引用される可能性を採点し、不足点を示します。llms.txt はサイトを AI クローラーに紹介するファイルで、プラグインがワンクリックで生成します。"
+      },
+      {
+        "q": "WooCommerce、Yoast、Rank Math で動きますか？",
+        "a": "はい。生成されたメタディスクリプションとフォーカスキーワードは Yoast SEO と Rank Math のフィールドに書き込まれ、無料版は WooCommerce 商品の薄い説明文や欠けた SEO 情報を検出します。"
+      },
+      {
+        "q": "アクセシビリティ法（EAA / WCAG）に役立ちますか？",
+        "a": "無料版は投稿とページを検査し、代替テキストの欠如、曖昧なリンク文言、見出し順序の乱れ、ヘッダーのない表を見つけます。Professional はこれらを AI で修正します — オーバーレイの裏ではなく、コンテンツそのものを直します。"
+      }
+    ]
+  },
+  "localAi": {
+    "badge": "無料機能",
+    "title": "AI を自分のマシンで動かす",
+    "subtitle": "AISiteVolt を Ollama、LM Studio、vLLM、LiteLLM に向けるだけ。API キーは不要、単語課金もなし、プロンプトはサーバーから一切出ません。",
+    "ctaGuide": "設定ガイドを読む",
+    "ctaInstall": "無料プラグインを入れる",
+    "v1t": "AI の請求書がゼロ",
+    "v1d": "ローカルモデルの実行費用はかかりません。下書きを百本作っても請求は変わらずゼロです。",
+    "v2t": "データは外に出ない",
+    "v2d": "プロンプトも本文も自分のマシン上のアドレスへ送られます。当社にも OpenAI にも、どこにも送られません。",
+    "v3t": "オフラインで動く",
+    "v3d": "インターネットがなくても大丈夫。ノート PC でも、機内でも、顧客のファイアウォールの内側でも使えます。",
+    "howTitle": "4 ステップ",
+    "s1": "Ollama を入れてモデルを取得 — コマンド 1 行：ollama pull llama3.2",
+    "s2": "WordPress で AISiteVolt → 設定 → API キー を開く",
+    "s3": "http://localhost:11434 とモデル名を入力し、テストを押す",
+    "s4": "プロバイダーで「ローカル AI サーバー」を選び、いつも通り書く",
+    "worksTitle": "OpenAI 互換ならどれでも",
+    "worksNote": "OpenAI のチャット API を話せれば動きます。代表的なもの：",
+    "limitsTitle": "できないこと",
+    "limitsBody": "ローカルモデルが担うのはテキストです。記事、リライト、商品説明、FAQ、GEO 修正。画像生成・文字起こし・音声合成は引き続きクラウドが必要で、小さなローカルモデルは長文で最上位モデルより明らかに弱く書きます。用途ごとにプロバイダーを切り替えられます。",
+    "agencyTitle": "制作会社の進め方に合う",
+    "agencyBody": "ローカルでサイトを組み、コンテンツ一式をオフラインかつ無料で生成し、重要なページだけクラウドモデルに切り替える。作業中、顧客の資料はノート PC から一歩も出ません。"
   }
 }

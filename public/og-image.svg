@@ -22,13 +22,13 @@
   <rect width="1200" height="630" fill="url(#glow2)"/>
   <g transform="translate(100, 180)">
     <rect x="0" y="0" width="88" height="88" rx="22" fill="url(#logo)"/>
-    <path d="M20 66 L44 22 L68 66 M28 52 L60 52" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M50.9 12.4 L26.1 49.5 H40.6 L37.1 75.6 L61.9 38.5 H47.4 Z" fill="white" stroke="white" stroke-width="3.4" stroke-linejoin="round"/>
   </g>
-  <text x="210" y="232" font-family="system-ui, -apple-system, Inter, sans-serif" font-weight="800" font-size="52" fill="white">Auto RepAI</text>
-  <text x="210" y="268" font-family="system-ui, -apple-system, Inter, sans-serif" font-weight="500" font-size="24" fill="#fb923c">AI Content Generator for WordPress</text>
-  <text x="100" y="400" font-family="system-ui, -apple-system, Inter, sans-serif" font-weight="700" font-size="72" fill="white">Turn WordPress</text>
-  <text x="100" y="480" font-family="system-ui, -apple-system, Inter, sans-serif" font-weight="700" font-size="72" fill="url(#logo)">into an AI Studio.</text>
-  <g transform="translate(100, 540)" font-family="system-ui, -apple-system, Inter, sans-serif" fill="#94a3b8" font-size="22">
+  <text x="210" y="232" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-weight="800" font-size="52" fill="white">AISiteVolt</text>
+  <text x="210" y="268" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-weight="500" font-size="24" fill="#fb923c">AI Content Generator for WordPress</text>
+  <text x="100" y="400" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-weight="700" font-size="72" fill="white">Turn WordPress</text>
+  <text x="100" y="480" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-weight="700" font-size="72" fill="url(#logo)">into an AI Studio.</text>
+  <g transform="translate(100, 540)" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" fill="#94a3b8" font-size="22">
     <text x="0" y="0">OpenAI  ·  Claude  ·  Gemini  ·  Cohere  ·  18 Tools  ·  10 Languages</text>
   </g>
 </svg>

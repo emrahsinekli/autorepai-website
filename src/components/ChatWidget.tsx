@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { MessageCircle, X, Minus } from "lucide-react";
 import { BotAvatar, ChatPanel, type ChatLabels } from "./ChatPanel";
+import { useBodyScrollLock } from "@/lib/useBodyScrollLock";
 
 /**
  * Floating site assistant. Same engine as the embedded demo on /demos, so what
@@ -11,6 +12,19 @@ import { BotAvatar, ChatPanel, type ChatLabels } from "./ChatPanel";
 export function ChatWidget({ labels }: { labels: ChatLabels }) {
   const [open, setOpen] = useState(false);
   const [nudge, setNudge] = useState(false);
+  const [isPhone, setIsPhone] = useState(false);
+
+  // The sheet is full-screen on phones and a floating panel from sm up. Only the
+  // full-screen form should freeze the page behind it.
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 639px)");
+    const sync = () => setIsPhone(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
+
+  useBodyScrollLock(open && isPhone);
 
   // A single, quiet nudge — never repeated in the same session.
   useEffect(() => {
@@ -34,7 +48,11 @@ export function ChatWidget({ labels }: { labels: ChatLabels }) {
   return (
     <>
       {!open && (
-        <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-2.5">
+        <div
+          data-chat-fab
+          className="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-2.5 sm:z-50"
+          style={{ bottom: "max(1.25rem, env(safe-area-inset-bottom))" }}
+        >
           {nudge && (
             <div className="max-w-[240px] animate-[fadeIn_.3s_ease] rounded-2xl rounded-br-sm bg-white px-4 py-3 text-[13px] leading-snug text-ink-700 shadow-xl ring-1 ring-ink-100">
               {labels.greeting}
@@ -56,42 +74,63 @@ export function ChatWidget({ labels }: { labels: ChatLabels }) {
       )}
 
       {open && (
-        <div className="fixed inset-x-0 bottom-0 z-50 sm:inset-x-auto sm:bottom-5 sm:right-5">
-          <div className="flex h-[min(88vh,620px)] w-full flex-col overflow-hidden rounded-t-2xl border border-ink-200 bg-white shadow-2xl sm:h-[min(80vh,600px)] sm:w-[400px] sm:rounded-2xl">
-            <header className="flex items-center gap-3 bg-gradient-to-r from-brand-700 via-brand-600 to-brand-500 px-4 py-3.5 text-white">
-              <BotAvatar className="h-9 w-9 !bg-white/15 !shadow-none" />
-              <div className="min-w-0 flex-1">
-                <div className="font-display text-sm font-bold leading-tight">{labels.title}</div>
-                <div className="mt-0.5 flex items-center gap-1.5 text-[11px] text-white/85">
-                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-300" />
-                  {labels.online}
+        <>
+          {/* Backdrop, phones only — the desktop panel is small enough to sit
+              over the page without hiding it. */}
+          <button
+            type="button"
+            aria-label="close"
+            onClick={() => setOpen(false)}
+            className="fixed inset-0 z-40 bg-ink-900/40 backdrop-blur-[2px] sm:hidden"
+          />
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label={labels.title}
+            className="fixed inset-0 z-50 sm:inset-auto sm:bottom-5 sm:right-5"
+          >
+            <div className="flex h-[100dvh] w-full flex-col overflow-hidden bg-white sm:h-[min(80vh,600px)] sm:w-[400px] sm:rounded-2xl sm:border sm:border-ink-200 sm:shadow-2xl">
+              <header
+                className="flex items-center gap-3 bg-gradient-to-r from-brand-700 via-brand-600 to-brand-500 px-4 py-3.5 text-white"
+                style={{ paddingTop: "max(0.875rem, env(safe-area-inset-top))" }}
+              >
+                <BotAvatar className="h-9 w-9 !bg-white/15 !shadow-none" />
+                <div className="min-w-0 flex-1">
+                  <div className="font-display text-sm font-bold leading-tight">{labels.title}</div>
+                  <div className="mt-0.5 flex items-center gap-1.5 text-[11px] text-white/85">
+                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-300" />
+                    {labels.online}
+                  </div>
                 </div>
-              </div>
-              <button
-                type="button"
-                onClick={() => setOpen(false)}
-                aria-label="minimize"
-                className="rounded-lg p-1.5 transition hover:bg-white/15"
-              >
-                <Minus className="h-4 w-4" />
-              </button>
-              <button
-                type="button"
-                onClick={() => setOpen(false)}
-                aria-label="close"
-                className="rounded-lg p-1.5 transition hover:bg-white/15"
-              >
-                <X className="h-4 w-4" />
-              </button>
-            </header>
+                <button
+                  type="button"
+                  onClick={() => setOpen(false)}
+                  aria-label="minimize"
+                  className="hidden rounded-lg p-1.5 transition hover:bg-white/15 sm:block"
+                >
+                  <Minus className="h-4 w-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setOpen(false)}
+                  aria-label="close"
+                  className="grid h-10 w-10 place-items-center rounded-lg transition hover:bg-white/15 sm:h-auto sm:w-auto sm:p-1.5"
+                >
+                  <X className="h-5 w-5 sm:h-4 sm:w-4" />
+                </button>
+              </header>
 
-            <ChatPanel labels={labels} storageKey="ar-chat" autoFocus />
+              <ChatPanel labels={labels} storageKey="ar-chat" autoFocus={!isPhone} />
 
-            <p className="border-t border-ink-100 bg-white px-3 py-2 text-center text-[10px] text-ink-400">
-              {labels.footer}
-            </p>
+              <p
+                className="border-t border-ink-100 bg-white px-3 py-2 text-center text-[10px] text-ink-400"
+                style={{ paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))" }}
+              >
+                {labels.footer}
+              </p>
+            </div>
           </div>
-        </div>
+        </>
       )}
     </>
   );

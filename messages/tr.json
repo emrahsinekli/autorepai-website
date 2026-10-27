@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteName": "Auto RepAI",
+    "siteName": "AISiteVolt",
     "tagline": "WordPress için AI İçerik Üretici",
     "description": "Blog yazıları ve AI görselleri üretin, eski içeriği onarın, ChatGPT ve Google'daki görünürlüğünüzü artırın — hepsi WordPress panelinizde, kendi API anahtarlarınızla.",
     "keywords": "WordPress AI eklentisi, yapay zeka içerik üretici, ChatGPT WordPress eklentisi, Claude WordPress, Gemini WordPress eklentisi, AI blog yazar, otomatik blog yazı üretici, YouTube blog çevirici, ses yazı, podcast blog, AI görsel üretici WordPress, DALL-E WordPress, Stable Diffusion WordPress, AI chatbot WordPress, SEO analiz eklentisi, içerik onarıcı, AI iç bağlantı aracı, AI yorum yanıtlayıcı, WordPress otomasyon AI, OpenAI eklentisi, çoklu kaynak içerik üretici, iş akışı otomasyonu WordPress, yapay zeka içerik aracı, ücretsiz AI eklentisi WordPress, yapay zeka blog yazarı"
@@ -153,7 +153,7 @@
     }
   },
   "showcase": {
-    "title": "Auto RepAI'yi iş başında görün",
+    "title": "AISiteVolt'yi iş başında görün",
     "subtitle": "Eklentiden gerçek çıktı — tam bir blog yazısı ve öne çıkan görsel, WordPress içinde saniyeler içinde üretildi.",
     "dashboard": {
       "title": "Tek panel, tüm AI araçları",
@@ -183,7 +183,9 @@
   "providers": {
     "title": "Tüm büyük AI sağlayıcıları ile çalışır",
     "subtitle": "Kendi API anahtarını getir. Verilerini asla saklamaz veya proxy'lemeyiz.",
-    "seoCompat": "SEO eklentilerinizle uyumlu çalışır"
+    "seoCompat": "SEO eklentilerinizle uyumlu çalışır",
+    "local": "Kendi sunucun",
+    "localNote": "Ya da modelleri kendin çalıştır: AISiteVolt'yı kendi makinendeki Ollama, LM Studio, vLLM veya LiteLLM'e bağla — API faturası yok, hiçbir veri sunucundan çıkmaz."
   },
   "pricing": {
     "title": "Basit fiyatlandırma",
@@ -197,7 +199,7 @@
       "features": [
         "İçerik Üretici — tüm OpenAI modelleri",
         "Yapay Zekâ Görsel Üretici (GPT Image)",
-        "Mevcut yazılar için Auto Repair + tazelik tarayıcı",
+        "Mevcut yazılar için Content Repair + tazelik tarayıcı",
         "Editör içinde Hızlı AI Düzenleme",
         "Toplu İçerik — sınırsız konu listesi",
         "AI Görünürlük (GEO) puanı + llms.txt üretici",
@@ -205,6 +207,7 @@
         "Sağlık Raporu — yazdırılabilir GEO + erişilebilirlik PDF’i",
         "WooCommerce içerik ve görsel alt metin tarayıcıları",
         "Yoast SEO ve Rank Math entegrasyonu",
+        "Yerel AI sunucusu desteği — kendi makinendeki Ollama veya LM Studio, API maliyeti sıfır",
         "Hiçbir kullanım sınırı yok — kendi OpenAI anahtarınızı kullanırsınız"
       ]
     },
@@ -234,20 +237,31 @@
         "Öncelikli e-posta desteği"
       ]
     },
-    "note": "Ücretsiz eklenti eksiksizdir ve kullanım sınırı yoktur — Pro yalnızca ayrı modüller ekler. Her durumda kendi yapay zekâ anahtarınızı kullanır, sağlayıcıya doğrudan ödersiniz. Tek site lisansı, 7 gün para iade garantisi; ödeme ekranında ömür boyu seçeneği mevcuttur.",
+    "note": "Ücretsiz eklenti eksiksizdir ve kullanım sınırı yoktur — Pro yalnızca ayrı modüller ekler. Her durumda kendi yapay zekâ anahtarınızı kullanır, sağlayıcıya doğrudan ödersiniz. Yukarıdan 1–10 site lisansı seç; aylık, yıllık veya ömür boyu. 7 gün para iade garantisi.",
     "tiers": {
       "title": "Birden fazla site mi lazım?",
       "subtitle": "Aynı Professional planı, daha fazla aktivasyon. Fiyatlar USD.",
-      "sites": "Site",
+      "sites": "Kaç site?",
       "monthly": "Aylık",
       "annual": "Yıllık",
       "lifetime": "Ömür boyu",
-      "cta": "Lisansını seç"
+      "cta": "Lisansını seç",
+      "perMonth": "/ ay",
+      "perYear": "/ yıl",
+      "once": "tek seferlik",
+      "site": "site",
+      "sitesPlural": "site",
+      "save": "%d% tasarruf",
+      "billedAnnually": "yıllık ödersen %s / yıl",
+      "equivalent": "aylık %s",
+      "ctaLifetime": "Ömür boyu al",
+      "trialNote": "7 gün ücretsiz deneme · istediğin an iptal",
+      "guarantee": "Tek ödeme, sonsuza kadar kullan · 7 gün iade garantisi"
     }
   },
   "cta": {
     "title": "AI'ı işe koşmaya hazır mısın?",
-    "subtitle": "Auto RepAI'ı herhangi bir WordPress sitesine 60 saniyede kur. Kendi API anahtarlarınla sonsuza dek ücretsiz.",
+    "subtitle": "AISiteVolt'ı herhangi bir WordPress sitesine 60 saniyede kur. Kendi API anahtarlarınla sonsuza dek ücretsiz.",
     "button": "WordPress.org'dan indir",
     "secondary": "Dokümanı oku"
   },
@@ -268,25 +282,25 @@
   },
   "docs": {
     "title": "Dokümantasyon",
-    "subtitle": "Auto RepAI'a başlamak için ihtiyacın olan her şey.",
+    "subtitle": "AISiteVolt'a başlamak için ihtiyacın olan her şey.",
     "gettingStarted": {
       "title": "Başlarken",
       "install": {
         "title": "Kurulum",
-        "body": "Auto RepAI'ı WordPress.org'dan indir veya WordPress panelinden Eklentiler → Yeni Ekle üzerinden doğrudan kur. Eklentiyi etkinleştirdiğinde admin yan menüsünde Auto RepAI menüsünü görürsün."
+        "body": "AISiteVolt'ı WordPress.org'dan indir veya WordPress panelinden Eklentiler → Yeni Ekle üzerinden doğrudan kur. Eklentiyi etkinleştirdiğinde admin yan menüsünde AISiteVolt menüsünü görürsün."
       },
       "apiKeys": {
         "title": "API Anahtarları Ekleme",
-        "body": "Auto RepAI → Ayarlar → API Anahtarları bölümüne git. En az bir sağlayıcının anahtarını yapıştır (başlamak için OpenAI önerilir). Anahtarlar WordPress veritabanında şifrelenmiş olarak saklanır; Auto RepAI sunucularına asla gönderilmez."
+        "body": "AISiteVolt → Ayarlar → API Anahtarları bölümüne git. En az bir sağlayıcının anahtarını yapıştır (başlamak için OpenAI önerilir). Anahtarlar WordPress veritabanında şifrelenmiş olarak saklanır; AISiteVolt sunucularına asla gönderilmez."
       },
       "firstPost": {
         "title": "İlk Yazını Üretme",
-        "body": "Auto RepAI → İçerik Üretici'yi aç. Bir konu gir, sağlayıcı ve model seç, Üret'e bas. Sonuç Gutenberg editöründe inceleme ve yayınlama için hazır görünür."
+        "body": "AISiteVolt → İçerik Üretici'yi aç. Bir konu gir, sağlayıcı ve model seç, Üret'e bas. Sonuç Gutenberg editöründe inceleme ve yayınlama için hazır görünür."
       }
     },
     "modules": {
       "title": "Tüm Modüller",
-      "body": "Auto RepAI 18 modülle gelir. Her modülün Auto RepAI admin menüsünde kendi sayfası vardır; satır içi dokümantasyon ve örnekler içerir."
+      "body": "AISiteVolt 18 modülle gelir. Her modülün AISiteVolt admin menüsünde kendi sayfası vardır; satır içi dokümantasyon ve örnekler içerir."
     },
     "support": {
       "title": "Destek",
@@ -301,11 +315,11 @@
   "privacy": {
     "title": "Gizlilik Politikası",
     "updated": "Son güncelleme",
-    "intro": "Bu Gizlilik Politikası, Auto RepAI'ın (\"Eklenti\", \"biz\") verileri nasıl işlediğini açıklar. Auto RepAI tamamen kendi WordPress kurulumunun içinde çalışır.",
+    "intro": "Bu Gizlilik Politikası, AISiteVolt'ın (\"Eklenti\", \"biz\") verileri nasıl işlediğini açıklar. AISiteVolt tamamen kendi WordPress kurulumunun içinde çalışır.",
     "sections": {
       "noCollection": {
         "title": "Topladığımız Veriler",
-        "body": "Auto RepAI sunucularımızda hiçbir kişisel veri toplamaz, iletmez veya saklamaz. Ürettiğin, düzenlediğin veya içeri aldığın tüm içerik WordPress sitende ve veritabanında kalır."
+        "body": "AISiteVolt sunucularımızda hiçbir kişisel veri toplamaz, iletmez veya saklamaz. Ürettiğin, düzenlediğin veya içeri aldığın tüm içerik WordPress sitende ve veritabanında kalır."
       },
       "thirdParty": {
         "title": "Üçüncü Taraf AI Hizmetleri",
@@ -317,7 +331,7 @@
       },
       "website": {
         "title": "Bu Web Sitesi",
-        "body": "autorepai.com, çerez ve kişisel tanımlayıcı saklamayan gizlilik odaklı analitikler (Vercel Analytics) kullanır. Site reklam izleyicileri çalıştırmaz."
+        "body": "aisitevolt.com, çerez ve kişisel tanımlayıcı saklamayan gizlilik odaklı analitikler (Vercel Analytics) kullanır. Site reklam izleyicileri çalıştırmaz."
       },
       "contact": {
         "title": "İletişim",
@@ -328,15 +342,15 @@
   "terms": {
     "title": "Kullanım Koşulları",
     "updated": "Son güncelleme",
-    "intro": "Auto RepAI eklentisini ve bu web sitesini kurarak veya kullanarak aşağıdaki koşulları kabul etmiş olursun.",
+    "intro": "AISiteVolt eklentisini ve bu web sitesini kurarak veya kullanarak aşağıdaki koşulları kabul etmiş olursun.",
     "sections": {
       "license": {
         "title": "Lisans",
-        "body": "Auto RepAI, WordPress ile eşleşen GPLv2 lisansı altında yayınlanır. Eklentiyi bu koşullar altında özgürce kullanabilir, değiştirebilir ve dağıtabilirsin."
+        "body": "AISiteVolt, WordPress ile eşleşen GPLv2 lisansı altında yayınlanır. Eklentiyi bu koşullar altında özgürce kullanabilir, değiştirebilir ve dağıtabilirsin."
       },
       "apiResponsibility": {
         "title": "Üçüncü Taraf API'lerin Kullanımı",
-        "body": "Auto RepAI, kendi API anahtarlarını kullanarak AI hizmetlerine bağlanır. Her AI sağlayıcısının hizmet şartlarına uymak ve onların tahsil ettiği herhangi bir masraftan yalnızca sen sorumlusun."
+        "body": "AISiteVolt, kendi API anahtarlarını kullanarak AI hizmetlerine bağlanır. Her AI sağlayıcısının hizmet şartlarına uymak ve onların tahsil ettiği herhangi bir masraftan yalnızca sen sorumlusun."
       },
       "noWarranty": {
         "title": "Garanti Yok",
@@ -359,10 +373,10 @@
   "geo": {
     "badge": "GEO · Üretken Arama Optimizasyonu",
     "title": "ChatGPT sitenizi görmezden mi geliyor?",
-    "subtitle": "İnsanlar artık arama yapmak yerine yapay zekâya soruyor. Yazılarınız alıntılanacak şekilde yazılmadıysa o cevaplarda hiç yoksunuz. Auto RepAI her yazıyı alıntılanabilirlik için puanlar ve eksikleri onarır.",
+    "subtitle": "İnsanlar artık arama yapmak yerine yapay zekâya soruyor. Yazılarınız alıntılanacak şekilde yazılmadıysa o cevaplarda hiç yoksunuz. AISiteVolt her yazıyı alıntılanabilirlik için puanlar ve eksikleri onarır.",
     "problemTitle": "Kimsenin optimize etmediği değişim",
     "problem": "Google size tık gönderir. ChatGPT, Perplexity ve Gemini ise sizi alıntılamadıkça hiçbir şey göndermez. Sıralamada olmak artık anılmakla aynı şey değil.",
-    "howTitle": "Auto RepAI bunu nasıl çözüyor",
+    "howTitle": "AISiteVolt bunu nasıl çözüyor",
     "s1t": "1. Her yazıyı puanla",
     "s1d": "Ücretsiz tarama her yazıyı 0-100 arası puanlar: alıntılanabilir giriş, SSS, şema, yapı, somut veriler.",
     "s2t": "2. Eksikleri onar",
@@ -370,19 +384,19 @@
     "s3t": "3. Onarılmış kal",
     "s3d": "Otopilot düzenli tarar, en zayıf yazıları otomatik onarır ve size haftalık rapor e-postası gönderir.",
     "llmsTitle": "Ayrıca: tek tıkla llms.txt",
-    "llms": "llms.txt, yapay zekâ çağının robots.txt'idir — AI tarayıcılarına sitenizin ne hakkında olduğunu ve hangi sayfaların önemli olduğunu söyler. Auto RepAI bunu ücretsiz üretir ve yayınlar.",
+    "llms": "llms.txt, yapay zekâ çağının robots.txt'idir — AI tarayıcılarına sitenizin ne hakkında olduğunu ve hangi sayfaların önemli olduğunu söyler. AISiteVolt bunu ücretsiz üretir ve yayınlar.",
     "ctaTitle": "AI görünürlük puanınızı görün",
     "ctaText": "Ücretsiz kurun, yazılarınızı tarayın ve içeriğinizin gerçekte ne kadar alıntılanabilir olduğunu öğrenin."
   },
   "llmstxt": {
     "badge": "Ücretsiz araç",
     "title": "WordPress için llms.txt üretici",
-    "subtitle": "llms.txt, yapay zekâ çağının robots.txt'idir. ChatGPT, Perplexity, Claude ve diğer AI tarayıcılarına sitenizin ne hakkında olduğunu ve hangi sayfaların önemli olduğunu söyler. Auto RepAI bunu sizin için ücretsiz yazar ve yayınlar.",
+    "subtitle": "llms.txt, yapay zekâ çağının robots.txt'idir. ChatGPT, Perplexity, Claude ve diğer AI tarayıcılarına sitenizin ne hakkında olduğunu ve hangi sayfaların önemli olduğunu söyler. AISiteVolt bunu sizin için ücretsiz yazar ve yayınlar.",
     "whatTitle": "llms.txt nedir?",
     "what": "Sitenizin kökünde duran düz bir Markdown dosyasıdır (siteniz.com/llms.txt) ve sitenizi yapay zekâ sistemlerine tanıtır: kısa açıklama, önemli sayfalarınız ve en iyi yazılarınız tek satırlık özetlerle. robots.txt'ten farkı: hiçbir şeyi engellemez — anlatır.",
     "howTitle": "Üretici nasıl çalışır",
     "s1t": "1. Ücretsiz eklentiyi kurun",
-    "s1d": "Auto RepAI, WordPress panelinize bir AI Görünürlük sayfası ekler.",
+    "s1d": "AISiteVolt, WordPress panelinize bir AI Görünürlük sayfası ekler.",
     "s2t": "2. llms.txt Üret'e tıklayın",
     "s2d": "Dosyayı gerçek sitenizden oluşturur: ad, slogan, önemli sayfalar ve son yazılarınız kısa özetleriyle.",
     "s3t": "3. Kökte yayınlanır",
@@ -393,9 +407,9 @@
     "ctaText": "Hesap yok, abonelik yok. Eklentiyi kurun ve tek butona basın."
   },
   "how": {
-    "eyebrow": "Auto RepAI nasıl çalışır",
+    "eyebrow": "AISiteVolt nasıl çalışır",
     "title": "Üret, onar ve kanıtla — hepsi WordPress içinde",
-    "subtitle": "Auto RepAI sadece “bana yazı yaz” butonu değil. Var olan içeriğinizi puanlar, yapay zekâ ile onarır, programlı çalışarak onarılmış tutar ve ilerlemeyi gösteren raporu elinize verir.",
+    "subtitle": "AISiteVolt sadece “bana yazı yaz” butonu değil. Var olan içeriğinizi puanlar, yapay zekâ ile onarır, programlı çalışarak onarılmış tutar ve ilerlemeyi gösteren raporu elinize verir.",
     "note": "İstekleriniz kendi anahtarınızla, sunucunuzdan doğrudan yapay zekâ sağlayıcısına gider. Hiçbir veri bizim sunucularımızdan geçmez ve ücretsiz sürümde kullanım sınırı yoktur.",
     "install": {
       "title": "Ücretsiz eklentiyi kurun",
@@ -416,7 +430,7 @@
   },
   "integrations": {
     "title": "Zaten kullandığınız araçlarla çalışır",
-    "subtitle": "Auto RepAI SEO eklentinize yazar, sevdiğiniz kaynaklardan okur ve ekibinizin yaşadığı araçlara bildirim gönderir.",
+    "subtitle": "AISiteVolt SEO eklentinize yazar, sevdiğiniz kaynaklardan okur ve ekibinizin yaşadığı araçlara bildirim gönderir.",
     "trademarks": "Tüm ürün adları, logolar ve markalar ilgili sahiplerine aittir; yalnızca uyumluluğu belirtmek için gösterilmektedir.",
     "groups": {
       "platform": "Platform",
@@ -433,7 +447,7 @@
     "rating": "puan",
     "verified": "Doğrulanmış",
     "noReviewsTitle": "Henüz yorum yok — ilk sen olmak ister misin?",
-    "noReviewsBody": "Auto RepAI yeni bir eklenti ve her yorum herkese açık ve kalıcı olduğu için burada yalnızca gerçek yorumları gösteriyoruz. Eklenti sende bir şeyi onardıysa, WordPress.org’a yazacağın birkaç dürüst cümle, satın alabileceğimiz her reklamdan daha çok işe yarar.",
+    "noReviewsBody": "AISiteVolt yeni bir eklenti ve her yorum herkese açık ve kalıcı olduğu için burada yalnızca gerçek yorumları gösteriyoruz. Eklenti sende bir şeyi onardıysa, WordPress.org’a yazacağın birkaç dürüst cümle, satın alabileceğimiz her reklamdan daha çok işe yarar.",
     "leaveReview": "WordPress.org’da yorum yaz"
   },
   "demos": {
@@ -507,7 +521,7 @@
     "exampleBadge": "Örnek çıktı",
     "modChatbot": {
       "title": "AI Sohbet Botu demosu",
-      "desc": "Bu, Pro sohbet botu modülüdür; kendi dokümantasyonumuzla temellendirilmiştir — Auto RepAI hakkında her şeyi sorun.",
+      "desc": "Bu, Pro sohbet botu modülüdür; kendi dokümantasyonumuzla temellendirilmiştir — AISiteVolt hakkında her şeyi sorun.",
       "whatTitle": "Burada ne görüyorsunuz",
       "points": [
         "Yanıtlar yalnızca sizin doldurduğunuz bilgi bankasından gelir — bilmediğini uydurmaz, bilmediğini söyler.",
@@ -525,13 +539,13 @@
   },
   "chat": {
     "open": "Yapay zekâya sor",
-    "title": "Auto RepAI asistanı",
+    "title": "AISiteVolt asistanı",
     "subtitle": "Dokümantasyonumuzdan yanıtlar",
-    "greeting": "Merhaba! Auto RepAI hakkında her şeyi sorabilirsiniz — özellikler, fiyatlar veya bir modülün nasıl çalıştığı. Yalnızca kendi dokümantasyonumuzdan yanıtlarım.",
+    "greeting": "Merhaba! AISiteVolt hakkında her şeyi sorabilirsiniz — özellikler, fiyatlar veya bir modülün nasıl çalıştığı. Yalnızca kendi dokümantasyonumuzdan yanıtlarım.",
     "placeholder": "Sorunuzu yazın…",
     "send": "Gönder",
-    "errorRate": "Şimdilik demo limitine ulaştım. Bir saat sonra tekrar deneyin veya support@autorepai.com adresine yazın.",
-    "errorOffline": "Asistan geçici olarak kullanılamıyor — support@autorepai.com adresine yazın, bir insan yanıtlasın.",
+    "errorRate": "Şimdilik demo limitine ulaştım. Bir saat sonra tekrar deneyin veya support@aisitevolt.com adresine yazın.",
+    "errorOffline": "Asistan geçici olarak kullanılamıyor — support@aisitevolt.com adresine yazın, bir insan yanıtlasın.",
     "errorGeneric": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
     "footer": "Bu, Pro'da aldığınız sohbet botu modülünün aynısıdır.",
     "suggestions": [
@@ -543,5 +557,63 @@
     "reset": "Yeni sohbet",
     "typing": "Yazıyor",
     "hint": "Göndermek için Enter · yeni satır için Shift+Enter"
+  },
+  "faq": {
+    "title": "İnsanların gerçekten sorduğu sorular",
+    "subtitle": "Kısa cevaplar. Ücretsiz sürümde olmayan bir şey varsa açıkça yazıyor.",
+    "items": [
+      {
+        "q": "AISiteVolt gerçekten ücretsiz mi?",
+        "a": "Evet. WordPress.org'daki eklenti ücretsiz, kullanım sınırı yok ve süreli değil. Kendi yapay zekâ anahtarını kullandığın için kelime başına ücret almıyoruz. Ücretli Professional sürümü ayrı modüller ekler — otopilotlar, sohbet botu, ajans raporları — ücretsiz araçların önündeki bir kilidi açmaz."
+      },
+      {
+        "q": "API anahtarı gerekiyor mu?",
+        "a": "Kendi OpenAI anahtarın ya da kendi makinende çalışan bir model gerekiyor. AISiteVolt, localhost'taki Ollama, LM Studio, vLLM veya LiteLLM ile konuşabiliyor; bu durumda ne anahtar ne de maliyet var."
+      },
+      {
+        "q": "Yapay zekânın maliyeti ne?",
+        "a": "Ödemeyi doğrudan sağlayıcına yaparsın. OpenAI ile tam bir blog yazısı genelde birkaç sent tutar. Yerel modelde ise elektrik dışında hiçbir maliyet yok."
+      },
+      {
+        "q": "İçeriğim sizin sunucularınızdan geçiyor mu?",
+        "a": "Hayır. İstekler WordPress sunucundan doğrudan seçtiğin sağlayıcıya gider. Ne komutlarını ne içeriğini görürüz; yerel modelde ise hiçbir veri makinenden çıkmaz."
+      },
+      {
+        "q": "GEO ve llms.txt nedir?",
+        "a": "GEO, sadece mavi linkler için değil yapay zekâ cevapları için optimizasyon demek: AISiteVolt her yazını ChatGPT, Perplexity veya Gemini'nin alıntılama ihtimaline göre puanlar ve eksikleri gösterir. llms.txt ise siteni yapay zekâ tarayıcılarına tanıtan dosyadır; eklenti bunu tek tıkla üretir."
+      },
+      {
+        "q": "WooCommerce, Yoast ve Rank Math ile çalışıyor mu?",
+        "a": "Evet. Üretilen meta açıklamalar ve odak anahtar kelimeler Yoast SEO ve Rank Math alanlarına yazılır; ücretsiz sürüm WooCommerce ürünlerini zayıf açıklama ve eksik SEO verisi için tarar."
+      },
+      {
+        "q": "Erişilebilirlik yasasına (EAA / WCAG) yardımı olur mu?",
+        "a": "Ücretsiz sürüm yazı ve sayfaları eksik alt metin, belirsiz bağlantı metni, bozuk başlık sırası ve başlıksız tablolar için tarar. Professional bu sorunları yapay zekâyla, bir kaplama aracının arkasında değil doğrudan içeriğin içinde düzeltir."
+      }
+    ]
+  },
+  "localAi": {
+    "badge": "Ücretsiz özellik",
+    "title": "Yapay zekâyı kendi makinende çalıştır",
+    "subtitle": "AISiteVolt'yı Ollama, LM Studio, vLLM veya LiteLLM'e bağla. API anahtarı yok, kelime başına fatura yok, tek bir komut bile sunucundan çıkmıyor.",
+    "ctaGuide": "Kurulum rehberini oku",
+    "ctaInstall": "Ücretsiz eklentiyi kur",
+    "v1t": "Yapay zekâ faturası yok",
+    "v1d": "Yerel model çalıştırmak bedava. Yüz taslak üret, fatura yine sıfır.",
+    "v2t": "Hiçbir veri sunucundan çıkmaz",
+    "v2d": "Komutlar ve içerik kendi makinendeki bir adrese gider. Bize değil, OpenAI'a değil, kimseye değil.",
+    "v3t": "Çevrimdışı çalışır",
+    "v3d": "İnternet yoksa da olur. Dizüstünde, uçakta veya müşterinin güvenlik duvarı arkasında işe yarar.",
+    "howTitle": "Dört adım",
+    "s1": "Ollama'yı kur ve bir model indir — tek komut: ollama pull llama3.2",
+    "s2": "WordPress'te AISiteVolt → Ayarlar → API Anahtarları'nı aç",
+    "s3": "http://localhost:11434 adresini ve model adını gir, Test'e bas",
+    "s4": "Sağlayıcı olarak “Yerel AI sunucusu”nu seç ve normal şekilde yaz",
+    "worksTitle": "OpenAI uyumlu her sunucu",
+    "worksNote": "OpenAI sohbet API'sini konuşuyorsa çalışır. Yaygın olanlar:",
+    "limitsTitle": "Neyi yapmaz",
+    "limitsBody": "Yerel modeller metin işini görür: makaleler, yeniden yazımlar, ürün metinleri, SSS bölümleri, GEO düzeltmeleri. Görsel üretimi, deşifre ve seslendirme hâlâ bulut sağlayıcı ister — ayrıca küçük bir yerel model, uzun içerikte sınır modellerden belirgin şekilde zayıf yazar. Sağlayıcıyı işe göre değiştirebilirsin.",
+    "agencyTitle": "Ajansların çalışma şekline göre",
+    "agencyBody": "Siteyi yerelde kur, tüm içeriği çevrimdışı ve sıfır maliyetle üret, sonra en kritik sayfalar için bulut modeline geç. Sen çalışırken müşterinin materyali dizüstünden hiç çıkmaz."
   }
 }

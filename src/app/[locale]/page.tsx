@@ -39,6 +39,8 @@ import { IntegrationStrip } from "@/components/Integrations";
 import { FreemiusBuy } from "@/components/FreemiusBuy";
 import { BrandMark } from "@/components/BrandLogos";
 import { SocialProof } from "@/components/SocialProof";
+import { ProPricing } from "@/components/ProPricing";
+import { Faq } from "@/components/Faq";
 import { REVIEWS } from "@/data/reviews";
 
 const FEATURE_ICONS = {
@@ -83,6 +85,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const tProviders = await getTranslations("providers");
   const tPricing = await getTranslations("pricing");
   const tCta = await getTranslations("cta");
+  const tFaq = await getTranslations("faq");
   const tHow = await getTranslations("how");
   const tInteg = await getTranslations("integrations");
   const tProof = await getTranslations("proof");
@@ -106,10 +109,17 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       {/* HERO */}
       <section className="relative overflow-hidden noise">
         <div className="absolute inset-0 bg-gradient-to-br from-brand-50 via-white to-ink-50 -z-10" />
-        <div className="absolute top-0 -left-10 w-72 h-72 bg-brand-300/30 rounded-full blur-3xl -z-10" />
-        <div className="absolute top-20 right-10 w-96 h-96 bg-purple-300/20 rounded-full blur-3xl -z-10" />
+        <div className="absolute top-0 -left-10 w-72 h-72 bg-brand-300/30 rounded-full blur-3xl -z-10 animate-aurora" />
+        <div
+          className="absolute top-20 right-10 w-96 h-96 bg-purple-300/20 rounded-full blur-3xl -z-10 animate-aurora"
+          style={{ animationDelay: "-5s" }}
+        />
+        <div
+          className="absolute -bottom-16 left-1/3 w-80 h-80 bg-brand-200/25 rounded-full blur-3xl -z-10 animate-aurora"
+          style={{ animationDelay: "-9s" }}
+        />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-20 lg:pt-24 lg:pb-28">
-          <div className="max-w-4xl mx-auto text-center">
+          <div className="max-w-4xl mx-auto text-center animate-slide-up">
             <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-ink-900 text-white text-xs font-semibold">
               <span className="w-1.5 h-1.5 rounded-full bg-brand-400 animate-pulse" />
               {t("badge")}
@@ -171,7 +181,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           </div>
 
           {/* HERO PRODUCT SHOT */}
-          <div className="mt-16 max-w-5xl mx-auto">
+          <div className="mt-16 max-w-5xl mx-auto animate-float">
             <div className="rounded-2xl overflow-hidden border border-ink-200/70 bg-white shadow-2xl shadow-ink-900/10">
               <div className="h-9 bg-ink-100 flex items-center gap-1.5 px-4 border-b border-ink-200/70">
                 <span className="w-3 h-3 rounded-full bg-red-400" />
@@ -337,8 +347,12 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl sm:text-3xl font-display font-bold">{tProviders("title")}</h2>
           <p className="mt-2 text-ink-600">{tProviders("subtitle")}</p>
-          <div className="mt-10 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-4">
+          <p className="mx-auto mt-3 max-w-2xl rounded-xl border border-ink-100 bg-white px-4 py-3 text-sm text-ink-700">
+            {tProviders("localNote")}
+          </p>
+          <div className="mt-10 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
             {[
+              { brand: "local", label: tProviders("local") },
               { brand: "openai", label: "OpenAI" },
               { brand: "claude", label: "Claude" },
               { brand: "gemini", label: "Gemini" },
@@ -403,7 +417,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </h2>
             <p className="mt-4 text-lg text-ink-600">{tPricing("subtitle")}</p>
           </div>
-          <div className="mt-14 grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          <div className="mt-14 grid md:grid-cols-2 gap-6 max-w-4xl mx-auto items-start">
             <PricingCard
               name={tPricing("free.name")}
               price={tPricing("free.price")}
@@ -413,65 +427,44 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               features={tPricing.raw("free.features") as string[]}
               highlighted={false}
             />
-            <PricingCard
-              name={tPricing("pro.name")}
-              price={tPricing("pro.price")}
-              period={tPricing("pro.period")}
-              priceMonth={tPricing("pro.priceMonth")}
-              priceMonthPeriod={tPricing("pro.priceMonthPeriod")}
-              originalPrice={tPricing("pro.originalPrice")}
-              discount={tPricing("pro.discount")}
-              desc={tPricing("pro.desc")}
-              cta={tPricing("pro.cta")}
-              badge={tPricing("pro.badge")}
+            <ProPricing
               features={tPricing.raw("pro.features") as string[]}
-              highlighted={true}
+              labels={{
+                name: tPricing("pro.name"),
+                badge: tPricing("pro.badge"),
+                desc: tPricing("pro.desc"),
+                monthly: tPricing("tiers.monthly"),
+                annual: tPricing("tiers.annual"),
+                lifetime: tPricing("tiers.lifetime"),
+                perMonth: tPricing("tiers.perMonth"),
+                perYear: tPricing("tiers.perYear"),
+                once: tPricing("tiers.once"),
+                sites: tPricing("tiers.sites"),
+                site: tPricing("tiers.site"),
+                sitesPlural: tPricing("tiers.sitesPlural"),
+                save: tPricing("tiers.save"),
+                billedAnnually: tPricing("tiers.billedAnnually"),
+                equivalent: tPricing("tiers.equivalent"),
+                cta: tPricing("pro.cta"),
+                ctaLifetime: tPricing("tiers.ctaLifetime"),
+                trialNote: tPricing("tiers.trialNote"),
+                guarantee: tPricing("tiers.guarantee")
+              }}
             />
           </div>
-          {/* Multi-site licence tiers — real Freemius pricing */}
-          <div className="mt-12 max-w-4xl mx-auto">
-            <h3 className="text-center font-display text-lg font-bold">{tPricing("tiers.title")}</h3>
-            <p className="mt-1 text-center text-sm text-ink-500">{tPricing("tiers.subtitle")}</p>
-            <div className="mt-6 overflow-x-auto">
-              <table className="w-full min-w-[520px] border-separate border-spacing-0 overflow-hidden rounded-2xl border border-ink-100 text-sm">
-                <thead>
-                  <tr className="bg-ink-50 text-left text-xs uppercase tracking-wider text-ink-500">
-                    <th className="px-4 py-3 font-semibold">{tPricing("tiers.sites")}</th>
-                    <th className="px-4 py-3 font-semibold">{tPricing("tiers.monthly")}</th>
-                    <th className="px-4 py-3 font-semibold">{tPricing("tiers.annual")}</th>
-                    <th className="px-4 py-3 font-semibold">{tPricing("tiers.lifetime")}</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    { sites: "1", m: "$8.99", a: "$83.88", l: "$259.99" },
-                    { sites: "2", m: "$11.99", a: "$119.88", l: "$359.99" },
-                    { sites: "5", m: "$22.99", a: "$215.88", l: "$649.99" },
-                    { sites: "10", m: "$39.99", a: "$383.88", l: "$1,159.99" }
-                  ].map((row) => (
-                    <tr key={row.sites} className="border-t border-ink-100">
-                      <td className="px-4 py-3 font-semibold text-ink-900">{row.sites}</td>
-                      <td className="px-4 py-3 text-ink-700">{row.m}</td>
-                      <td className="px-4 py-3 font-semibold text-ink-900">{row.a}</td>
-                      <td className="px-4 py-3 text-ink-700">{row.l}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <div className="mt-5 text-center">
-              <FreemiusBuy className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-brand-500 to-brand-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand-500/25 hover:opacity-95 transition">
-                <Rocket className="h-4 w-4" />
-                {tPricing("tiers.cta")}
-              </FreemiusBuy>
-            </div>
-          </div>
 
-          <p className="mt-8 text-center text-sm text-ink-500 max-w-xl mx-auto">
+          <p className="mt-10 text-center text-sm text-ink-500 max-w-xl mx-auto">
             {tPricing("note")}
           </p>
         </div>
       </section>
+
+      {/* FAQ — visible answers that double as the structured data */}
+      <Faq
+        title={tFaq("title")}
+        subtitle={tFaq("subtitle")}
+        items={tFaq.raw("items") as { q: string; a: string }[]}
+      />
 
       {/* CTA */}
       <section className="py-20 lg:py-28">
@@ -495,7 +488,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   {tCta("button")}
                 </a>
                 <a
-                  href="https://doc.autorepai.com"
+                  href="https://doc.aisitevolt.com"
                   target="_blank"
                   rel="noopener"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 text-white font-semibold border border-white/20 hover:bg-white/20 transition"

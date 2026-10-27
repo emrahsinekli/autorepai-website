@@ -113,7 +113,7 @@ export const CHANGELOG: ChangelogEntry[] = [
     tag: "improved",
     highlights: [
       "Unified SEO integration layer: Yoast SEO & Rank Math in Free; Pro adds SEO titles, All in One SEO and The SEO Framework.",
-      "Auto Repair no longer writes SEO meta keys for plugins that are not installed.",
+      "Content Repair no longer writes SEO meta keys for plugins that are not installed.",
       "All admin JavaScript strings are now translatable; refreshed translation template."
     ]
   },

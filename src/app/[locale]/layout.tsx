@@ -27,7 +27,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
 
-  const SITE = "https://autorepai.com";
+  const SITE = "https://aisitevolt.com";
   const alternates: Record<string, string> = {};
   for (const l of routing.locales) {
     alternates[l] = l === routing.defaultLocale ? `${SITE}/` : `${SITE}/${l}`;
@@ -60,7 +60,7 @@ export async function generateMetadata({
       type: "website",
       images: [
         {
-          url: `${SITE}/og-image.svg`,
+          url: `${SITE}/og-image.png`,
           width: 1200,
           height: 630,
           alt: title
@@ -71,7 +71,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title,
       description: t("description"),
-      images: [`${SITE}/og-image.svg`]
+      images: [`${SITE}/og-image.png`]
     },
     robots: {
       index: true,
@@ -84,7 +84,17 @@ export async function generateMetadata({
         "max-snippet": -1
       }
     },
-    verification: {},
+    // Search Console / Webmaster ownership. Supplied by env so a code can be
+    // added without touching the source; Bing matters as much as Google here,
+    // because ChatGPT's search results come from the Bing index.
+    verification: {
+      ...(process.env.GOOGLE_SITE_VERIFICATION
+        ? { google: process.env.GOOGLE_SITE_VERIFICATION }
+        : {}),
+      ...(process.env.BING_SITE_VERIFICATION
+        ? { other: { "msvalidate.01": process.env.BING_SITE_VERIFICATION } }
+        : {})
+    },
     icons: {
       icon: [
         { url: "/favicon.svg", type: "image/svg+xml" },

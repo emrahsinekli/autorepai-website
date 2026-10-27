@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Auto RepAI",
-    short_name: "Auto RepAI",
+    name: "AISiteVolt",
+    short_name: "AISiteVolt",
     description: "AI Content Generator for WordPress",
     start_url: "/",
     display: "standalone",

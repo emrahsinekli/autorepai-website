@@ -1,7 +1,7 @@
 import { BrandMark } from "./BrandLogos";
 
 /**
- * "Works with" strip — real brand marks for everything Auto RepAI integrates
+ * "Works with" strip — real brand marks for everything AISiteVolt integrates
  * with. Logos indicate compatibility only; trademarks belong to their owners.
  */
 

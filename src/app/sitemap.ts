@@ -1,8 +1,8 @@
 import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 
-const SITE = "https://autorepai.com";
-const PAGES = ["", "/features", "/demos", "/geo", "/llms-txt", "/docs", "/changelog", "/about", "/privacy", "/terms"];
+const SITE = "https://aisitevolt.com";
+const PAGES = ["", "/features", "/demos", "/geo", "/llms-txt", "/local-ai", "/docs", "/changelog", "/about", "/privacy", "/terms"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];

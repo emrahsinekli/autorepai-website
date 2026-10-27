@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteName": "Auto RepAI",
+    "siteName": "AISiteVolt",
     "tagline": "面向 WordPress 的 AI 内容生成器",
     "description": "生成博客文章和 AI 图片，修复旧内容，并提升您在 ChatGPT 和 Google 中的可见性——全部在 WordPress 后台完成，使用您自己的 API 密钥。",
     "keywords": "WordPress AI 插件, AI 内容生成器 WordPress, 人工智能 WordPress 插件, ChatGPT WordPress 插件, Claude WordPress, Gemini WordPress, AI 博客写作工具, YouTube 转博客文章, AI 图像生成 WordPress, DALL-E WordPress, AI 聊天机器人 WordPress, SEO 分析工具 WordPress, 免费 AI 插件, 自动写文章 AI, 播客转博客 AI, 内链优化 AI, OpenAI WordPress 插件, 内容自动化 WordPress, AI 写作助手, AI 文章生成, AI 文案工具, 音频转文字 AI, AI 自动回复评论, Stable Diffusion WordPress"
@@ -153,7 +153,7 @@
     }
   },
   "showcase": {
-    "title": "查看 Auto RepAI 的实际效果",
+    "title": "查看 AISiteVolt 的实际效果",
     "subtitle": "插件的真实输出——一篇完整的博客文章和一张特色图片，在 WordPress 中几秒内生成。",
     "dashboard": {
       "title": "一个仪表盘，所有 AI 工具",
@@ -183,7 +183,9 @@
   "providers": {
     "title": "兼容所有主流 AI 提供商",
     "subtitle": "使用您自己的 API 密钥。我们绝不存储或代理您的数据。",
-    "seoCompat": "与您的 SEO 插件无缝协作"
+    "seoCompat": "与您的 SEO 插件无缝协作",
+    "local": "你自己的服务器",
+    "localNote": "也可以自己运行模型：把 AISiteVolt 指向你机器上的 Ollama、LM Studio、vLLM 或 LiteLLM — 没有 API 账单，数据不出你的服务器。"
   },
   "pricing": {
     "title": "简明定价",
@@ -197,7 +199,7 @@
       "features": [
         "内容生成器 — 支持全部 OpenAI 模型",
         "AI 图像生成（GPT Image）",
-        "对已有文章的 Auto Repair ＋ 时效扫描",
+        "对已有文章的 Content Repair ＋ 时效扫描",
         "编辑器内的快速 AI 编辑",
         "批量内容 — 主题数量不限",
         "AI 可见度（GEO）评分 ＋ llms.txt 生成",
@@ -205,6 +207,7 @@
         "健康报告 — 可打印的 GEO 与无障碍 PDF",
         "WooCommerce 内容与图片替代文本扫描",
         "Yoast SEO 与 Rank Math 集成",
+        "本地 AI 服务器支持 — 在自己机器上使用 Ollama 或 LM Studio，零 API 费用",
         "没有任何使用上限 — 使用你自己的 OpenAI 密钥"
       ]
     },
@@ -234,20 +237,31 @@
         "优先邮件支持"
       ]
     },
-    "note": "免费版功能完整且无使用上限，Pro 只是增加独立模块。两者都使用你自己的 AI 密钥，直接向提供商付费。单站点授权，7 天退款保证；结账时可选择买断式授权。",
+    "note": "免费版功能完整且无使用上限，Pro 只是增加独立模块。两者都使用你自己的 AI 密钥，直接向提供商付费。 在上方选择 1 至 10 个站点授权，可选按月、按年或终身。7 天退款保证。",
     "tiers": {
       "title": "需要多个站点？",
       "subtitle": "同样的 Professional 方案，只是激活数更多。价格为美元。",
-      "sites": "站点数",
-      "monthly": "月付",
-      "annual": "年付",
-      "lifetime": "买断",
-      "cta": "选择授权"
+      "sites": "需要几个站点？",
+      "monthly": "按月",
+      "annual": "按年",
+      "lifetime": "终身",
+      "cta": "选择授权",
+      "perMonth": "/ 月",
+      "perYear": "/ 年",
+      "once": "一次性",
+      "site": "个站点",
+      "sitesPlural": "个站点",
+      "save": "省 %d%",
+      "billedAnnually": "年付则为 %s / 年",
+      "equivalent": "每月 %s",
+      "ctaLifetime": "购买终身版",
+      "trialNote": "7 天免费试用 · 随时取消",
+      "guarantee": "一次付费，永久使用 · 7 天退款保证"
     }
   },
   "cta": {
     "title": "准备好让 AI 开始工作了吗？",
-    "subtitle": "60 秒内即可在任意 WordPress 网站安装 Auto RepAI。使用您自己的 API 密钥，永久免费。",
+    "subtitle": "60 秒内即可在任意 WordPress 网站安装 AISiteVolt。使用您自己的 API 密钥，永久免费。",
     "button": "从 WordPress.org 下载",
     "secondary": "阅读文档"
   },
@@ -268,25 +282,25 @@
   },
   "docs": {
     "title": "文档",
-    "subtitle": "开始使用 Auto RepAI 所需的一切。",
+    "subtitle": "开始使用 AISiteVolt 所需的一切。",
     "gettingStarted": {
       "title": "快速入门",
       "install": {
         "title": "安装",
-        "body": "从 WordPress.org 下载 Auto RepAI，或直接在 WordPress 后台通过「插件 → 添加新插件」安装。激活插件后，您将在管理侧栏中看到 Auto RepAI 菜单。"
+        "body": "从 WordPress.org 下载 AISiteVolt，或直接在 WordPress 后台通过「插件 → 添加新插件」安装。激活插件后，您将在管理侧栏中看到 AISiteVolt 菜单。"
       },
       "apiKeys": {
         "title": "添加 API 密钥",
-        "body": "进入 Auto RepAI → 设置 → API 密钥。粘贴至少一家提供商的密钥（建议先从 OpenAI 开始）。密钥将加密存储在您的 WordPress 数据库中，绝不会发送到 Auto RepAI 的服务器。"
+        "body": "进入 AISiteVolt → 设置 → API 密钥。粘贴至少一家提供商的密钥（建议先从 OpenAI 开始）。密钥将加密存储在您的 WordPress 数据库中，绝不会发送到 AISiteVolt 的服务器。"
       },
       "firstPost": {
         "title": "生成您的第一篇文章",
-        "body": "打开 Auto RepAI → 内容生成器。输入主题，选择提供商和模型，然后点击「生成」。结果将显示在 Gutenberg 编辑器中，可直接审阅并发布。"
+        "body": "打开 AISiteVolt → 内容生成器。输入主题，选择提供商和模型，然后点击「生成」。结果将显示在 Gutenberg 编辑器中，可直接审阅并发布。"
       }
     },
     "modules": {
       "title": "全部模块",
-      "body": "Auto RepAI 提供 18 个模块。每个模块在 Auto RepAI 管理菜单下均有独立页面，并附带内联文档与示例。"
+      "body": "AISiteVolt 提供 18 个模块。每个模块在 AISiteVolt 管理菜单下均有独立页面，并附带内联文档与示例。"
     },
     "support": {
       "title": "支持",
@@ -301,11 +315,11 @@
   "privacy": {
     "title": "隐私政策",
     "updated": "最后更新",
-    "intro": "本隐私政策说明 Auto RepAI（以下称「本插件」「我们」）如何处理数据。Auto RepAI 完全在您自己的 WordPress 安装中运行。",
+    "intro": "本隐私政策说明 AISiteVolt（以下称「本插件」「我们」）如何处理数据。AISiteVolt 完全在您自己的 WordPress 安装中运行。",
     "sections": {
       "noCollection": {
         "title": "我们收集的数据",
-        "body": "Auto RepAI 不会在我们的服务器上收集、传输或存储任何个人数据。您生成、编辑或导入的所有内容均保留在您的 WordPress 网站和数据库中。"
+        "body": "AISiteVolt 不会在我们的服务器上收集、传输或存储任何个人数据。您生成、编辑或导入的所有内容均保留在您的 WordPress 网站和数据库中。"
       },
       "thirdParty": {
         "title": "第三方 AI 服务",
@@ -317,7 +331,7 @@
       },
       "website": {
         "title": "关于本网站",
-        "body": "autorepai.com 使用尊重隐私的分析工具（Vercel Analytics），不存储任何 Cookie 或个人标识符。本网站不运行任何广告追踪器。"
+        "body": "aisitevolt.com 使用尊重隐私的分析工具（Vercel Analytics），不存储任何 Cookie 或个人标识符。本网站不运行任何广告追踪器。"
       },
       "contact": {
         "title": "联系我们",
@@ -328,15 +342,15 @@
   "terms": {
     "title": "服务条款",
     "updated": "最后更新",
-    "intro": "安装或使用 Auto RepAI 插件及本网站即表示您同意以下条款。",
+    "intro": "安装或使用 AISiteVolt 插件及本网站即表示您同意以下条款。",
     "sections": {
       "license": {
         "title": "许可证",
-        "body": "Auto RepAI 以与 WordPress 相同的 GPLv2 许可证发布。您可以在该条款下自由使用、修改和再分发本插件。"
+        "body": "AISiteVolt 以与 WordPress 相同的 GPLv2 许可证发布。您可以在该条款下自由使用、修改和再分发本插件。"
       },
       "apiResponsibility": {
         "title": "第三方 API 的使用",
-        "body": "Auto RepAI 使用您自己的 API 密钥连接 AI 服务。您需自行遵守每家 AI 提供商的服务条款，并承担由其产生的所有费用。"
+        "body": "AISiteVolt 使用您自己的 API 密钥连接 AI 服务。您需自行遵守每家 AI 提供商的服务条款，并承担由其产生的所有费用。"
       },
       "noWarranty": {
         "title": "免责声明",
@@ -359,10 +373,10 @@
   "geo": {
     "badge": "GEO · 生成式搜索优化",
     "title": "ChatGPT 忽略了你的网站吗？",
-    "subtitle": "人们现在向 AI 提问而不是搜索。如果你的文章不是为被引用而写，你就从这些答案中消失了。Auto RepAI 为每篇文章评分并修复不足。",
+    "subtitle": "人们现在向 AI 提问而不是搜索。如果你的文章不是为被引用而写，你就从这些答案中消失了。AISiteVolt 为每篇文章评分并修复不足。",
     "problemTitle": "无人优化的转变",
     "problem": "Google 带来点击。ChatGPT、Perplexity 和 Gemini 只有引用你才会带来流量。有排名不等于被引用。",
-    "howTitle": "Auto RepAI 如何解决",
+    "howTitle": "AISiteVolt 如何解决",
     "s1t": "1. 为每篇文章评分",
     "s1d": "免费扫描给出 0-100 分：可引用的开头、FAQ、结构化数据、结构、可引用的事实。",
     "s2t": "2. 修复不足",
@@ -370,19 +384,19 @@
     "s3t": "3. 保持修复状态",
     "s3d": "自动驾驶按计划重新扫描，自动修复最弱的文章，并每周发送报告邮件。",
     "llmsTitle": "另外：一键生成 llms.txt",
-    "llms": "llms.txt 是 AI 时代的 robots.txt——告诉 AI 爬虫你的网站是关于什么的。Auto RepAI 免费生成并发布。",
+    "llms": "llms.txt 是 AI 时代的 robots.txt——告诉 AI 爬虫你的网站是关于什么的。AISiteVolt 免费生成并发布。",
     "ctaTitle": "查看你的 AI 可见性评分",
     "ctaText": "免费安装，扫描文章，看看你的内容到底有多容易被引用。"
   },
   "llmstxt": {
     "badge": "免费工具",
     "title": "WordPress llms.txt 生成器",
-    "subtitle": "llms.txt 是 AI 时代的 robots.txt。它告诉 ChatGPT、Perplexity、Claude 等 AI 爬虫你的网站是关于什么的、哪些页面重要。Auto RepAI 免费为你生成并发布。",
+    "subtitle": "llms.txt 是 AI 时代的 robots.txt。它告诉 ChatGPT、Perplexity、Claude 等 AI 爬虫你的网站是关于什么的、哪些页面重要。AISiteVolt 免费为你生成并发布。",
     "whatTitle": "什么是 llms.txt？",
     "what": "位于网站根目录的 Markdown 文件（yoursite.com/llms.txt），向 AI 系统介绍你的网站：简短描述、关键页面以及最佳文章的一句话摘要。与 robots.txt 不同，它不屏蔽任何内容——它解释。",
     "howTitle": "生成器如何工作",
     "s1t": "1. 安装免费插件",
-    "s1d": "Auto RepAI 会在 WordPress 后台添加「AI 可见性」页面。",
+    "s1d": "AISiteVolt 会在 WordPress 后台添加「AI 可见性」页面。",
     "s2t": "2. 点击生成 llms.txt",
     "s2d": "文件根据你的真实网站生成：名称、标语、关键页面和最新文章摘要。",
     "s3t": "3. 发布到根目录",
@@ -393,9 +407,9 @@
     "ctaText": "无需账号，无需订阅。安装插件，点一下按钮。"
   },
   "how": {
-    "eyebrow": "Auto RepAI 如何工作",
+    "eyebrow": "AISiteVolt 如何工作",
     "title": "生成、修复并用数据证明——全部在 WordPress 内",
-    "subtitle": "Auto RepAI 不只是又一个“帮我写文章”的按钮。它为你已有的内容打分，用 AI 修复，按计划持续维护，并交付能证明成效的报告。",
+    "subtitle": "AISiteVolt 不只是又一个“帮我写文章”的按钮。它为你已有的内容打分，用 AI 修复，按计划持续维护，并交付能证明成效的报告。",
     "note": "请求使用你自己的密钥，从你的服务器直连 AI 提供商。数据不经过我们的服务器，免费版没有使用上限。",
     "install": {
       "title": "安装免费插件",
@@ -416,7 +430,7 @@
   },
   "integrations": {
     "title": "与你现有的工具协同",
-    "subtitle": "Auto RepAI 会写入你的 SEO 插件、读取你常用的内容源，并通知团队日常使用的工具。",
+    "subtitle": "AISiteVolt 会写入你的 SEO 插件、读取你常用的内容源，并通知团队日常使用的工具。",
     "trademarks": "所有产品名称、标识与品牌均归各自所有者所有，此处仅用于说明兼容性。",
     "groups": {
       "platform": "平台",
@@ -433,7 +447,7 @@
     "rating": "评分",
     "verified": "已验证",
     "noReviewsTitle": "还没有评价 — 想成为第一位吗？",
-    "noReviewsBody": "Auto RepAI 还很年轻，而每条评价都是公开且永久的，所以这里只展示真实评价。如果这个插件帮你修好了什么，在 WordPress.org 上写几句真心话，比我们买任何广告都更有用。",
+    "noReviewsBody": "AISiteVolt 还很年轻，而每条评价都是公开且永久的，所以这里只展示真实评价。如果这个插件帮你修好了什么，在 WordPress.org 上写几句真心话，比我们买任何广告都更有用。",
     "leaveReview": "去 WordPress.org 写评价"
   },
   "demos": {
@@ -507,7 +521,7 @@
     "exampleBadge": "示例输出",
     "modChatbot": {
       "title": "AI Chatbot demo",
-      "desc": "This is the Pro chatbot module, grounded in our own documentation — ask it anything about Auto RepAI.",
+      "desc": "This is the Pro chatbot module, grounded in our own documentation — ask it anything about AISiteVolt.",
       "whatTitle": "What you are seeing",
       "points": [
         "Answers come only from the knowledge base you fill in — it declines what it does not know instead of inventing it.",
@@ -525,13 +539,13 @@
   },
   "chat": {
     "open": "问 AI",
-    "title": "Auto RepAI assistant",
+    "title": "AISiteVolt assistant",
     "subtitle": "Answers from our documentation",
-    "greeting": "Hi! Ask me anything about Auto RepAI — features, pricing, or how a module works. I answer only from our documentation.",
+    "greeting": "Hi! Ask me anything about AISiteVolt — features, pricing, or how a module works. I answer only from our documentation.",
     "placeholder": "输入你的问题…",
     "send": "发送",
-    "errorRate": "I have hit the demo limit for now. Please try again in an hour or email support@autorepai.com.",
-    "errorOffline": "The assistant is temporarily unavailable — email support@autorepai.com and a human will answer.",
+    "errorRate": "I have hit the demo limit for now. Please try again in an hour or email support@aisitevolt.com.",
+    "errorOffline": "The assistant is temporarily unavailable — email support@aisitevolt.com and a human will answer.",
     "errorGeneric": "Something went wrong. Please try again.",
     "footer": "This is the same chatbot module you get in Pro.",
     "suggestions": [
@@ -543,5 +557,63 @@
     "reset": "新对话",
     "typing": "正在输入",
     "hint": "Enter 发送 · Shift+Enter 换行"
+  },
+  "faq": {
+    "title": "大家真正会问的问题",
+    "subtitle": "简短回答。免费版没有的功能，我们会直说。",
+    "items": [
+      {
+        "q": "AISiteVolt 真的免费吗？",
+        "a": "是的。WordPress.org 上的插件免费、无使用上限、也没有时间限制。你使用自己的 AI 密钥，因此我们从不按字收费。付费的 Professional 版增加的是独立模块——自动化、聊天机器人、代理商报告——而不是解锁免费功能的限制。"
+      },
+      {
+        "q": "需要 API 密钥吗？",
+        "a": "需要你自己的 OpenAI 密钥，或者一个运行在你机器上的模型。AISiteVolt 可以连接 localhost 上的 Ollama、LM Studio、vLLM 或 LiteLLM，这种情况下既不需要密钥也没有费用。"
+      },
+      {
+        "q": "AI 的成本是多少？",
+        "a": "费用直接付给你的服务商。使用 OpenAI 时，一篇完整博文通常只需几美分。使用本地模型则不产生费用。"
+      },
+      {
+        "q": "我的内容会经过你们的服务器吗？",
+        "a": "不会。请求从你的 WordPress 服务器直接发往你选择的服务商。我们看不到你的提示词和内容；使用本地模型时，数据完全不离开你的机器。"
+      },
+      {
+        "q": "什么是 GEO 和 llms.txt？",
+        "a": "GEO 是面向 AI 回答的优化，而不只是蓝色链接：AISiteVolt 会为每篇文章打分，评估 ChatGPT、Perplexity 或 Gemini 引用它的可能性，并指出缺什么。llms.txt 是向 AI 爬虫介绍你网站的文件，插件一键生成。"
+      },
+      {
+        "q": "支持 WooCommerce、Yoast 和 Rank Math 吗？",
+        "a": "支持。生成的元描述和焦点关键词会写入 Yoast SEO 和 Rank Math 的字段，免费版还会扫描 WooCommerce 产品，找出描述过薄和缺失的 SEO 信息。"
+      },
+      {
+        "q": "对无障碍法规（EAA / WCAG）有帮助吗？",
+        "a": "免费版会扫描文章和页面，找出缺失的替代文本、含糊的链接文字、错乱的标题层级和没有表头的表格。Professional 用 AI 修复这些问题——直接改内容，而不是靠一个覆盖层小工具。"
+      }
+    ]
+  },
+  "localAi": {
+    "badge": "免费功能",
+    "title": "让 AI 跑在你自己的机器上",
+    "subtitle": "把 AISiteVolt 指向 Ollama、LM Studio、vLLM 或 LiteLLM。不需要 API 密钥，不按字收费，任何提示词都不会离开你的服务器。",
+    "ctaGuide": "阅读配置指南",
+    "ctaInstall": "安装免费插件",
+    "v1t": "没有 AI 账单",
+    "v1d": "本地模型运行不花钱。生成一百篇草稿，账单依然是零。",
+    "v2t": "数据不出服务器",
+    "v2d": "提示词和内容发往你自己机器上的地址。不到我们这里，不到 OpenAI，也不到任何地方。",
+    "v3t": "离线可用",
+    "v3d": "没有网络也没关系。笔记本上、飞机上、客户防火墙后面都能用。",
+    "howTitle": "四步",
+    "s1": "安装 Ollama 并拉取模型——一条命令：ollama pull llama3.2",
+    "s2": "在 WordPress 中打开 AISiteVolt → 设置 → API 密钥",
+    "s3": "填入 http://localhost:11434 和模型名称，然后点击测试",
+    "s4": "把提供商选成“本地 AI 服务器”，照常写作",
+    "worksTitle": "任何兼容 OpenAI 的服务器",
+    "worksNote": "只要支持 OpenAI 的 chat API 就能用。常见的有：",
+    "limitsTitle": "它做不到什么",
+    "limitsBody": "本地模型负责文本：文章、改写、产品文案、FAQ、GEO 修复。图像生成、转写和语音仍然需要云端服务商；而且小型本地模型写长文明显弱于前沿模型。你可以按任务切换提供商。",
+    "agencyTitle": "贴合代理商的工作方式",
+    "agencyBody": "先在本地搭站，离线且零成本地生成全部内容，再为最关键的页面切到云端模型。整个过程中客户资料从未离开你的笔记本。"
   }
 }

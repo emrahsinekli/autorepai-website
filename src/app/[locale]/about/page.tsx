@@ -4,7 +4,7 @@ import { Mail, Globe, Code } from "lucide-react";
 export const metadata = {
   title: "About",
   description:
-    "Auto RepAI is built by Emrah Sinekli — an independent developer focused on AI-powered tools for WordPress."
+    "AISiteVolt is built by Emrah Sinekli — an independent developer focused on AI-powered tools for WordPress."
 };
 
 export default async function AboutPage({
@@ -19,10 +19,10 @@ export default async function AboutPage({
     <section className="py-16">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <h1 className="text-4xl sm:text-5xl font-display font-bold tracking-tight">
-          About <span className="gradient-text">Auto RepAI</span>
+          About <span className="gradient-text">AISiteVolt</span>
         </h1>
         <p className="mt-4 text-lg text-ink-700 leading-relaxed">
-          Auto RepAI is an independent project that brings serious AI tooling to WordPress
+          AISiteVolt is an independent project that brings serious AI tooling to WordPress
           publishers. We believe content creators should not have to leave their CMS to write
           with GPT-4o, generate images with DALL·E, transcribe a podcast, or auto-reply to
           comments — all of that should live where their content lives.
@@ -30,9 +30,9 @@ export default async function AboutPage({
 
         <div className="mt-10 space-y-8">
           <div>
-            <h2 className="text-2xl font-display font-bold">Who builds Auto RepAI</h2>
+            <h2 className="text-2xl font-display font-bold">Who builds AISiteVolt</h2>
             <p className="mt-3 text-ink-600 leading-relaxed">
-              Auto RepAI is designed and maintained by Emrah Sinekli, an independent software
+              AISiteVolt is designed and maintained by Emrah Sinekli, an independent software
               engineer based in Türkiye. The plugin started in late 2025 as an in-house tool to
               accelerate content production across multiple WordPress sites and was released
               publicly so other publishers and small agencies could benefit from the same
@@ -44,7 +44,7 @@ export default async function AboutPage({
             <h2 className="text-2xl font-display font-bold">What we believe</h2>
             <ul className="mt-3 space-y-2 text-ink-600 leading-relaxed">
               <li>
-                · You should own your data. Auto RepAI never proxies your content through our
+                · You should own your data. AISiteVolt never proxies your content through our
                 servers — every API call goes directly from your site to the provider you chose.
               </li>
               <li>
@@ -65,7 +65,7 @@ export default async function AboutPage({
           <div>
             <h2 className="text-2xl font-display font-bold">How we make money</h2>
             <p className="mt-3 text-ink-600 leading-relaxed">
-              Auto RepAI is sustained by an optional Professional plan that removes monthly
+              AISiteVolt is sustained by an optional Professional plan that removes monthly
               soft caps for heavy users. No feature is hidden behind the paywall — only
               quantity. Billing is processed by Freemius, with cancellation and a 14-day refund
               guarantee available at any time.
@@ -86,13 +86,13 @@ export default async function AboutPage({
                 </div>
               </a>
               <a
-                href="https://autorepai.com"
+                href="https://aisitevolt.com"
                 className="flex items-center gap-3 p-4 rounded-xl border border-ink-200 hover:border-brand-500 transition"
               >
                 <Globe className="w-5 h-5 text-brand-500" />
                 <div>
                   <div className="text-xs text-ink-400 uppercase tracking-wider">Website</div>
-                  <div className="font-semibold">autorepai.com</div>
+                  <div className="font-semibold">aisitevolt.com</div>
                 </div>
               </a>
               <a

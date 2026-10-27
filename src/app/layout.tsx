@@ -1,11 +1,26 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
+/**
+ * `viewport-fit=cover` is what makes env(safe-area-inset-*) report real values,
+ * which the full-screen mobile sheets use to stay clear of the iPhone home
+ * indicator and the notch.
+ */
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f172a" }
+  ]
+};
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://autorepai.com"),
+  metadataBase: new URL("https://aisitevolt.com"),
   title: {
-    default: "Auto RepAI — AI Content Generator for WordPress",
-    template: "%s · Auto RepAI"
+    default: "AISiteVolt — AI Content Generator for WordPress",
+    template: "%s · AISiteVolt"
   },
   description:
     "Generate blog posts, AI images, transcribe videos and audio, build chatbots and more — directly inside WordPress. Powered by OpenAI, Claude, Gemini and Cohere.",
@@ -18,7 +33,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "Auto RepAI",
+    siteName: "AISiteVolt",
     images: ["/og-image.png"]
   },
   twitter: {

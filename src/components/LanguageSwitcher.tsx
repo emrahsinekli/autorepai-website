@@ -31,7 +31,7 @@ export function LanguageSwitcher() {
       <button
         aria-label={t("language")}
         onClick={() => setOpen((v) => !v)}
-        className="flex items-center gap-1.5 px-3 py-2 rounded-lg hover:bg-ink-100 transition text-sm font-medium text-ink-600"
+        className="flex min-h-[40px] items-center gap-1.5 px-3 py-2 rounded-lg hover:bg-ink-100 transition text-sm font-medium text-ink-600"
       >
         <Globe className="w-4 h-4" />
         <span className="hidden sm:inline">{localeNames[locale]?.label}</span>
