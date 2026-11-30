@@ -199,10 +199,10 @@ export function Header() {
             </div>
 
             <Link
-              href="/demos"
-              className="px-3.5 py-2 rounded-lg text-sm font-medium text-ink-600 hover:text-ink-900 hover:bg-ink-100 transition"
+              href="/connect"
+              className="px-3.5 py-2 rounded-lg text-sm font-semibold text-brand-700 hover:text-brand-800 hover:bg-brand-50 transition"
             >
-              {t("demos")}
+              {t("connect")}
             </Link>
             <a
               href="https://doc.aisitevolt.com"
@@ -262,6 +262,13 @@ export function Header() {
               style={{ paddingBottom: "max(1rem, env(safe-area-inset-bottom))" }}
             >
 
+            <Link
+              href="/connect"
+              onClick={() => setOpen(false)}
+              className="mx-1 mb-2 px-3.5 py-3 rounded-xl text-sm font-semibold text-white bg-ink-900 hover:bg-ink-800"
+            >
+              {t("connect")} →
+            </Link>
             <div className="px-3.5 pt-2 pb-1 text-xs font-semibold uppercase tracking-wider text-ink-400">
               {t("features")}
             </div>

@@ -12,15 +12,20 @@ export const dynamic = "force-dynamic";
 
 const KNOWLEDGE = `
 PRODUCT
-AISiteVolt – AI Content Generator is a WordPress plugin. It does not only generate content, it repairs existing content: old posts (grammar, SEO, readability, freshness), AI-search visibility (GEO), thin WooCommerce product pages, and accessibility problems.
-Latest version: 2.10.0, published on WordPress.org.
+AISiteVolt is a free WordPress plugin. Its main feature, Connect AI, links Claude, ChatGPT, Claude Code, Codex, Gemini CLI or Cursor to a WordPress site through MCP. The user's own AI plan writes, checks, schedules and publishes posts — from a laptop or the Claude phone app. No API key and no credits are needed for this.
+Latest version: 3.0.0 on WordPress.org. Requires WordPress 6.6+.
+
+HOW TO CONNECT
+Install the plugin, open AISiteVolt → Connect AI and copy the connector address (https://YOUR-SITE/wp-json/aisitevolt/v1/mcp). In Claude: Customize → Connectors → Add → Add custom connector; the free Claude plan can add one custom connector and it then works in the phone app too. In ChatGPT: Settings → Apps → Advanced settings → Developer mode → Create app, with OAuth. The app opens the WordPress login; the owner chooses "drafts for my approval" or "write, schedule and publish". The site must be online over HTTPS. Full guide: https://aisitevolt.com/connect
 
 FREE PLUGIN (no usage caps, no account needed, GPLv2)
-Content Generator (all OpenAI models), AI Image Generator (GPT Image), Content Repair + freshness scanner, Quick AI Edit inside the editor, Bulk Content (unlimited topic batches), AI Visibility (GEO) scoring + llms.txt generator, Accessibility scanner (WCAG/EAA), Health Report (printable GEO + accessibility PDF), WooCommerce content scanner, image alt-text scanner, Yoast SEO and Rank Math integration.
-The user brings their own OpenAI API key and pays OpenAI directly. Nothing passes through AISiteVolt servers.
+Connect AI tools: write posts as native Gutenberg blocks, quality check (SEO checklist + AI-visibility/GEO score), posting schedule and calendar with "next free slot", writing brief, openly licensed images from Openverse, editing existing posts, approval email with a one-tap phone review page, missed-schedule fix.
+Built-in tools with the owner's own OpenAI key or a local model: Content Generator, AI Image Generator, Content Repair, Quick AI Edit, Bulk Content, AI Visibility (GEO) scoring + llms.txt generator, Accessibility scanner (WCAG/EAA), Health Report, WooCommerce content scanner, image alt-text scanner, Yoast SEO and Rank Math integration.
+Nothing passes through AISiteVolt servers.
 
-PRO (AISiteVolt Professional, delivered via Freemius, 7-day free trial without a credit card)
-AI Chatbot grounded in your Knowledge Base (leads, support tickets, live human takeover, WhatsApp handoff), autopilots (GEO fixer, accessibility repair, WooCommerce catalog rewriting), Automations (scheduled content from topic lists/RSS/URLs, content refresh, automatic internal linking, comment replies), AI Forms, AI Product Advisor, white-label and EAA reports, daily GEO trend, WooCommerce AI Writer, YouTube/Audio/Reddit/Multi-Source importers, AI Notebook, Workflow Studio, Lead Management, SEO Analyzer, Brand Monitor, Citation Check, settings export/import, spend and token limits, webhooks, and 7 extra AI providers (Anthropic Claude, Google Gemini, OpenRouter, DeepSeek, Stability AI, Replicate, Leonardo).
+PRO (AISiteVolt Professional, delivered via Freemius, 7-day free trial)
+More tools for the connected AI: content audit, internal link suggestions, WooCommerce product copy. Plus Automations (scheduled content from topic lists/RSS/URLs), autopilots (GEO fixer, accessibility repair, WooCommerce catalog rewriting), AI Chatbot with leads, tickets and live takeover, AI Forms, AI Product Advisor, white-label and EAA reports, GEO trend, YouTube and audio to blog, comment replier, settings export/import, spend limits, webhooks, and 7 extra AI providers for the built-in tools (Anthropic Claude, Google Gemini, OpenRouter, DeepSeek, Stability AI, Replicate, Leonardo).
+Removed in 3.0: Voice Studio, Workflow Studio, Reddit Research, Multi-Source, AI Notebook, SEO Analyzer, Brand Monitor.
 
 PRICING (USD, single site unless stated; 7-day money-back guarantee)
 1 site: $8.99/month, $83.88/year (list $107.88, save 22%), $259.99 lifetime.
@@ -31,6 +36,7 @@ PRICING (USD, single site unless stated; 7-day money-back guarantee)
 LINKS
 Documentation: https://doc.aisitevolt.com
 Free download: https://wordpress.org/plugins/auto-repai-ai-content-generator/
+Setup guide: https://aisitevolt.com/connect
 Live demos: https://aisitevolt.com/demos
 Support: support@aisitevolt.com
 `;

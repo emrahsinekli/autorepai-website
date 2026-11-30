@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "tagline": "Write & publish WordPress posts from Claude or ChatGPT",
+    "description": "Connect Claude or ChatGPT to WordPress. Your AI writes, checks, schedules and publishes posts from your laptop or phone, with the plan you already pay for. Free plugin, no API key.",
+    "keywords": "Claude WordPress, ChatGPT WordPress, WordPress MCP, MCP server for WordPress, Claude connector WordPress, publish to WordPress from Claude, post to WordPress from ChatGPT, schedule WordPress posts with AI, Claude mobile WordPress, AI blog writer WordPress, AI content calendar WordPress, GEO WordPress plugin, llms.txt generator"
+  },
+  "nav": {
+    "connect": "Connect your AI"
+  },
+  "hero": {
+    "badge": "New in 3.0 · works in the Claude phone app"
+  },
+  "pricing": {
+    "subtitle": "Connect AI is free and stays free. Pro adds tools and autopilot for sites that want more done for them.",
+    "free": {
+      "desc": "Connect Claude or ChatGPT, plus built-in AI tools. No usage caps.",
+      "features": [
+        "Connect AI — Claude, ChatGPT, Claude Code, Codex, Gemini CLI, Cursor",
+        "Write, check, schedule and publish from desktop or phone",
+        "Native block posts, SEO fields for Yoast SEO and Rank Math",
+        "Quality check: SEO checklist + AI-visibility (GEO) score",
+        "Posting schedule, content calendar and one-tap approvals",
+        "Openly licensed images with attribution",
+        "Built-in tools: content generator, images, content repair, Quick AI Edit",
+        "GEO analyzer, llms.txt, accessibility scanner, Health Report",
+        "No usage caps — your AI plan or your own key"
+      ]
+    },
+    "pro": {
+      "desc": "More tools for your AI, autopilot for your site, agency reporting.",
+      "features": [
+        "Everything in Free, plus:",
+        "Content audit — your AI finds the posts that need work most",
+        "Internal link suggestions for your AI",
+        "WooCommerce product copy through your AI (never prices or stock)",
+        "Automations — scheduled content from lists, RSS or URLs",
+        "Autopilots: GEO fixer, accessibility repair, catalog rewriting",
+        "AI chatbot with leads, tickets and live takeover; AI Forms",
+        "White-label & EAA reports, GEO trend, citation check",
+        "YouTube and audio to blog, comment replier",
+        "7 more AI providers for the built-in tools",
+        "Spend limits, webhooks, settings export/import",
+        "Priority email support"
+      ]
+    },
+    "note": "Connect AI runs on your own Claude or ChatGPT plan — we never bill per post. Pro is a separate plugin with extra modules: pick 1 to 10 sites, monthly, annual or lifetime. 7-day money-back guarantee."
+  },
+  "faq": {
+    "items": [
+      {
+        "q": "Do I need an API key?",
+        "a": "Not for Connect AI. Your Claude or ChatGPT plan does the writing and AISiteVolt only gives it safe access to your site. The optional built-in tools inside WordPress use your own OpenAI key, a local model or the WordPress AI setting."
+      },
+      {
+        "q": "Does it work in the Claude phone app?",
+        "a": "Yes. Add the connector once on claude.ai or in the Claude desktop app and it works on your phone too. Every Claude plan can add custom connectors — the free plan one. Your site has to be online with HTTPS."
+      },
+      {
+        "q": "Which ChatGPT plans work?",
+        "a": "Plans with developer mode for custom apps on the web — Plus, Pro, Business, Enterprise and Education at the time of writing. You add the connector on chatgpt.com and sign in with OAuth."
+      },
+      {
+        "q": "Can the AI publish without me?",
+        "a": "Only if you allow it. When you approve an app you choose \"Write drafts for my approval\" (the default) or \"Write, schedule and publish\". You can disconnect any app in one click."
+      },
+      {
+        "q": "Will the AI make things up?",
+        "a": "Every connected AI is told never to invent statistics, quotes or sources, and nothing goes live without your approval unless you allow it. Read before you approve — the phone review page makes that quick."
+      },
+      {
+        "q": "Does my content go through your servers?",
+        "a": "No. Your AI app talks straight to your WordPress site. There is no AISiteVolt account, cloud or proxy."
+      },
+      {
+        "q": "Is it safe?",
+        "a": "Each app is approved by you, acts as your WordPress user and has its own permission level. Sign-in is OAuth 2.1 with PKCE, tokens expire every hour and are stored only as hashes, a rate limit stops runaway agents, and WordPress keeps a revision of every edit."
+      },
+      {
+        "q": "What does Pro add?",
+        "a": "More tools for your connected AI — a content audit, internal link suggestions, WooCommerce product copy — and automation for sites that want more done for them: scheduled content, GEO and accessibility autopilots, white-label reports and a visitor chatbot."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Let your AI publish for you",
+    "subtitle": "Install AISiteVolt, paste one address into Claude or ChatGPT and ask for your first post.",
+    "button": "Install free from WordPress.org",
+    "secondary": "How to connect"
+  },
+  "v3": {
+    "hero": {
+      "title": "Write and publish WordPress posts",
+      "titleAccent": "from Claude or ChatGPT",
+      "subtitle": "Connect the AI you already pay for. Ask from your laptop or your phone — it writes the post, checks it for Google and AI search, puts it on your calendar and waits for your one-tap approval. No API key, no credits.",
+      "ctaPrimary": "Install free from WordPress.org",
+      "ctaSecondary": "See how to connect",
+      "trust": ["Free plugin, free forever", "No API key or credits", "Works on Claude's free plan too"]
+    },
+    "chat": {
+      "label": "Your AI app",
+      "example": "Example run on a test site",
+      "user": "Write a post about keeping basil alive indoors and put it in the next free slot.",
+      "steps": [
+        "Read the site info and writing brief",
+        "Checked for an existing post on the topic",
+        "Wrote 714 words as native blocks",
+        "Added an openly licensed photo with credit",
+        "Quality check: SEO 93 · AI visibility 100",
+        "Planned for Thursday 09:00"
+      ],
+      "reply": "Done. It is waiting for your approval — here is the review link.",
+      "phone": "Approve on your phone"
+    },
+    "how": {
+      "eyebrow": "Set up in about a minute",
+      "title": "Three steps. No key to copy.",
+      "install": { "title": "Install the free plugin", "desc": "From WordPress.org, on any WordPress site with HTTPS." },
+      "connect": { "title": "Paste one address into your AI app", "desc": "Claude: Customize → Connectors → Add custom connector. ChatGPT: Settings → Apps → Developer mode. Log in to WordPress and choose what it may do." },
+      "ask": { "title": "Ask for something", "desc": "“Plan three posts for next week.” “Refresh my oldest post about X.” “What is waiting for my approval?”" }
+    },
+    "tools": {
+      "title": "What your AI can do on your site",
+      "subtitle": "A small, focused set of tools built for publishing — not hundreds of admin switches.",
+      "blocks": { "title": "Writes native block posts", "desc": "Markdown from your AI becomes real Gutenberg blocks — headings, lists, tables, images, embeds — so you can edit everything later." },
+      "check": { "title": "Checks before it publishes", "desc": "An SEO checklist plus an AI-visibility (GEO) score for ChatGPT, Perplexity and Gemini, each with the exact fix. FAQ sections become FAQ schema." },
+      "calendar": { "title": "Fills your content calendar", "desc": "Set your posting days once. “Next free slot” fills them in order; your AI can read, schedule and reschedule." },
+      "brief": { "title": "Follows your writing brief", "desc": "Audience, tone and rules you write once — every connected AI reads them before it writes." },
+      "images": { "title": "Adds images the legal way", "desc": "Openly licensed photos from Openverse, run by WordPress.org, saved to your media library with credit." },
+      "approve": { "title": "Waits for your approval", "desc": "One email per post and a review page made for phones: approve for Thursday 9:00, or publish now." },
+      "refresh": { "title": "Improves what you already have", "desc": "Refresh old posts, fix meta descriptions, add internal links. WordPress keeps a revision of every change." },
+      "prompts": { "title": "Comes with ready prompts", "desc": "Write a blog post, Plan and write the week, Refresh an old post — one click in Claude." }
+    },
+    "works": {
+      "title": "Works with the AI you already use",
+      "subtitle": "Any app that speaks the Model Context Protocol (MCP). Sign-in uses OAuth — no keys pasted into chats.",
+      "note": "Claude and ChatGPT connect over the internet, so your site needs HTTPS. Apps on your own computer also work with a local site.",
+      "apps": {
+        "claude": "web, desktop, iPhone, Android",
+        "chatgpt": "developer mode apps",
+        "claudeCode": "terminal and IDE",
+        "codex": "CLI and IDE",
+        "gemini": "Gemini CLI",
+        "cursor": "editor agent"
+      }
+    },
+    "why": {
+      "title": "Why not just any MCP plugin?",
+      "items": [
+        { "title": "Built for content", "desc": "Other MCP plugins hand your AI hundreds of admin tools. AISiteVolt gives it the 13 it needs to publish well, so it makes fewer mistakes and spends less of your plan." },
+        { "title": "Safe by default", "desc": "Every app is approved by you, acts as your WordPress user and starts as drafts-only. Tokens expire every hour and are stored only as hashes." },
+        { "title": "Works from your phone", "desc": "Real OAuth sign-in means the connector you add on claude.ai also works in the Claude phone app. Approve posts with one tap." },
+        { "title": "No account, no cloud", "desc": "No AISiteVolt account, no proxy, no per-post fees. Your AI talks straight to your site." }
+      ]
+    },
+    "showcase": {
+      "title": "See it",
+      "connect": { "title": "One address, no key", "desc": "Copy it into Claude or ChatGPT from AISiteVolt → Connect AI." },
+      "consent": { "title": "You decide what it may do", "desc": "Drafts for your approval, or write, schedule and publish." },
+      "review": { "title": "One-tap approval", "desc": "Planned posts wait for you on your phone." },
+      "editor": { "title": "Clean block posts", "desc": "A post Claude wrote, checked and scheduled from a single request." }
+    },
+    "builtin": {
+      "title": "Also inside WordPress",
+      "subtitle": "Prefer working in the dashboard? These free tools use your own OpenAI key, a local model or the WordPress AI setting."
+    },
+    "connectPage": {
+      "metaTitle": "Connect Claude or ChatGPT to WordPress",
+      "metaDescription": "Step-by-step: add your WordPress site to Claude (web, desktop, phone), ChatGPT, Claude Code, Codex, Gemini CLI or Cursor with AISiteVolt. No API key.",
+      "title": "Connect your AI to WordPress",
+      "subtitle": "Install AISiteVolt, then add your site to the AI app you use. You only need your connector address.",
+      "addressTitle": "Your connector address",
+      "addressDesc": "It looks like this — with your own domain. AISiteVolt shows it with a Copy button under AISiteVolt → Connect AI.",
+      "steps": "Steps",
+      "claude": {
+        "title": "Claude — web, desktop and phone",
+        "steps": [
+          "On claude.ai or in the Claude desktop app, open Customize → Connectors.",
+          "Choose Add, then Add custom connector.",
+          "Name it after your site, paste your connector address and press Continue.",
+          "Keep the sign-in settings Claude detects, press Add, then Connect.",
+          "Log in to WordPress if asked, choose what Claude may do and press Allow."
+        ],
+        "note": "Added once, it also works in the Claude phone app. The free Claude plan can add one custom connector. On Team and Enterprise plans an owner adds it under Organization settings → Connectors."
+      },
+      "chatgpt": {
+        "title": "ChatGPT",
+        "steps": [
+          "On chatgpt.com open Settings → Apps → Advanced settings and turn on Developer mode.",
+          "Choose Create app, name it after your site and paste your connector address.",
+          "Choose OAuth as the authentication and save.",
+          "Log in to WordPress, choose what ChatGPT may do and press Allow."
+        ],
+        "note": "Developer mode is available on the web for Plus, Pro, Business, Enterprise and Education plans at the time of writing. In a workspace, an admin may need to turn it on first."
+      },
+      "terminal": {
+        "title": "Claude Code, Codex, Gemini CLI, Cursor",
+        "desc": "Use your connector address in place of the example. Each app opens your WordPress approval page the first time."
+      },
+      "trouble": {
+        "title": "If it does not connect",
+        "items": [
+          "Open your connector address in a browser. You should see a short message that it is an MCP endpoint. A 404 means the plugin is not active or the REST API is blocked.",
+          "Claude and ChatGPT need your site online over HTTPS on the standard port. A local test site only works with apps on your own computer.",
+          "Under Settings → Permalinks choose any structure except Plain.",
+          "Security plugins and firewalls must allow /wp-json/aisitevolt/ and /.well-known/ paths. Claude connects from 160.79.104.0/21.",
+          "Apps without OAuth sign-in can use a connection key: AISiteVolt → Connect AI → Use a connection key."
+        ]
+      }
+    }
+  }
+}

@@ -6,102 +6,83 @@ import {
   Sparkles,
   Wrench,
   Image as ImageIcon,
-  Youtube,
-  Mic,
   Eye,
-  Reply,
-  Link as LinkIcon,
-  BookOpen,
-  Search,
-  Layers,
-  Workflow,
-  BarChart3,
-  Users,
-  Radar,
   Zap,
   CheckCircle2,
   Star,
-  KeyRound,
-  ScanSearch,
-  Rocket,
-  MessageCircle,
-  CalendarClock,
-  ClipboardList,
   Accessibility,
   FileText,
-  Award,
-  TrendingUp,
-  ShoppingCart,
-  ShoppingBag,
-  Database
+  Blocks,
+  ShieldCheck,
+  CalendarClock,
+  NotebookPen,
+  ImagePlus,
+  Smartphone,
+  RefreshCw,
+  ListChecks,
+  KeyRound,
+  MessageSquareText,
+  Cloud,
+  Terminal,
+  MousePointer2,
+  Check
 } from "lucide-react";
-import { IntegrationStrip } from "@/components/Integrations";
-import { FreemiusBuy } from "@/components/FreemiusBuy";
 import { BrandMark } from "@/components/BrandLogos";
 import { SocialProof } from "@/components/SocialProof";
 import { ProPricing } from "@/components/ProPricing";
 import { Faq } from "@/components/Faq";
 import { REVIEWS } from "@/data/reviews";
 
-const FEATURE_ICONS = {
-  contentGen: Sparkles,
-  autoRepair: Wrench,
-  imageGen: ImageIcon,
-  chatbot: MessageCircle,
-  automations: CalendarClock,
-  aiForms: ClipboardList,
-  accessibility: Accessibility,
-  healthReport: FileText,
-  whiteLabelReports: Award,
-  geoTrend: TrendingUp,
-  catalogAutopilot: ShoppingCart,
-  productAdvisor: ShoppingBag,
-  knowledgeBase: Database,
-  youtube: Youtube,
-  audio: Mic,
-  aiVisibility: Eye,
-  commentReplier: Reply,
-  internalLinker: LinkIcon,
-  notebook: BookOpen,
-  reddit: Search,
-  multiSource: Layers,
-  workflow: Workflow,
-  seo: BarChart3,
-  leads: Users,
-  brand: Radar,
-  quickEdit: Zap
-} as const;
+const WP_URL = "https://wordpress.org/plugins/auto-repai-ai-content-generator/";
 
-type FeatureKey = keyof typeof FEATURE_ICONS;
-const FEATURE_KEYS: FeatureKey[] = Object.keys(FEATURE_ICONS) as FeatureKey[];
+const TOOLS = [
+  { key: "blocks", icon: Blocks },
+  { key: "check", icon: ListChecks },
+  { key: "calendar", icon: CalendarClock },
+  { key: "brief", icon: NotebookPen },
+  { key: "images", icon: ImagePlus },
+  { key: "approve", icon: Smartphone },
+  { key: "refresh", icon: RefreshCw },
+  { key: "prompts", icon: MessageSquareText }
+] as const;
+
+const WHY_ICONS = [ListChecks, ShieldCheck, Smartphone, Cloud];
+
+const BUILTIN = [
+  { key: "contentGen", icon: Sparkles },
+  { key: "autoRepair", icon: Wrench },
+  { key: "imageGen", icon: ImageIcon },
+  { key: "aiVisibility", icon: Eye },
+  { key: "accessibility", icon: Accessibility },
+  { key: "healthReport", icon: FileText },
+  { key: "quickEdit", icon: Zap }
+] as const;
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const t = await getTranslations("hero");
+  const t = await getTranslations("v3");
+  const tHero = await getTranslations("hero");
   const tFeatures = await getTranslations("features");
-  const tStats = await getTranslations("stats");
-  const tShowcase = await getTranslations("showcase");
-  const tProviders = await getTranslations("providers");
   const tPricing = await getTranslations("pricing");
   const tCta = await getTranslations("cta");
   const tFaq = await getTranslations("faq");
-  const tHow = await getTranslations("how");
-  const tInteg = await getTranslations("integrations");
   const tProof = await getTranslations("proof");
 
-  const stats = [
-    { label: tStats("providers"), value: "8+" },
-    { label: tStats("features"), value: "26" },
-    { label: tStats("languages"), value: "10" },
-    { label: tStats("freeMonthly"), value: "∞" }
+  const apps = [
+    { name: "Claude", brand: "claude", detail: t("works.apps.claude") },
+    { name: "ChatGPT", brand: "openai", detail: t("works.apps.chatgpt") },
+    { name: "Claude Code", brand: "claude", detail: t("works.apps.claudeCode") },
+    { name: "Codex", brand: "openai", detail: t("works.apps.codex") },
+    { name: "Gemini CLI", brand: "gemini", detail: t("works.apps.gemini") },
+    { name: "Cursor", brand: "", detail: t("works.apps.cursor") }
   ];
 
-  const howSteps = [
-    { key: "install", icon: Download },
-    { key: "connect", icon: KeyRound },
-    { key: "scan", icon: ScanSearch },
-    { key: "automate", icon: Rocket }
+  const shots = [
+    { key: "connect", src: "/shots/connect-ai.png", w: 1440, h: 900, phone: false },
+    { key: "consent", src: "/shots/consent-phone.png", w: 780, h: 1520, phone: true },
+    { key: "review", src: "/shots/review-phone.png", w: 780, h: 1520, phone: true },
+    { key: "editor", src: "/shots/editor-post.png", w: 1440, h: 900, phone: false }
   ] as const;
 
   return (
@@ -114,162 +95,172 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           className="absolute top-20 right-10 w-96 h-96 bg-purple-300/20 rounded-full blur-3xl -z-10 animate-aurora"
           style={{ animationDelay: "-5s" }}
         />
-        <div
-          className="absolute -bottom-16 left-1/3 w-80 h-80 bg-brand-200/25 rounded-full blur-3xl -z-10 animate-aurora"
-          style={{ animationDelay: "-9s" }}
-        />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-20 lg:pt-24 lg:pb-28">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-20 lg:pt-20 lg:pb-24">
           <div className="max-w-4xl mx-auto text-center animate-slide-up">
             <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-ink-900 text-white text-xs font-semibold">
               <span className="w-1.5 h-1.5 rounded-full bg-brand-400 animate-pulse" />
-              {t("badge")}
+              {tHero("badge")}
             </span>
-            <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-display font-bold tracking-tight">
-              {t("title")}{" "}
-              <span className="gradient-text block sm:inline">{t("titleAccent")}</span>
+            <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-display font-bold tracking-tight text-balance">
+              {t("hero.title")} <span className="gradient-text block">{t("hero.titleAccent")}</span>
             </h1>
-            <p className="mt-6 text-lg sm:text-xl text-ink-600 max-w-3xl mx-auto leading-relaxed">
-              {t("subtitle")}
-            </p>
-            <div className="mt-10 flex flex-col sm:flex-row gap-3 justify-center">
+            <p className="mt-6 text-lg sm:text-xl text-ink-600 max-w-3xl mx-auto leading-relaxed">{t("hero.subtitle")}</p>
+            <div className="mt-9 flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href="https://wordpress.org/plugins/auto-repai-ai-content-generator/"
+                href={WP_URL}
                 target="_blank"
                 rel="noopener"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-ink-900 text-white font-semibold shadow-xl shadow-ink-900/20 hover:bg-ink-800 transition"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-ink-900 text-white font-semibold shadow-xl shadow-ink-900/20 hover:bg-ink-800 transition"
               >
                 <Download className="w-5 h-5" />
-                {t("ctaPrimary")}
+                {t("hero.ctaPrimary")}
               </a>
               <Link
-                href="/features"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white text-ink-900 font-semibold border-2 border-ink-200 hover:border-ink-900 transition"
+                href="/connect"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white text-ink-900 font-semibold border-2 border-ink-200 hover:border-ink-900 transition"
               >
-                {t("ctaSecondary")}
+                {t("hero.ctaSecondary")}
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
-            <div className="mt-8 flex flex-wrap justify-center gap-5 text-sm text-ink-600">
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-brand-500" />
-                {t("freePlan")}
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-brand-500" />
-                {t("noCreditCard")}
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-brand-500" />
-                {t("openSource")}
-              </span>
+            <div className="mt-7 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-ink-600">
+              {(t.raw("hero.trust") as string[]).map((item) => (
+                <span key={item} className="inline-flex items-center gap-1.5">
+                  <CheckCircle2 className="w-4 h-4 text-brand-500" />
+                  {item}
+                </span>
+              ))}
             </div>
           </div>
 
-          {/* STATS */}
-          <div className="mt-16 grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
-            {stats.map((s, i) => (
-              <div
-                key={i}
-                className="rounded-2xl bg-white border border-ink-100 p-5 text-center shadow-sm"
-              >
-                <div className="text-3xl font-display font-bold gradient-text">{s.value}</div>
-                <div className="mt-1 text-xs font-medium uppercase tracking-wider text-ink-400">
-                  {s.label}
+          {/* Example run: what the AI did, and the phone approval it ends with */}
+          <div className="mt-14 max-w-5xl mx-auto grid lg:grid-cols-[1fr_300px] gap-6 items-center">
+            <div className="rounded-2xl border border-ink-200/70 bg-white shadow-2xl shadow-ink-900/10 overflow-hidden">
+              <div className="flex items-center justify-between px-5 py-3 border-b border-ink-100 bg-ink-50/60">
+                <span className="text-xs font-semibold text-ink-500 uppercase tracking-wider">{t("chat.label")}</span>
+                <span className="text-[11px] text-ink-400">{t("chat.example")}</span>
+              </div>
+              <div className="p-5 sm:p-6 space-y-4">
+                <div className="ml-auto max-w-[85%] rounded-2xl rounded-br-md bg-ink-900 text-white px-4 py-3 text-sm leading-relaxed">
+                  {t("chat.user")}
+                </div>
+                <div className="max-w-[92%] rounded-2xl rounded-bl-md bg-ink-50 border border-ink-100 px-4 py-3">
+                  <ul className="space-y-1.5">
+                    {(t.raw("chat.steps") as string[]).map((step) => (
+                      <li key={step} className="flex items-start gap-2 text-sm text-ink-700">
+                        <Check className="w-4 h-4 mt-0.5 flex-shrink-0 text-emerald-600" />
+                        {step}
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-3 text-sm text-ink-900 font-medium">{t("chat.reply")}</p>
                 </div>
               </div>
-            ))}
-          </div>
-
-          {/* HERO PRODUCT SHOT */}
-          <div className="mt-16 max-w-5xl mx-auto animate-float">
-            <div className="rounded-2xl overflow-hidden border border-ink-200/70 bg-white shadow-2xl shadow-ink-900/10">
-              <div className="h-9 bg-ink-100 flex items-center gap-1.5 px-4 border-b border-ink-200/70">
-                <span className="w-3 h-3 rounded-full bg-red-400" />
-                <span className="w-3 h-3 rounded-full bg-yellow-400" />
-                <span className="w-3 h-3 rounded-full bg-green-400" />
-              </div>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/shots/dashboard.png"
-                alt={tShowcase("dashboard.title")}
-                width={1440}
-                height={900}
-                className="w-full block"
-                loading="lazy"
-              />
             </div>
+            <figure className="mx-auto w-[260px] sm:w-[280px]">
+              <div className="rounded-[2.2rem] border-[10px] border-ink-900 bg-ink-900 shadow-2xl shadow-ink-900/30 overflow-hidden">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/shots/review-phone.png" alt={t("showcase.review.title")} width={780} height={1520} className="w-full block" />
+              </div>
+              <figcaption className="mt-3 text-center text-sm font-semibold text-ink-700">{t("chat.phone")}</figcaption>
+            </figure>
           </div>
         </div>
       </section>
 
-      {/* WHAT IT DOES / HOW IT WORKS */}
-      <section className="py-20 lg:py-24 bg-ink-50/40 border-y border-ink-100">
+      {/* HOW */}
+      <section id="how" className="py-20 lg:py-24 bg-ink-50/40 border-y border-ink-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-ink-200 bg-white px-3 py-1 text-xs font-semibold text-ink-600">
-              <Sparkles className="w-3.5 h-3.5 text-brand-500" />
-              {tHow("eyebrow")}
+              <KeyRound className="w-3.5 h-3.5 text-brand-500" />
+              {t("how.eyebrow")}
             </span>
-            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-tight">
-              {tHow("title")}
-            </h2>
-            <p className="mt-4 text-lg text-ink-600">{tHow("subtitle")}</p>
+            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-tight">{t("how.title")}</h2>
           </div>
-
-          <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {howSteps.map(({ key, icon: Icon }, idx) => (
-              <div
-                key={key}
-                className="relative rounded-2xl border border-ink-100 bg-white p-6 hover:border-brand-300 hover:shadow-lg hover:shadow-brand-500/5 transition"
-              >
-                <span className="absolute top-5 right-5 text-4xl font-display font-bold text-ink-100">
-                  {idx + 1}
-                </span>
-                <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 text-white grid place-items-center shadow-md shadow-brand-500/25">
-                  <Icon className="w-5 h-5" />
-                </div>
-                <h3 className="mt-4 font-display font-bold text-lg">
-                  {tHow(`${key}.title` as any)}
-                </h3>
-                <p className="mt-2 text-sm text-ink-600 leading-relaxed">
-                  {tHow(`${key}.desc` as any)}
-                </p>
+          <div className="mt-12 grid gap-5 md:grid-cols-3">
+            {(["install", "connect", "ask"] as const).map((key, idx) => (
+              <div key={key} className="relative rounded-2xl border border-ink-100 bg-white p-6">
+                <span className="absolute top-5 right-5 text-4xl font-display font-bold text-ink-100">{idx + 1}</span>
+                <h3 className="font-display font-bold text-lg pr-10">{t(`how.${key}.title`)}</h3>
+                <p className="mt-2 text-sm text-ink-600 leading-relaxed">{t(`how.${key}.desc`)}</p>
               </div>
             ))}
           </div>
-
-          <p className="mt-8 text-center text-sm text-ink-500 max-w-2xl mx-auto">
-            {tHow("note")}
-          </p>
+          <div className="mt-8 text-center">
+            <Link href="/connect" className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 hover:text-brand-800">
+              {tCta("secondary")}
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
         </div>
       </section>
 
-      {/* FEATURES GRID */}
-      <section className="py-20 lg:py-28">
+      {/* TOOLS */}
+      <section className="py-20 lg:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-tight">
-              {tFeatures("title")}
-            </h2>
-            <p className="mt-4 text-lg text-ink-600">{tFeatures("subtitle")}</p>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-tight">{t("tools.title")}</h2>
+            <p className="mt-4 text-lg text-ink-600">{t("tools.subtitle")}</p>
           </div>
-          <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
-            {FEATURE_KEYS.map((key) => {
-              const Icon = FEATURE_ICONS[key];
+          <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {TOOLS.map(({ key, icon: Icon }) => (
+              <div
+                key={key}
+                className="group rounded-2xl border border-ink-100 p-6 bg-white hover:border-brand-300 hover:shadow-lg hover:shadow-brand-500/10 transition"
+              >
+                <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-100 to-brand-200 text-brand-700 grid place-items-center group-hover:from-brand-500 group-hover:to-brand-600 group-hover:text-white transition">
+                  <Icon className="w-5 h-5" />
+                </div>
+                <h3 className="mt-4 font-display font-bold">{t(`tools.${key}.title`)}</h3>
+                <p className="mt-2 text-sm text-ink-600 leading-relaxed">{t(`tools.${key}.desc`)}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* WORKS WITH */}
+      <section className="py-16 lg:py-20 bg-ink-50/50 border-y border-ink-100">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-2xl sm:text-3xl font-display font-bold">{t("works.title")}</h2>
+          <p className="mt-2 text-ink-600 max-w-2xl mx-auto">{t("works.subtitle")}</p>
+          <div className="mt-10 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+            {apps.map((app) => (
+              <div key={app.name} className="px-3 py-5 rounded-xl bg-white border border-ink-100 flex flex-col items-center gap-2">
+                {app.brand ? (
+                  <BrandMark brand={app.brand} className="w-7 h-7" colored />
+                ) : (
+                  <MousePointer2 className="w-7 h-7 text-ink-800" />
+                )}
+                <span className="font-semibold text-sm text-ink-800 inline-flex items-center gap-1">
+                  {app.name}
+                  {app.name === "Claude Code" || app.name === "Codex" ? <Terminal className="w-3.5 h-3.5 text-ink-400" /> : null}
+                </span>
+                <span className="text-[11px] leading-tight text-ink-500">{app.detail}</span>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 text-xs text-ink-500 max-w-2xl mx-auto">{t("works.note")}</p>
+        </div>
+      </section>
+
+      {/* WHY */}
+      <section className="py-20 lg:py-24">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl sm:text-4xl font-display font-bold tracking-tight text-center">{t("why.title")}</h2>
+          <div className="mt-12 grid sm:grid-cols-2 gap-5">
+            {(t.raw("why.items") as { title: string; desc: string }[]).map((item, i) => {
+              const Icon = WHY_ICONS[i % WHY_ICONS.length];
               return (
-                <div
-                  key={key}
-                  className="group rounded-2xl border border-ink-100 p-6 bg-white hover:border-brand-300 hover:shadow-lg hover:shadow-brand-500/10 transition"
-                >
-                  <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-100 to-brand-200 text-brand-700 grid place-items-center group-hover:from-brand-500 group-hover:to-brand-600 group-hover:text-white transition">
+                <div key={item.title} className="flex gap-4 rounded-2xl border border-ink-100 bg-white p-6">
+                  <div className="w-11 h-11 flex-shrink-0 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 text-white grid place-items-center shadow-md shadow-brand-500/25">
                     <Icon className="w-5 h-5" />
                   </div>
-                  <h3 className="mt-4 font-display font-bold">
-                    {tFeatures(`${key}.title` as any)}
-                  </h3>
-                  <p className="mt-2 text-sm text-ink-600 leading-relaxed">
-                    {tFeatures(`${key}.desc` as any)}
-                  </p>
+                  <div>
+                    <h3 className="font-display font-bold text-lg">{item.title}</h3>
+                    <p className="mt-1.5 text-sm text-ink-600 leading-relaxed">{item.desc}</p>
+                  </div>
                 </div>
               );
             })}
@@ -278,116 +269,52 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       </section>
 
       {/* SHOWCASE */}
-      <section className="py-20 lg:py-28 bg-ink-50/40 border-y border-ink-100">
+      <section className="py-20 lg:py-24 bg-ink-50/40 border-y border-ink-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-tight">
-              {tShowcase("title")}
-            </h2>
-            <p className="mt-4 text-lg text-ink-600">{tShowcase("subtitle")}</p>
-          </div>
-
-          <div className="mt-14 grid lg:grid-cols-2 gap-6 items-stretch">
-            {(["content", "image", "autoRepair", "aiVisibility", "healthReport", "dashboard"] as const).map((key) => (
-              <div
-                key={key}
-                className="rounded-2xl border border-ink-100 bg-white overflow-hidden shadow-sm hover:shadow-lg hover:shadow-brand-500/10 transition"
-              >
-                <div className="h-8 bg-ink-100 flex items-center gap-1.5 px-3.5 border-b border-ink-200/60">
-                  <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-green-400" />
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-tight text-center">{t("showcase.title")}</h2>
+          <div className="mt-12 grid lg:grid-cols-2 gap-6">
+            {shots.map((s) => (
+              <div key={s.key} className="rounded-2xl border border-ink-100 bg-white overflow-hidden shadow-sm">
+                <div className={s.phone ? "bg-ink-100/60 py-6" : ""}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={s.src}
+                    alt={t(`showcase.${s.key}.title`)}
+                    width={s.w}
+                    height={s.h}
+                    loading="lazy"
+                    className={
+                      s.phone
+                        ? "mx-auto block w-[220px] rounded-2xl border border-ink-200 shadow-lg"
+                        : "w-full block aspect-[16/10] object-cover object-top"
+                    }
+                  />
                 </div>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={`/shots/${
-                    key === "autoRepair"
-                      ? "auto-repair"
-                      : key === "aiVisibility"
-                        ? "ai-visibility"
-                        : key === "healthReport"
-                          ? "health-report"
-                          : key
-                  }.png`}
-                  alt={tShowcase(`${key}.title` as any)}
-                  width={1440}
-                  height={900}
-                  className="w-full block aspect-[16/10] object-cover object-top"
-                  loading="lazy"
-                />
                 <div className="p-6">
-                  <h3 className="font-display font-bold text-lg">
-                    {tShowcase(`${key}.title` as any)}
-                  </h3>
-                  <p className="mt-1.5 text-sm text-ink-600 leading-relaxed">
-                    {tShowcase(`${key}.desc` as any)}
-                  </p>
+                  <h3 className="font-display font-bold text-lg">{t(`showcase.${s.key}.title`)}</h3>
+                  <p className="mt-1.5 text-sm text-ink-600 leading-relaxed">{t(`showcase.${s.key}.desc`)}</p>
                 </div>
               </div>
             ))}
-          </div>
-
-          <div className="mt-12 text-center">
-            <a
-              href="https://wordpress.org/plugins/auto-repai-ai-content-generator/"
-              target="_blank"
-              rel="noopener"
-              className="inline-flex items-center gap-2 px-7 py-4 rounded-xl bg-ink-900 text-white font-semibold shadow-xl shadow-ink-900/20 hover:bg-ink-800 transition"
-            >
-              <Download className="w-5 h-5" />
-              {tCta("button")}
-            </a>
-            <p className="mt-3 text-sm text-ink-500">{t("freePlan")} · {t("noCreditCard")}</p>
           </div>
         </div>
       </section>
 
-      {/* PROVIDERS */}
-      <section className="py-16 lg:py-20 bg-ink-50/50 border-y border-ink-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-2xl sm:text-3xl font-display font-bold">{tProviders("title")}</h2>
-          <p className="mt-2 text-ink-600">{tProviders("subtitle")}</p>
-          <p className="mx-auto mt-3 max-w-2xl rounded-xl border border-ink-100 bg-white px-4 py-3 text-sm text-ink-700">
-            {tProviders("localNote")}
-          </p>
-          <div className="mt-10 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
-            {[
-              { brand: "local", label: tProviders("local") },
-              { brand: "openai", label: "OpenAI" },
-              { brand: "claude", label: "Claude" },
-              { brand: "gemini", label: "Gemini" },
-              { brand: "openrouter", label: "OpenRouter" },
-              { brand: "deepseek", label: "DeepSeek" },
-              { brand: "stability", label: "Stability" },
-              { brand: "replicate", label: "Replicate" },
-              { brand: "leonardo", label: "Leonardo" }
-            ].map(({ brand, label }) => (
-              <div
-                key={brand}
-                className="px-3 py-5 rounded-xl bg-white border border-ink-100 flex flex-col items-center justify-center gap-2 hover:border-brand-300 hover:shadow-sm transition"
-              >
-                <BrandMark brand={brand} className="w-7 h-7" colored />
-                <span className="font-semibold text-xs text-ink-700">{label}</span>
-              </div>
-            ))}
+      {/* BUILT-IN TOOLS */}
+      <section className="py-20 lg:py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mx-auto text-center">
+            <h2 className="text-2xl sm:text-3xl font-display font-bold tracking-tight">{t("builtin.title")}</h2>
+            <p className="mt-3 text-ink-600">{t("builtin.subtitle")}</p>
           </div>
-
-          <div className="mt-16 text-left">
-            <div className="text-center">
-              <h3 className="text-2xl sm:text-3xl font-display font-bold">{tInteg("title")}</h3>
-              <p className="mt-2 text-ink-600">{tInteg("subtitle")}</p>
-            </div>
-            <div className="mt-10">
-              <IntegrationStrip
-                labels={{
-                  platform: tInteg("groups.platform"),
-                  seo: tInteg("groups.seo"),
-                  sources: tInteg("groups.sources"),
-                  workflow: tInteg("groups.workflow")
-                }}
-              />
-            </div>
-            <p className="mt-6 text-center text-xs text-ink-400">{tInteg("trademarks")}</p>
+          <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {BUILTIN.map(({ key, icon: Icon }) => (
+              <Link key={key} href={`/features#${key}`} className="rounded-2xl border border-ink-100 p-5 bg-white hover:border-brand-300 transition">
+                <Icon className="w-5 h-5 text-brand-600" />
+                <h3 className="mt-3 font-display font-bold text-sm">{tFeatures(`${key}.title` as any)}</h3>
+                <p className="mt-1.5 text-xs text-ink-600 leading-relaxed">{tFeatures(`${key}.desc` as any)}</p>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
@@ -412,20 +339,17 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <section id="pricing" className="py-20 lg:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-tight">
-              {tPricing("title")}
-            </h2>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold tracking-tight">{tPricing("title")}</h2>
             <p className="mt-4 text-lg text-ink-600">{tPricing("subtitle")}</p>
           </div>
           <div className="mt-14 grid md:grid-cols-2 gap-6 max-w-4xl mx-auto items-start">
-            <PricingCard
+            <FreeCard
               name={tPricing("free.name")}
               price={tPricing("free.price")}
               period={tPricing("free.period")}
               desc={tPricing("free.desc")}
               cta={tPricing("free.cta")}
               features={tPricing.raw("free.features") as string[]}
-              highlighted={false}
             />
             <ProPricing
               features={tPricing.raw("pro.features") as string[]}
@@ -452,19 +376,12 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               }}
             />
           </div>
-
-          <p className="mt-10 text-center text-sm text-ink-500 max-w-xl mx-auto">
-            {tPricing("note")}
-          </p>
+          <p className="mt-10 text-center text-sm text-ink-500 max-w-xl mx-auto">{tPricing("note")}</p>
         </div>
       </section>
 
       {/* FAQ — visible answers that double as the structured data */}
-      <Faq
-        title={tFaq("title")}
-        subtitle={tFaq("subtitle")}
-        items={tFaq.raw("items") as { q: string; a: string }[]}
-      />
+      <Faq title={tFaq("title")} subtitle={tFaq("subtitle")} items={tFaq.raw("items") as { q: string; a: string }[]} />
 
       {/* CTA */}
       <section className="py-20 lg:py-28">
@@ -473,29 +390,25 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_30%_20%,rgba(249,115,22,0.8),transparent_60%),radial-gradient(circle_at_70%_80%,rgba(124,58,237,0.6),transparent_60%)]" />
             <div className="relative">
               <Star className="w-10 h-10 text-brand-400 mx-auto" />
-              <h2 className="mt-4 text-3xl sm:text-4xl font-display font-bold text-white">
-                {tCta("title")}
-              </h2>
+              <h2 className="mt-4 text-3xl sm:text-4xl font-display font-bold text-white">{tCta("title")}</h2>
               <p className="mt-4 text-lg text-ink-200 max-w-xl mx-auto">{tCta("subtitle")}</p>
               <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
                 <a
-                  href="https://wordpress.org/plugins/auto-repai-ai-content-generator/"
+                  href={WP_URL}
                   target="_blank"
                   rel="noopener"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white text-ink-900 font-semibold hover:bg-brand-100 transition"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white text-ink-900 font-semibold hover:bg-brand-100 transition"
                 >
                   <Download className="w-5 h-5" />
                   {tCta("button")}
                 </a>
-                <a
-                  href="https://doc.aisitevolt.com"
-                  target="_blank"
-                  rel="noopener"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 text-white font-semibold border border-white/20 hover:bg-white/20 transition"
+                <Link
+                  href="/connect"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 text-white font-semibold border border-white/20 hover:bg-white/20 transition"
                 >
                   {tCta("secondary")}
                   <ArrowRight className="w-4 h-4" />
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -505,111 +418,47 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   );
 }
 
-function PricingCard({
+function FreeCard({
   name,
   price,
   period,
-  priceMonth,
-  priceMonthPeriod,
-  originalPrice,
-  discount,
   desc,
   cta,
-  features,
-  highlighted,
-  badge
+  features
 }: {
   name: string;
   price: string;
   period: string;
-  priceMonth?: string;
-  priceMonthPeriod?: string;
-  originalPrice?: string;
-  discount?: string;
   desc: string;
   cta: string;
   features: string[];
-  highlighted: boolean;
-  badge?: string;
 }) {
   return (
-    <div
-      className={`relative rounded-3xl p-8 border ${
-        highlighted
-          ? "border-ink-900 bg-ink-900 text-white shadow-2xl shadow-ink-900/20"
-          : "border-ink-200 bg-white"
-      }`}
-    >
-      {badge && (
-        <span className="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-gradient-to-r from-brand-500 to-brand-600 text-white text-xs font-semibold">
-          {badge}
-        </span>
-      )}
+    <div className="relative rounded-3xl p-8 border border-ink-200 bg-white">
       <h3 className="font-display text-xl font-bold">{name}</h3>
-      <p className={`mt-1 text-sm ${highlighted ? "text-ink-200" : "text-ink-600"}`}>{desc}</p>
-      <div className="mt-6">
-        <div className="flex items-baseline gap-2 flex-wrap">
-          <span className="text-5xl font-display font-bold">{price}</span>
-          <span className={`text-sm ${highlighted ? "text-ink-400" : "text-ink-500"}`}>
-            / {period}
-          </span>
-          {originalPrice && (
-            <span
-              className={`text-base line-through ${
-                highlighted ? "text-ink-500" : "text-ink-400"
-              }`}
-            >
-              {originalPrice}
-            </span>
-          )}
-        </div>
-        {priceMonth && (
-          <div
-            className={`mt-1.5 text-xs ${highlighted ? "text-ink-300" : "text-ink-500"}`}
-          >
-            {priceMonth}
-            {priceMonthPeriod}
-          </div>
-        )}
-        {discount && (
-          <div
-            className={`mt-2 inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-full ${
-              highlighted ? "bg-brand-500/20 text-brand-300" : "bg-brand-50 text-brand-700"
-            }`}
-          >
-            <Sparkles className="w-3 h-3" />
-            {discount}
-          </div>
-        )}
+      <p className="mt-1 text-sm text-ink-600">{desc}</p>
+      <div className="mt-6 flex items-baseline gap-2">
+        <span className="text-5xl font-display font-bold">{price}</span>
+        <span className="text-sm text-ink-500">/ {period}</span>
       </div>
-      {highlighted ? (
-        <FreemiusBuy className="mt-6 w-full inline-flex justify-center items-center gap-2 px-5 py-3 rounded-xl font-semibold bg-white text-ink-900 hover:bg-brand-100 transition">
-          <Rocket className="w-4 h-4" />
-          {cta}
-        </FreemiusBuy>
-      ) : (
-        <a
-          href="https://wordpress.org/plugins/auto-repai-ai-content-generator/"
-          target="_blank"
-          rel="noopener"
-          className="mt-6 w-full inline-flex justify-center items-center gap-2 px-5 py-3 rounded-xl font-semibold bg-ink-900 text-white hover:bg-ink-800 transition"
-        >
-          <Download className="w-4 h-4" />
-          {cta}
-        </a>
-      )}
+      <a
+        href={WP_URL}
+        target="_blank"
+        rel="noopener"
+        className="mt-6 w-full inline-flex justify-center items-center gap-2 px-5 py-3 rounded-xl font-semibold bg-ink-900 text-white hover:bg-ink-800 transition"
+      >
+        <Download className="w-4 h-4" />
+        {cta}
+      </a>
       <ul className="mt-8 space-y-3">
-        {features.map((f, i) => (
-          <li key={i} className="flex items-start gap-2.5 text-sm">
-            <CheckCircle2
-              className={`w-5 h-5 flex-shrink-0 mt-0.5 ${
-                highlighted ? "text-brand-400" : "text-brand-500"
-              }`}
-            />
-            <span className={highlighted ? "text-ink-100" : "text-ink-700"}>{f}</span>
+        {features.map((f) => (
+          <li key={f} className="flex items-start gap-2.5 text-sm">
+            <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-0.5 text-brand-500" />
+            <span className="text-ink-700">{f}</span>
           </li>
         ))}
       </ul>
     </div>
   );
 }
+

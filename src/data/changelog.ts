@@ -11,6 +11,20 @@ export type ChangelogEntry = {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: "3.0.0",
+    date: "2026-12-01",
+    tag: "new",
+    highlights: [
+      "Connect AI with sign-in: paste one address into Claude (web, desktop and phone) or ChatGPT, log in to WordPress and press Allow. No API key. Each app gets its own permission level — drafts for approval, or publish.",
+      "Posts from your AI are saved as native Gutenberg blocks, with SEO title, meta description and focus keyword for Yoast SEO and Rank Math.",
+      "check_post: an SEO checklist plus an AI-visibility (GEO) score with the exact fix for each failed check. FAQ sections become FAQ schema.",
+      "Posting schedule, content calendar and \"next free slot\"; a writing brief every connected AI follows; openly licensed images via Openverse.",
+      "Approve from your phone: one email per post waiting for approval with a one-tap review page. Missed-schedule fix included.",
+      "Built-in tools moved to current models (GPT-6.2 Sol, GPT Image 2.6 — OpenAI shut down GPT Image 1 on 23 October 2026).",
+      "Removed seven modules your connected AI now does better: Voice Studio, Workflow Studio, Reddit Research, Multi-Source, AI Notebook, SEO Analyzer and Brand Monitor."
+    ]
+  },
+  {
     version: "2.10.0",
     date: "2026-08-04",
     tag: "new",

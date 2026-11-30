@@ -9,13 +9,7 @@ import {
   Eye,
   Reply,
   Link as LinkIcon,
-  BookOpen,
-  Search,
-  Layers,
-  Workflow,
-  BarChart3,
   Users,
-  Radar,
   Zap,
   Download,
   ArrowRight,
@@ -50,13 +44,7 @@ const FEATURE_ICONS = {
   aiVisibility: Eye,
   commentReplier: Reply,
   internalLinker: LinkIcon,
-  notebook: BookOpen,
-  reddit: Search,
-  multiSource: Layers,
-  workflow: Workflow,
-  seo: BarChart3,
   leads: Users,
-  brand: Radar,
   quickEdit: Zap
 } as const;
 

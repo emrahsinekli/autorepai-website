@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 
 const SITE = "https://aisitevolt.com";
-const PAGES = ["", "/features", "/demos", "/geo", "/llms-txt", "/local-ai", "/docs", "/changelog", "/about", "/privacy", "/terms"];
+const PAGES = ["", "/connect", "/features", "/demos", "/geo", "/llms-txt", "/local-ai", "/docs", "/changelog", "/about", "/privacy", "/terms"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
@@ -16,7 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${SITE}${page || "/"}`,
       lastModified: new Date(),
       changeFrequency: page === "" ? "weekly" : "monthly",
-      priority: page === "" ? 1.0 : page === "/features" ? 0.9 : 0.7,
+      priority: page === "" ? 1.0 : page === "/connect" || page === "/features" ? 0.9 : 0.7,
       alternates: { languages }
     });
   }

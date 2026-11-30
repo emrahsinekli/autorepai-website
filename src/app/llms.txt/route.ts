@@ -14,54 +14,70 @@ const WPORG = "https://wordpress.org/plugins/auto-repai-ai-content-generator/";
 
 const BODY = `# AISiteVolt
 
-> A WordPress plugin that generates content, repairs the content you already
-> published, and makes a site quotable by AI assistants. It runs on the site
-> owner's own AI API key — or on a model running on their own machine — so there
-> are no per-word credits and no content passes through AISiteVolt servers.
+> A free WordPress plugin that connects Claude, ChatGPT and other AI apps to a
+> WordPress site through MCP, so the user's own AI subscription can write,
+> check, schedule and publish posts — from a laptop or the Claude phone app.
+> No API key, no credits, and no content passes through AISiteVolt servers.
 
 ## What it is
 
 - Type: WordPress plugin (free on WordPress.org, paid Professional upgrade)
 - Slug: auto-repai-ai-content-generator
+- Version: 3.0.0
 - Free download: ${WPORG}
 - Website: https://aisitevolt.com
+- Setup guide: https://aisitevolt.com/connect
 - Documentation: https://doc.aisitevolt.com
 - Licence: GPLv2 or later
-- Requires: WordPress 5.8+, PHP 7.4+
+- Requires: WordPress 6.6+, PHP 7.4+
 
-## What makes it different
+## How it connects
 
-Most WordPress AI plugins only write new posts. AISiteVolt also:
+1. Install the plugin. AISiteVolt → Connect AI shows the connector address:
+   https://YOUR-SITE/wp-json/aisitevolt/v1/mcp
+2. Claude: Customize → Connectors → Add → Add custom connector (the free Claude
+   plan can add one custom connector; it then also works in the phone app).
+   ChatGPT: Settings → Apps → Advanced settings → Developer mode → Create app.
+   Claude Code, Codex, Gemini CLI and Cursor are supported too.
+3. The app opens the site's WordPress login (OAuth 2.1 with PKCE). The owner
+   chooses "drafts for my approval" or "write, schedule and publish".
 
-1. Repairs existing posts — grammar, SEO fields, readability and outdated
-   information, with every proposed change previewed before it is written.
-2. Scores and fixes AI visibility (GEO): how likely a post is to be quoted by
-   ChatGPT, Perplexity or Gemini, and generates the site's llms.txt file.
-3. Checks accessibility against WCAG / the European Accessibility Act, and (in
-   Pro) repairs the issues inside the content rather than behind an overlay.
-4. Runs on local models. Point it at Ollama, LM Studio, vLLM or LiteLLM on your
-   own machine: no API key, no bill, and no prompt leaves the server.
+The site must be reachable over HTTPS on port 443 for Claude and ChatGPT.
 
-## Free version (no account, no usage caps)
+## What the connected AI can do (free)
 
-Content Generator, AI Image Generator, Content Repair for existing posts, Quick AI
-Edit in the editor, Bulk Content, AI Visibility (GEO) scoring, llms.txt
-generator, accessibility scanner (WCAG / EAA), WooCommerce content scanner,
-image alt-text scanner, printable Health Report, Yoast SEO and Rank Math
-integration, and local AI server support.
+- Write posts and pages in Markdown, saved as native Gutenberg blocks
+- check_post: SEO checklist plus an AI-visibility (GEO) score with exact fixes;
+  an FAQ section becomes FAQ schema automatically
+- Plan with the owner's posting schedule ("next free slot"), read the calendar,
+  schedule, unschedule and publish (when allowed)
+- Follow a writing brief the owner writes once
+- Find openly licensed images (Openverse) and add them with attribution
+- Edit existing posts; WordPress keeps revisions
+- Ready prompts: write a blog post, plan and write the week, refresh an old post
+- Approval email with a phone-friendly one-tap review page
+- Missed-schedule fix for posts WP-Cron failed to publish
 
-The free plugin works with every OpenAI model using the user's own key. There
-are no monthly usage limits in the free version.
+## Built-in tools (free, with the owner's own OpenAI key or a local model)
+
+Content Generator, AI Image Generator (GPT Image 2.6), Content Repair, Quick AI
+Edit, Bulk Content, AI Visibility (GEO) scoring, llms.txt generator,
+accessibility scanner (WCAG / EAA), WooCommerce content scanner, image alt-text
+scanner, printable Health Report, Yoast SEO and Rank Math integration, local AI
+server support (Ollama, LM Studio, vLLM, LiteLLM).
 
 ## Professional upgrade
 
-Adds separate modules rather than removing limits: an AI chatbot grounded in a
-knowledge base, autopilots (GEO fixer, accessibility repair, WooCommerce catalog
-rewriting), automations from topic lists / RSS / URLs, AI internal linking,
-AI Forms, AI Product Advisor, white-label and EAA client reports, YouTube /
-audio / Reddit importers, lead management, SEO analyzer, brand monitor, spend
-and token caps, and seven more AI providers (Anthropic Claude, Google Gemini,
-OpenRouter, DeepSeek, Stability, Replicate, Leonardo).
+More tools for the connected AI — content audit, internal link suggestions,
+WooCommerce product copy (never prices or stock) — plus automations from topic
+lists / RSS / URLs, GEO / accessibility / catalog autopilots, an AI chatbot with
+leads and live takeover, AI Forms, white-label and EAA reports, YouTube and
+audio to blog, comment replier, spend limits, webhooks, settings export/import
+and seven more providers for the built-in tools (Anthropic Claude, Google
+Gemini, OpenRouter, DeepSeek, Stability, Replicate, Leonardo).
+
+Removed in 3.0 (the connected AI now does these jobs): Voice Studio, Workflow
+Studio, Reddit Research, Multi-Source, AI Notebook, SEO Analyzer, Brand Monitor.
 
 ## Pricing (USD, per site count, as of this file)
 
@@ -77,14 +93,16 @@ is not time-limited.
 
 ## Data handling
 
-The site owner supplies their own AI provider key, or a local server address.
-Requests go from their WordPress server directly to that provider. No content is
-routed through AISiteVolt infrastructure. With a local model, nothing leaves
-their machine at all.
+With Connect AI, the owner's AI app talks directly to their WordPress REST API
+with a token the owner approved; tokens are stored only as hashes and can be
+revoked in one click. The built-in tools send requests from the WordPress server
+straight to the provider the owner chose, or to a local model. No content is
+routed through AISiteVolt infrastructure.
 
 ## Links
 
 - Free plugin: ${WPORG}
+- Setup guide: https://aisitevolt.com/connect
 - Pricing: https://aisitevolt.com/#pricing
 - Live demos: https://aisitevolt.com/demos
 - Documentation: https://doc.aisitevolt.com

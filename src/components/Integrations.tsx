@@ -28,7 +28,6 @@ export const INTEGRATION_GROUPS: Group[] = [
     key: "sources",
     items: [
       { brand: "youtube", label: "YouTube" },
-      { brand: "reddit", label: "Reddit" },
       { brand: "rss", label: "RSS" },
       { brand: "googledocs", label: "Google Docs" },
       { brand: "pexels", label: "Pexels" },
