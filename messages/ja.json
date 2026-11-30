@@ -1,9 +1,9 @@
 {
   "meta": {
     "siteName": "AISiteVolt",
-    "tagline": "WordPress向けAIコンテンツジェネレーター",
-    "description": "ブログ記事とAI画像を生成し、古いコンテンツを修復し、ChatGPTとGoogleでの可視性を高めましょう — すべてWordPressダッシュボード内で、ご自身のAPIキーで。",
-    "keywords": "WordPress AIプラグイン, AIコンテンツ生成 WordPress, 人工知能 WordPress プラグイン, ChatGPT WordPress プラグイン, Claude WordPress, Gemini WordPress, AIブログ自動生成, YouTube ブログ 変換, AI画像生成 WordPress, DALL-E WordPress, AIチャットボット WordPress, SEO分析ツール WordPress, 無料 AI プラグイン, 記事自動作成 AI, ポッドキャスト ブログ 変換 AI, 内部リンク AI, OpenAI WordPress プラグイン, コンテンツ自動化 WordPress, AIライター ツール, ブログ記事 AI 作成, AI文章生成, 音声 文字起こし AI, コメント自動返信 AI, Stable Diffusion WordPress"
+    "tagline": "Claude や ChatGPT から WordPress の記事を書いて公開",
+    "description": "Claude や ChatGPT を WordPress に接続。いま契約中のプランのまま、AI が記事の執筆、チェック、予約、公開まで行います。ノート PC からもスマホからも。無料プラグイン、API キー不要。",
+    "keywords": "Claude WordPress, ChatGPT WordPress, WordPress MCP, WordPress 用 MCP サーバー, Claude コネクタ WordPress, Claude から WordPress に投稿, ChatGPT から WordPress に投稿, AI で WordPress 記事を予約投稿, Claude スマホ WordPress, AI ブログ記事作成 WordPress, AI コンテンツカレンダー WordPress, GEO WordPress プラグイン, llms.txt 生成"
   },
   "nav": {
     "home": "ホーム",
@@ -24,10 +24,11 @@
       "visitors": "訪問者とリード",
       "agency": "代理店・レポート"
     },
-    "demos": "デモ"
+    "demos": "デモ",
+    "connect": "AI を接続"
   },
   "hero": {
-    "badge": "WordPressプラグイン · v2.1",
+    "badge": "3.0 の新機能 · Claude のスマホアプリでも使えます",
     "title": "WordPressを次世代の",
     "titleAccent": "AIコンテンツスタジオへ",
     "subtitle": "ブログ記事とAI画像を生成し、古いコンテンツを修復し、ChatGPTとGoogleでの可視性を高めましょう — すべてWordPressダッシュボード内で、ご自身のAPIキーで。",
@@ -189,26 +190,23 @@
   },
   "pricing": {
     "title": "シンプルな料金体系",
-    "subtitle": "ご自身のAPIキーで無料からスタート。必要になったときだけアップグレード。",
+    "subtitle": "Connect AI は無料で、これからも無料です。Pro は、より多くの作業を任せたいサイト向けにツールとオートパイロットを追加します。",
     "free": {
       "name": "無料",
       "price": "$0",
       "period": "ずっと",
-      "desc": "利用上限なしの 11 の AI ツール — ご自身の OpenAI キーで。",
+      "desc": "Claude や ChatGPT を接続でき、AI ツールも内蔵。利用上限はありません。",
       "cta": "今すぐインストール",
       "features": [
-        "コンテンツ生成 — OpenAI 全モデル対応",
-        "AI 画像生成（GPT Image）",
-        "既存記事の Content Repair ＋ 鮮度スキャナー",
-        "エディター内のクイック AI 編集",
-        "一括コンテンツ — トピック数無制限",
-        "AI 可視性（GEO）スコア ＋ llms.txt 生成",
-        "アクセシビリティ スキャナー（WCAG / EAA）",
-        "ヘルスレポート — 印刷可能な GEO・アクセシビリティ PDF",
-        "WooCommerce コンテンツ・代替テキスト スキャナー",
-        "Yoast SEO・Rank Math 連携",
-        "ローカル AI サーバー対応 — 自分のマシンの Ollama や LM Studio を利用、API 費用ゼロ",
-        "利用上限なし — ご自身の OpenAI キーを使用"
+        "Connect AI — Claude、ChatGPT、Claude Code、Codex、Gemini CLI、Cursor",
+        "PC やスマホから執筆、チェック、予約、公開",
+        "ネイティブのブロック記事、Yoast SEO・Rank Math 用の SEO 項目",
+        "品質チェック：SEO チェックリスト ＋ AI 可視性（GEO）スコア",
+        "投稿スケジュール、コンテンツカレンダー、ワンタップ承認",
+        "出典表記付きのオープンライセンス画像",
+        "内蔵ツール：コンテンツ生成、画像、Content Repair、クイック AI 編集",
+        "GEO アナライザー、llms.txt、アクセシビリティ スキャナー、ヘルスレポート",
+        "利用上限なし — お使いの AI プランまたはご自身のキー"
       ]
     },
     "pro": {
@@ -219,25 +217,25 @@
       "priceMonthPeriod": "",
       "originalPrice": "$107.88",
       "discount": "年払いで 22% お得",
-      "desc": "すべての高度モジュール、8 プロバイダー、代理店向けレポート。",
+      "desc": "AI のためのツールを追加、サイトにはオートパイロット、代理店向けレポートも。",
       "cta": "Proを入手",
       "badge": "最も人気",
       "features": [
         "無料版のすべてに加えて：",
-        "ナレッジベースに基づく AI チャットボット — リード獲得、チケット、有人対応",
-        "オートパイロット：GEO 修復、アクセシビリティ修復、WooCommerce カタログ",
-        "オートメーション — トピック / RSS / URL からの定期投稿と自動内部リンク",
-        "訪問者向け AI フォームと AI 商品アドバイザー",
-        "ホワイトラベル＆EAA レポート ＋ 毎日の GEO トレンド",
-        "WooCommerce AI ライター（商品文の一括生成、代替テキスト）",
-        "YouTube / 音声 / Reddit / マルチソース取り込み、AI ノートブック、Workflow Studio",
-        "リード管理、SEO 分析、ブランドモニター、引用チェック",
-        "7 つの追加プロバイダー：Claude、Gemini、OpenRouter、DeepSeek、Stability、Replicate、Leonardo",
-        "支出・トークン上限、Webhook、設定のエクスポート／インポート",
+        "コンテンツ監査 — 手直しが最も必要な記事を AI が見つけます",
+        "AI 向けの内部リンク提案",
+        "AI による WooCommerce 商品説明文の作成（価格や在庫には触れません）",
+        "オートメーション — リスト、RSS、URL から予約コンテンツを作成",
+        "オートパイロット：GEO 修正、アクセシビリティ修復、カタログの書き直し",
+        "リード獲得・チケット・有人対応への切り替えに対応した AI チャットボット、AI フォーム",
+        "ホワイトラベル・EAA レポート、GEO トレンド、引用チェック",
+        "YouTube や音声からブログ記事を作成、コメント返信",
+        "内蔵ツール向けの AI プロバイダーを 7 つ追加",
+        "支出上限、Webhook、設定のエクスポート／インポート",
         "優先メールサポート"
       ]
     },
-    "note": "無料版は機能制限のない完全版で、Pro は別モジュールを追加するだけです。いずれもご自身の AI キーを使い、プロバイダーへ直接支払います。 上で 1〜10 サイトの利用数を選べます（月額・年額・買い切り）。7日間返金保証。",
+    "note": "Connect AI はご自身の Claude または ChatGPT のプランで動くため、記事ごとの課金は一切ありません。Pro は追加モジュールを備えた別プラグインです。1〜10 サイトから選べ、月額・年額・買い切りに対応。7 日間の返金保証付き。",
     "tiers": {
       "title": "複数サイトで使いますか？",
       "subtitle": "同じ Professional プラン、アクティベーション数のみ増加。表示は USD。",
@@ -260,10 +258,10 @@
     }
   },
   "cta": {
-    "title": "AIを活用する準備はできましたか？",
-    "subtitle": "AISiteVoltはどのWordPressサイトにも60秒でインストール可能。ご自身のAPIキーで永久無料。",
-    "button": "WordPress.orgからダウンロード",
-    "secondary": "ドキュメントを読む"
+    "title": "公開は AI に任せましょう",
+    "subtitle": "AISiteVolt をインストールし、Claude か ChatGPT にアドレスを 1 つ貼り付けて、最初の記事を頼んでみましょう。",
+    "button": "WordPress.org から無料でインストール",
+    "secondary": "接続方法"
   },
   "footer": {
     "tagline": "WordPress向けの完全なAIコンテンツスイート。",
@@ -563,32 +561,36 @@
     "subtitle": "短い回答です。無料版にない機能はその旨を明記しています。",
     "items": [
       {
-        "q": "AISiteVolt は本当に無料ですか？",
-        "a": "はい。WordPress.org のプラグインは無料で、利用回数の上限も期限もありません。ご自身の AI キーを使うため、当社が単語単位で課金することはありません。有料の Professional 版は別モジュール（自動化、チャットボット、代理店向けレポート）を追加するもので、無料機能の制限を解除するものではありません。"
-      },
-      {
         "q": "API キーは必要ですか？",
-        "a": "ご自身の OpenAI キー、またはご自身のマシンで動くモデルが必要です。AISiteVolt は localhost の Ollama、LM Studio、vLLM、LiteLLM と通信できます。その場合キーも費用も不要です。"
+        "a": "Connect AI には不要です。執筆はお使いの Claude や ChatGPT のプランが行い、AISiteVolt はサイトへの安全なアクセスを提供するだけです。WordPress 内のオプションの内蔵ツールは、ご自身の OpenAI キー、ローカルモデル、または WordPress の AI 設定を使います。"
       },
       {
-        "q": "AI の費用はどれくらいですか？",
-        "a": "料金はプロバイダーへ直接支払います。OpenAI なら記事 1 本あたり通常数セントです。ローカルモデルなら費用はかかりません。"
+        "q": "Claude のスマホアプリでも使えますか？",
+        "a": "はい。claude.ai か Claude デスクトップアプリでコネクタを一度追加すれば、スマホでも使えます。Claude はどのプランでもカスタムコネクタを追加でき、無料プランでは 1 つまでです。サイトが HTTPS でオンラインになっている必要があります。"
+      },
+      {
+        "q": "どの ChatGPT プランで使えますか？",
+        "a": "Web 版でカスタムアプリ用の Developer mode が使えるプランです。執筆時点では Plus、Pro、Business、Enterprise、Education が対象です。chatgpt.com でコネクタを追加し、OAuth でサインインします。"
+      },
+      {
+        "q": "AI が勝手に公開することはありますか？",
+        "a": "許可した場合のみです。アプリを承認するときに「下書きを作成して承認を待つ」（既定）か「執筆・予約・公開まで行う」を選びます。どのアプリもワンクリックで接続を解除できます。"
+      },
+      {
+        "q": "AI が事実をでっち上げることはありますか？",
+        "a": "接続されたすべての AI に、統計・引用・出典を決して捏造しないよう指示しています。また、許可しない限り、承認なしに公開されることはありません。承認する前に目を通してください。スマホ用の確認ページならすぐに読めます。"
       },
       {
         "q": "コンテンツは御社のサーバーを経由しますか？",
-        "a": "いいえ。リクエストはお使いの WordPress サーバーから選択したプロバイダーへ直接送られます。プロンプトも本文も当社は見ません。ローカルモデルならデータは一切マシンの外へ出ません。"
+        "a": "いいえ。AI アプリは WordPress サイトと直接やり取りします。AISiteVolt のアカウントも、クラウドも、プロキシもありません。"
       },
       {
-        "q": "GEO と llms.txt とは何ですか？",
-        "a": "GEO は青いリンクだけでなく AI の回答に向けた最適化です。AISiteVolt は各記事が ChatGPT・Perplexity・Gemini に引用される可能性を採点し、不足点を示します。llms.txt はサイトを AI クローラーに紹介するファイルで、プラグインがワンクリックで生成します。"
+        "q": "安全ですか？",
+        "a": "各アプリはお客様が承認し、お客様の WordPress ユーザーとして動作し、それぞれ個別の権限レベルを持ちます。サインインは PKCE 付きの OAuth 2.1。トークンは 1 時間ごとに失効し、ハッシュとしてのみ保存されます。レート制限が暴走するエージェントを止め、WordPress がすべての編集のリビジョンを残します。"
       },
       {
-        "q": "WooCommerce、Yoast、Rank Math で動きますか？",
-        "a": "はい。生成されたメタディスクリプションとフォーカスキーワードは Yoast SEO と Rank Math のフィールドに書き込まれ、無料版は WooCommerce 商品の薄い説明文や欠けた SEO 情報を検出します。"
-      },
-      {
-        "q": "アクセシビリティ法（EAA / WCAG）に役立ちますか？",
-        "a": "無料版は投稿とページを検査し、代替テキストの欠如、曖昧なリンク文言、見出し順序の乱れ、ヘッダーのない表を見つけます。Professional はこれらを AI で修正します — オーバーレイの裏ではなく、コンテンツそのものを直します。"
+        "q": "Pro では何が追加されますか？",
+        "a": "接続した AI 向けのツール（コンテンツ監査、内部リンク提案、WooCommerce 商品説明文）と、より多くの作業を任せたいサイト向けの自動化（予約コンテンツ、GEO とアクセシビリティのオートパイロット、ホワイトラベルレポート、訪問者向けチャットボット）が追加されます。"
       }
     ]
   },
@@ -615,5 +617,187 @@
     "limitsBody": "ローカルモデルが担うのはテキストです。記事、リライト、商品説明、FAQ、GEO 修正。画像生成・文字起こし・音声合成は引き続きクラウドが必要で、小さなローカルモデルは長文で最上位モデルより明らかに弱く書きます。用途ごとにプロバイダーを切り替えられます。",
     "agencyTitle": "制作会社の進め方に合う",
     "agencyBody": "ローカルでサイトを組み、コンテンツ一式をオフラインかつ無料で生成し、重要なページだけクラウドモデルに切り替える。作業中、顧客の資料はノート PC から一歩も出ません。"
+  },
+  "v3": {
+    "hero": {
+      "title": "WordPress の記事作成と公開を、",
+      "titleAccent": "Claude や ChatGPT から",
+      "subtitle": "いま料金を払っている AI をそのまま接続。ノート PC からでもスマホからでも頼むだけで、記事を書き、Google と AI 検索向けにチェックし、カレンダーに入れて、ワンタップの承認を待ちます。API キーもクレジットも不要です。",
+      "ctaPrimary": "WordPress.org から無料でインストール",
+      "ctaSecondary": "接続方法を見る",
+      "trust": [
+        "無料プラグイン、ずっと無料",
+        "API キーもクレジットも不要",
+        "Claude の無料プランでも使えます"
+      ]
+    },
+    "chat": {
+      "label": "お使いの AI アプリ",
+      "example": "テストサイトでの実行例",
+      "user": "室内でバジルを枯らさずに育てる方法について記事を書いて、次の空き枠に入れて。",
+      "steps": [
+        "サイト情報と執筆ガイドを読み込み",
+        "同じテーマの既存記事がないか確認",
+        "ネイティブブロックで 714 語を執筆",
+        "出典付きのオープンライセンス写真を追加",
+        "品質チェック：SEO 93 · AI 可視性 100",
+        "木曜 09:00 に予約"
+      ],
+      "reply": "完了しました。承認待ちです。確認用のリンクはこちらです。",
+      "phone": "スマホで承認"
+    },
+    "how": {
+      "eyebrow": "約 1 分でセットアップ",
+      "title": "3 ステップ。コピーするキーはありません。",
+      "install": {
+        "title": "無料プラグインをインストール",
+        "desc": "WordPress.org から。HTTPS 対応の WordPress サイトならどこでも使えます。"
+      },
+      "connect": {
+        "title": "AI アプリにアドレスを 1 つ貼り付け",
+        "desc": "Claude：Customize → Connectors → Add custom connector。ChatGPT：Settings → Apps → Developer mode。WordPress にログインして、AI に許可する操作を選びます。"
+      },
+      "ask": {
+        "title": "あとは頼むだけ",
+        "desc": "「来週の記事を 3 本計画して」「X についての一番古い記事を更新して」「承認待ちのものは？」"
+      }
+    },
+    "tools": {
+      "title": "AI があなたのサイトでできること",
+      "subtitle": "公開作業のために絞り込んだ、少数のツール群。何百もの管理スイッチではありません。",
+      "blocks": {
+        "title": "ネイティブのブロック記事を作成",
+        "desc": "AI が書いた Markdown は本物の Gutenberg ブロック（見出し、リスト、表、画像、埋め込み）になるので、あとから何でも編集できます。"
+      },
+      "check": {
+        "title": "公開前にチェック",
+        "desc": "SEO チェックリストと、ChatGPT・Perplexity・Gemini 向けの AI 可視性（GEO）スコア。どの項目にも具体的な修正方法が付きます。FAQ セクションは FAQ スキーマになります。"
+      },
+      "calendar": {
+        "title": "コンテンツカレンダーを埋める",
+        "desc": "投稿する曜日を一度決めるだけ。「次の空き枠」が順番に埋めていきます。AI はカレンダーの確認、予約、予約変更ができます。"
+      },
+      "brief": {
+        "title": "執筆ガイドに従う",
+        "desc": "読者、トーン、ルールを一度書いておけば、接続したすべての AI が書く前に読み込みます。"
+      },
+      "images": {
+        "title": "画像を合法的に追加",
+        "desc": "WordPress.org が運営する Openverse のオープンライセンス写真を、出典付きでメディアライブラリに保存します。"
+      },
+      "approve": {
+        "title": "あなたの承認を待つ",
+        "desc": "記事ごとにメールが 1 通、スマホ向けの確認ページ付き。木曜 9:00 で承認するか、今すぐ公開できます。"
+      },
+      "refresh": {
+        "title": "既存の記事を改善",
+        "desc": "古い記事の更新、メタディスクリプションの修正、内部リンクの追加。WordPress がすべての変更のリビジョンを残します。"
+      },
+      "prompts": {
+        "title": "すぐ使えるプロンプト付き",
+        "desc": "ブログ記事を書く、1 週間分を計画して書く、古い記事を更新する — Claude でワンクリック。"
+      }
+    },
+    "works": {
+      "title": "いま使っている AI でそのまま動く",
+      "subtitle": "Model Context Protocol（MCP）に対応したアプリならどれでも。サインインは OAuth なので、チャットにキーを貼り付ける必要はありません。",
+      "note": "Claude と ChatGPT はインターネット経由で接続するため、サイトに HTTPS が必要です。ご自身のパソコン上のアプリなら、ローカルサイトでも動きます。",
+      "apps": {
+        "claude": "Web、デスクトップ、iPhone、Android",
+        "chatgpt": "Developer mode のアプリ",
+        "claudeCode": "ターミナルと IDE",
+        "codex": "CLI と IDE",
+        "gemini": "Gemini CLI",
+        "cursor": "エディターのエージェント"
+      }
+    },
+    "why": {
+      "title": "なぜ、ほかの MCP プラグインではないのか？",
+      "items": [
+        {
+          "title": "コンテンツのために設計",
+          "desc": "ほかの MCP プラグインは何百もの管理ツールを AI に渡します。AISiteVolt が渡すのは、うまく公開するのに必要な 13 個だけ。だからミスが減り、プランの消費も抑えられます。"
+        },
+        {
+          "title": "最初から安全",
+          "desc": "どのアプリもあなたが承認し、あなたの WordPress ユーザーとして動作し、最初は下書きのみの権限で始まります。トークンは 1 時間ごとに失効し、ハッシュとしてのみ保存されます。"
+        },
+        {
+          "title": "スマホから使える",
+          "desc": "本物の OAuth サインインなので、claude.ai で追加したコネクタが Claude のスマホアプリでもそのまま使えます。記事はワンタップで承認。"
+        },
+        {
+          "title": "アカウントもクラウドも不要",
+          "desc": "AISiteVolt のアカウントも、プロキシも、記事ごとの料金もありません。AI はサイトと直接やり取りします。"
+        }
+      ]
+    },
+    "showcase": {
+      "title": "実際の画面",
+      "connect": {
+        "title": "アドレス 1 つ、キーは不要",
+        "desc": "AISiteVolt → Connect AI からコピーして、Claude や ChatGPT に貼り付けます。"
+      },
+      "consent": {
+        "title": "できることはあなたが決める",
+        "desc": "承認待ちの下書きまでか、執筆・予約・公開までか。"
+      },
+      "review": {
+        "title": "ワンタップで承認",
+        "desc": "予約した記事がスマホであなたを待っています。"
+      },
+      "editor": {
+        "title": "きれいなブロック記事",
+        "desc": "Claude が 1 回の依頼で執筆、チェック、予約までした記事です。"
+      }
+    },
+    "builtin": {
+      "title": "WordPress の中でも",
+      "subtitle": "管理画面で作業したい方へ。これらの無料ツールは、ご自身の OpenAI キー、ローカルモデル、または WordPress の AI 設定を使います。"
+    },
+    "connectPage": {
+      "metaTitle": "Claude や ChatGPT を WordPress に接続",
+      "metaDescription": "手順を解説：AISiteVolt で WordPress サイトを Claude（Web、デスクトップ、スマホ）、ChatGPT、Claude Code、Codex、Gemini CLI、Cursor に追加。API キーは不要です。",
+      "title": "AI を WordPress に接続",
+      "subtitle": "AISiteVolt をインストールしたら、お使いの AI アプリにサイトを追加します。必要なのはコネクタのアドレスだけです。",
+      "addressTitle": "コネクタのアドレス",
+      "addressDesc": "ご自身のドメインで、このような形になります。AISiteVolt → Connect AI に、コピーボタン付きで表示されます。",
+      "steps": "手順",
+      "claude": {
+        "title": "Claude — Web、デスクトップ、スマホ",
+        "steps": [
+          "claude.ai または Claude デスクトップアプリで Customize → Connectors を開きます。",
+          "Add を選び、続けて Add custom connector を選びます。",
+          "サイト名を付け、コネクタのアドレスを貼り付けて Continue を押します。",
+          "Claude が検出したサインイン設定はそのままにして、Add、続けて Connect を押します。",
+          "求められたら WordPress にログインし、Claude に許可する操作を選んで Allow を押します。"
+        ],
+        "note": "一度追加すれば、Claude のスマホアプリでも使えます。Claude の無料プランではカスタムコネクタを 1 つ追加できます。Team プランと Enterprise プランでは、オーナーが Organization settings → Connectors から追加します。"
+      },
+      "chatgpt": {
+        "title": "ChatGPT",
+        "steps": [
+          "chatgpt.com で Settings → Apps → Advanced settings を開き、Developer mode をオンにします。",
+          "Create app を選び、サイト名を付けて、コネクタのアドレスを貼り付けます。",
+          "認証方式に OAuth を選んで保存します。",
+          "WordPress にログインし、ChatGPT に許可する操作を選んで Allow を押します。"
+        ],
+        "note": "執筆時点では、Developer mode は Web 版の Plus、Pro、Business、Enterprise、Education プランで利用できます。ワークスペースでは、先に管理者が有効にする必要がある場合があります。"
+      },
+      "terminal": {
+        "title": "Claude Code, Codex, Gemini CLI, Cursor",
+        "desc": "例のアドレスの代わりに、ご自身のコネクタのアドレスを使ってください。各アプリは初回に WordPress の承認ページを開きます。"
+      },
+      "trouble": {
+        "title": "接続できない場合",
+        "items": [
+          "コネクタのアドレスをブラウザで開いてください。MCP エンドポイントであることを示す短いメッセージが表示されるはずです。404 が出る場合は、プラグインが有効になっていないか、REST API がブロックされています。",
+          "Claude と ChatGPT を使うには、サイトが標準ポートの HTTPS でオンラインになっている必要があります。ローカルのテストサイトは、ご自身のパソコン上のアプリでしか使えません。",
+          "Settings → Permalinks で、Plain 以外の構造を選んでください。",
+          "セキュリティプラグインやファイアウォールで、/wp-json/aisitevolt/ と /.well-known/ のパスを許可してください。Claude は 160.79.104.0/21 から接続します。",
+          "OAuth サインインに対応していないアプリでは、接続キーを使えます：AISiteVolt → Connect AI → Use a connection key。"
+        ]
+      }
+    }
   }
 }

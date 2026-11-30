@@ -1,9 +1,9 @@
 {
   "meta": {
     "siteName": "AISiteVolt",
-    "tagline": "面向 WordPress 的 AI 内容生成器",
-    "description": "生成博客文章和 AI 图片，修复旧内容，并提升您在 ChatGPT 和 Google 中的可见性——全部在 WordPress 后台完成，使用您自己的 API 密钥。",
-    "keywords": "WordPress AI 插件, AI 内容生成器 WordPress, 人工智能 WordPress 插件, ChatGPT WordPress 插件, Claude WordPress, Gemini WordPress, AI 博客写作工具, YouTube 转博客文章, AI 图像生成 WordPress, DALL-E WordPress, AI 聊天机器人 WordPress, SEO 分析工具 WordPress, 免费 AI 插件, 自动写文章 AI, 播客转博客 AI, 内链优化 AI, OpenAI WordPress 插件, 内容自动化 WordPress, AI 写作助手, AI 文章生成, AI 文案工具, 音频转文字 AI, AI 自动回复评论, Stable Diffusion WordPress"
+    "tagline": "在 Claude 或 ChatGPT 里撰写并发布 WordPress 文章",
+    "description": "将 Claude 或 ChatGPT 连接到 WordPress。用你已经付费的套餐，让 AI 撰写、检查、排期并发布文章，在电脑或手机上都能操作。免费插件，无需 API 密钥。",
+    "keywords": "Claude WordPress, ChatGPT WordPress, WordPress MCP, WordPress MCP 服务器, Claude 连接器 WordPress, 从 Claude 发布到 WordPress, 从 ChatGPT 发布 WordPress 文章, 用 AI 排期 WordPress 文章, Claude 手机 WordPress, WordPress AI 博客写作, WordPress AI 内容日历, GEO WordPress 插件, llms.txt 生成器"
   },
   "nav": {
     "home": "首页",
@@ -24,10 +24,11 @@
       "visitors": "访客与线索",
       "agency": "代理与报告"
     },
-    "demos": "演示"
+    "demos": "演示",
+    "connect": "连接你的 AI"
   },
   "hero": {
-    "badge": "WordPress 插件 · v2.1",
+    "badge": "3.0 新功能 · 支持 Claude 手机 App",
     "title": "将 WordPress 打造成",
     "titleAccent": "AI 内容工作室",
     "subtitle": "生成博客文章和 AI 图片，修复旧内容，并提升您在 ChatGPT 和 Google 中的可见性——全部在 WordPress 后台完成，使用您自己的 API 密钥。",
@@ -189,26 +190,23 @@
   },
   "pricing": {
     "title": "简明定价",
-    "subtitle": "使用您自己的 API 密钥免费开始。仅在需要时升级。",
+    "subtitle": "Connect AI 免费，并将一直免费。Pro 为希望把更多工作交出去的网站增加工具和自动驾驶。",
     "free": {
       "name": "免费版",
       "price": "$0",
       "period": "永久",
-      "desc": "11 个 AI 工具，没有使用上限 — 使用你自己的 OpenAI 密钥。",
+      "desc": "连接 Claude 或 ChatGPT，另含内置 AI 工具。没有使用上限。",
       "cta": "立即安装",
       "features": [
-        "内容生成器 — 支持全部 OpenAI 模型",
-        "AI 图像生成（GPT Image）",
-        "对已有文章的 Content Repair ＋ 时效扫描",
-        "编辑器内的快速 AI 编辑",
-        "批量内容 — 主题数量不限",
-        "AI 可见度（GEO）评分 ＋ llms.txt 生成",
-        "无障碍扫描（WCAG / EAA）",
-        "健康报告 — 可打印的 GEO 与无障碍 PDF",
-        "WooCommerce 内容与图片替代文本扫描",
-        "Yoast SEO 与 Rank Math 集成",
-        "本地 AI 服务器支持 — 在自己机器上使用 Ollama 或 LM Studio，零 API 费用",
-        "没有任何使用上限 — 使用你自己的 OpenAI 密钥"
+        "Connect AI — Claude、ChatGPT、Claude Code、Codex、Gemini CLI、Cursor",
+        "在电脑或手机上撰写、检查、排期和发布",
+        "原生区块文章，以及适配 Yoast SEO 和 Rank Math 的 SEO 字段",
+        "质量检查：SEO 检查清单 ＋ AI 可见度（GEO）评分",
+        "发布排期、内容日历和一键审批",
+        "附署名的开放许可图片",
+        "内置工具：内容生成器、图片、Content Repair、快速 AI 编辑",
+        "GEO 分析器、llms.txt、无障碍扫描、健康报告",
+        "没有使用上限 — 用你的 AI 套餐或你自己的密钥"
       ]
     },
     "pro": {
@@ -219,25 +217,25 @@
       "priceMonthPeriod": "",
       "originalPrice": "$107.88",
       "discount": "年付立省 22%",
-      "desc": "全部高级模块、8 家 AI 提供商、代理商报告。",
+      "desc": "为你的 AI 提供更多工具，为你的网站提供自动驾驶，还有代理商报告。",
       "cta": "获取 Pro",
       "badge": "最受欢迎",
       "features": [
         "包含免费版全部功能，另加：",
-        "基于你知识库的 AI 聊天机器人 — 线索、工单、真人接管",
-        "自动驾驶：GEO 修复、无障碍修复、WooCommerce 目录重写",
-        "自动化 — 从主题、RSS 或网址定时发布 ＋ 自动内链",
-        "面向访客的 AI 表单与 AI 商品顾问",
-        "白标与 EAA 报告 ＋ 每日 GEO 趋势",
-        "WooCommerce AI 写作（批量商品文案、图片替代文本）",
-        "YouTube / 音频 / Reddit / 多源导入、AI 笔记本、工作流工作室",
-        "线索管理、SEO 分析、品牌监测、引用检查",
-        "另加 7 家提供商：Claude、Gemini、OpenRouter、DeepSeek、Stability、Replicate、Leonardo",
-        "支出与令牌上限、Webhook、设置导出/导入",
+        "内容审计 — 你的 AI 找出最需要改进的文章",
+        "为你的 AI 提供内链建议",
+        "通过你的 AI 撰写 WooCommerce 商品文案（绝不改动价格或库存）",
+        "自动化 — 根据列表、RSS 或网址定时生成内容",
+        "自动驾驶：GEO 修复、无障碍修复、商品目录重写",
+        "AI 聊天机器人，支持线索、工单和真人实时接管；AI 表单",
+        "白标与 EAA 报告、GEO 趋势、引用检查",
+        "YouTube 和音频转博客、评论回复",
+        "为内置工具新增 7 家 AI 服务商",
+        "支出上限、Webhook、设置导出/导入",
         "优先邮件支持"
       ]
     },
-    "note": "免费版功能完整且无使用上限，Pro 只是增加独立模块。两者都使用你自己的 AI 密钥，直接向提供商付费。 在上方选择 1 至 10 个站点授权，可选按月、按年或终身。7 天退款保证。",
+    "note": "Connect AI 使用你自己的 Claude 或 ChatGPT 套餐运行 — 我们从不按文章收费。Pro 是带有额外模块的独立插件：可选 1 到 10 个网站，按月、按年或终身授权。7 天退款保证。",
     "tiers": {
       "title": "需要多个站点？",
       "subtitle": "同样的 Professional 方案，只是激活数更多。价格为美元。",
@@ -260,10 +258,10 @@
     }
   },
   "cta": {
-    "title": "准备好让 AI 开始工作了吗？",
-    "subtitle": "60 秒内即可在任意 WordPress 网站安装 AISiteVolt。使用您自己的 API 密钥，永久免费。",
-    "button": "从 WordPress.org 下载",
-    "secondary": "阅读文档"
+    "title": "让 AI 替你发布",
+    "subtitle": "安装 AISiteVolt，把一个地址粘贴到 Claude 或 ChatGPT，然后让它写第一篇文章。",
+    "button": "从 WordPress.org 免费安装",
+    "secondary": "如何连接"
   },
   "footer": {
     "tagline": "面向 WordPress 的完整 AI 内容套件。",
@@ -563,32 +561,36 @@
     "subtitle": "简短回答。免费版没有的功能，我们会直说。",
     "items": [
       {
-        "q": "AISiteVolt 真的免费吗？",
-        "a": "是的。WordPress.org 上的插件免费、无使用上限、也没有时间限制。你使用自己的 AI 密钥，因此我们从不按字收费。付费的 Professional 版增加的是独立模块——自动化、聊天机器人、代理商报告——而不是解锁免费功能的限制。"
-      },
-      {
         "q": "需要 API 密钥吗？",
-        "a": "需要你自己的 OpenAI 密钥，或者一个运行在你机器上的模型。AISiteVolt 可以连接 localhost 上的 Ollama、LM Studio、vLLM 或 LiteLLM，这种情况下既不需要密钥也没有费用。"
+        "a": "Connect AI 不需要。写作由你的 Claude 或 ChatGPT 套餐完成，AISiteVolt 只为它提供访问你网站的安全通道。WordPress 内可选的内置工具使用你自己的 OpenAI 密钥、本地模型或 WordPress 的 AI 设置。"
       },
       {
-        "q": "AI 的成本是多少？",
-        "a": "费用直接付给你的服务商。使用 OpenAI 时，一篇完整博文通常只需几美分。使用本地模型则不产生费用。"
+        "q": "能在 Claude 手机 App 里用吗？",
+        "a": "可以。在 claude.ai 或 Claude 桌面 App 中添加一次连接器，手机上也能用。所有 Claude 套餐都能添加自定义连接器，免费套餐可添加一个。你的网站需要通过 HTTPS 在线访问。"
+      },
+      {
+        "q": "哪些 ChatGPT 套餐可以用？",
+        "a": "支持在网页版为自定义应用开启 Developer mode 的套餐 — 截至撰写时为 Plus、Pro、Business、Enterprise 和 Education。你在 chatgpt.com 上添加连接器，并通过 OAuth 登录。"
+      },
+      {
+        "q": "AI 能在没有我参与的情况下发布吗？",
+        "a": "只有你允许时才行。批准应用时，你可以选择“撰写草稿，等我审批”（默认）或“撰写、排期并发布”。任何应用都可以一键断开。"
+      },
+      {
+        "q": "AI 会编造内容吗？",
+        "a": "每个已连接的 AI 都被要求绝不编造统计数据、引语或来源；除非你允许，任何内容都不会未经你批准就上线。批准前请先阅读 — 手机审阅页面让这一步很快。"
       },
       {
         "q": "我的内容会经过你们的服务器吗？",
-        "a": "不会。请求从你的 WordPress 服务器直接发往你选择的服务商。我们看不到你的提示词和内容；使用本地模型时，数据完全不离开你的机器。"
+        "a": "不会。你的 AI 应用直接与你的 WordPress 网站通信。没有 AISiteVolt 账户、云服务或代理。"
       },
       {
-        "q": "什么是 GEO 和 llms.txt？",
-        "a": "GEO 是面向 AI 回答的优化，而不只是蓝色链接：AISiteVolt 会为每篇文章打分，评估 ChatGPT、Perplexity 或 Gemini 引用它的可能性，并指出缺什么。llms.txt 是向 AI 爬虫介绍你网站的文件，插件一键生成。"
+        "q": "安全吗？",
+        "a": "每个应用都由你批准，以你的 WordPress 用户身份操作，并有各自的权限级别。登录采用带 PKCE 的 OAuth 2.1，令牌每小时过期且只以哈希形式存储，速率限制可阻止失控的智能体，WordPress 还会为每次编辑保留修订版本。"
       },
       {
-        "q": "支持 WooCommerce、Yoast 和 Rank Math 吗？",
-        "a": "支持。生成的元描述和焦点关键词会写入 Yoast SEO 和 Rank Math 的字段，免费版还会扫描 WooCommerce 产品，找出描述过薄和缺失的 SEO 信息。"
-      },
-      {
-        "q": "对无障碍法规（EAA / WCAG）有帮助吗？",
-        "a": "免费版会扫描文章和页面，找出缺失的替代文本、含糊的链接文字、错乱的标题层级和没有表头的表格。Professional 用 AI 修复这些问题——直接改内容，而不是靠一个覆盖层小工具。"
+        "q": "Pro 增加了什么？",
+        "a": "为你连接的 AI 提供更多工具 — 内容审计、内链建议、WooCommerce 商品文案 — 并为希望把更多工作交出去的网站提供自动化：定时内容、GEO 和无障碍自动驾驶、白标报告以及访客聊天机器人。"
       }
     ]
   },
@@ -615,5 +617,187 @@
     "limitsBody": "本地模型负责文本：文章、改写、产品文案、FAQ、GEO 修复。图像生成、转写和语音仍然需要云端服务商；而且小型本地模型写长文明显弱于前沿模型。你可以按任务切换提供商。",
     "agencyTitle": "贴合代理商的工作方式",
     "agencyBody": "先在本地搭站，离线且零成本地生成全部内容，再为最关键的页面切到云端模型。整个过程中客户资料从未离开你的笔记本。"
+  },
+  "v3": {
+    "hero": {
+      "title": "撰写并发布 WordPress 文章，",
+      "titleAccent": "就在 Claude 或 ChatGPT 里",
+      "subtitle": "连接你已经付费的 AI。在电脑或手机上提出需求 — 它会写好文章，针对 Google 和 AI 搜索做检查，排进你的日历，然后等你一键批准。无需 API 密钥，也不用点数。",
+      "ctaPrimary": "从 WordPress.org 免费安装",
+      "ctaSecondary": "查看连接方法",
+      "trust": [
+        "免费插件，永久免费",
+        "无需 API 密钥或点数",
+        "Claude 免费套餐也能用"
+      ]
+    },
+    "chat": {
+      "label": "你的 AI 应用",
+      "example": "测试网站上的运行示例",
+      "user": "写一篇关于如何在室内养活罗勒的文章，放进下一个空闲时段。",
+      "steps": [
+        "读取了网站信息和写作简报",
+        "检查了是否已有同主题文章",
+        "以原生区块撰写了 714 个词",
+        "添加了一张开放许可照片并注明来源",
+        "质量检查：SEO 93 · AI 可见度 100",
+        "已排期到周四 09:00"
+      ],
+      "reply": "完成了。文章正在等你批准 — 这是审阅链接。",
+      "phone": "在手机上批准"
+    },
+    "how": {
+      "eyebrow": "大约一分钟完成设置",
+      "title": "三步搞定。无需复制密钥。",
+      "install": {
+        "title": "安装免费插件",
+        "desc": "从 WordPress.org 安装，任何启用 HTTPS 的 WordPress 网站都可以。"
+      },
+      "connect": {
+        "title": "把一个地址粘贴到你的 AI 应用",
+        "desc": "Claude：Customize → Connectors → Add custom connector。ChatGPT：Settings → Apps → Developer mode。登录 WordPress，选择它可以做什么。"
+      },
+      "ask": {
+        "title": "直接提要求",
+        "desc": "“为下周规划三篇文章。”“更新我关于 X 的最旧的一篇文章。”“有什么在等我批准？”"
+      }
+    },
+    "tools": {
+      "title": "你的 AI 能在网站上做什么",
+      "subtitle": "一套小而专注、为发布而生的工具，而不是成百上千个后台开关。",
+      "blocks": {
+        "title": "撰写原生区块文章",
+        "desc": "AI 写的 Markdown 会变成真正的 Gutenberg 区块 — 标题、列表、表格、图片、嵌入内容 — 之后一切都能编辑。"
+      },
+      "check": {
+        "title": "发布前先检查",
+        "desc": "一份 SEO 检查清单，加上针对 ChatGPT、Perplexity 和 Gemini 的 AI 可见度（GEO）评分，每一项都附有具体修复方法。FAQ 部分会转换为 FAQ 结构化数据。"
+      },
+      "calendar": {
+        "title": "填满你的内容日历",
+        "desc": "只需设置一次发布日。“下一个空闲时段”会按顺序填满它们；你的 AI 可以查看、排期和重新排期。"
+      },
+      "brief": {
+        "title": "遵循你的写作简报",
+        "desc": "受众、语气和规则只需写一次 — 每个已连接的 AI 在写作前都会先读。"
+      },
+      "images": {
+        "title": "合法地添加图片",
+        "desc": "来自 Openverse（由 WordPress.org 运营）的开放许可照片，连同署名保存到你的媒体库。"
+      },
+      "approve": {
+        "title": "等待你的批准",
+        "desc": "每篇文章一封邮件，外加专为手机设计的审阅页面：批准在周四 9:00 发布，或者立即发布。"
+      },
+      "refresh": {
+        "title": "改进已有内容",
+        "desc": "更新旧文章、修正元描述、添加内链。WordPress 会为每次修改保留修订版本。"
+      },
+      "prompts": {
+        "title": "自带现成提示词",
+        "desc": "写一篇博客文章、规划并撰写本周内容、更新一篇旧文章 — 在 Claude 中一键使用。"
+      }
+    },
+    "works": {
+      "title": "适配你已在用的 AI",
+      "subtitle": "任何支持 Model Context Protocol（MCP）的应用都可以。登录使用 OAuth — 不用把密钥粘贴到聊天里。",
+      "note": "Claude 和 ChatGPT 通过互联网连接，所以你的网站需要 HTTPS。你自己电脑上的应用也可以连接本地网站。",
+      "apps": {
+        "claude": "网页版、桌面版、iPhone、Android",
+        "chatgpt": "Developer mode 应用",
+        "claudeCode": "终端和 IDE",
+        "codex": "CLI 和 IDE",
+        "gemini": "Gemini CLI",
+        "cursor": "编辑器智能体"
+      }
+    },
+    "why": {
+      "title": "为什么不随便用一个 MCP 插件？",
+      "items": [
+        {
+          "title": "为内容而生",
+          "desc": "其他 MCP 插件会给你的 AI 成百上千个后台工具。AISiteVolt 只给它做好发布所需的 13 个，所以出错更少，也更省你的套餐额度。"
+        },
+        {
+          "title": "默认安全",
+          "desc": "每个应用都由你批准，以你的 WordPress 用户身份操作，一开始只能写草稿。令牌每小时过期，且只以哈希形式存储。"
+        },
+        {
+          "title": "手机上也能用",
+          "desc": "真正的 OAuth 登录意味着你在 claude.ai 上添加的连接器在 Claude 手机 App 里同样可用。一键批准文章。"
+        },
+        {
+          "title": "无需账户，无需云端",
+          "desc": "没有 AISiteVolt 账户，没有代理，不按文章收费。你的 AI 直接与你的网站通信。"
+        }
+      ]
+    },
+    "showcase": {
+      "title": "看看效果",
+      "connect": {
+        "title": "一个地址，无需密钥",
+        "desc": "在 AISiteVolt → Connect AI 中复制，粘贴到 Claude 或 ChatGPT。"
+      },
+      "consent": {
+        "title": "由你决定它能做什么",
+        "desc": "只写草稿等你批准，或者撰写、排期并发布。"
+      },
+      "review": {
+        "title": "一键批准",
+        "desc": "已排期的文章在手机上等你确认。"
+      },
+      "editor": {
+        "title": "干净的区块文章",
+        "desc": "Claude 根据一次请求撰写、检查并排期的文章。"
+      }
+    },
+    "builtin": {
+      "title": "WordPress 内也有",
+      "subtitle": "更喜欢在后台操作？这些免费工具使用你自己的 OpenAI 密钥、本地模型或 WordPress 的 AI 设置。"
+    },
+    "connectPage": {
+      "metaTitle": "将 Claude 或 ChatGPT 连接到 WordPress",
+      "metaDescription": "分步指南：使用 AISiteVolt 将你的 WordPress 网站添加到 Claude（网页版、桌面版、手机）、ChatGPT、Claude Code、Codex、Gemini CLI 或 Cursor。无需 API 密钥。",
+      "title": "把你的 AI 连接到 WordPress",
+      "subtitle": "安装 AISiteVolt，然后把网站添加到你使用的 AI 应用。你只需要连接器地址。",
+      "addressTitle": "你的连接器地址",
+      "addressDesc": "它看起来像这样 — 换成你自己的域名。AISiteVolt 会在 AISiteVolt → Connect AI 下显示它，并附带复制按钮。",
+      "steps": "步骤",
+      "claude": {
+        "title": "Claude — 网页版、桌面版和手机",
+        "steps": [
+          "在 claude.ai 或 Claude 桌面 App 中，打开 Customize → Connectors。",
+          "选择 Add，然后选择 Add custom connector。",
+          "以你的网站命名，粘贴连接器地址，然后点击 Continue。",
+          "保留 Claude 检测到的登录设置，点击 Add，然后点击 Connect。",
+          "如有提示，登录 WordPress，选择 Claude 可以做什么，然后点击 Allow。"
+        ],
+        "note": "添加一次后，在 Claude 手机 App 中也能使用。Claude 免费套餐可以添加一个自定义连接器。在 Team 和 Enterprise 套餐中，由所有者在 Organization settings → Connectors 下添加。"
+      },
+      "chatgpt": {
+        "title": "ChatGPT",
+        "steps": [
+          "在 chatgpt.com 上打开 Settings → Apps → Advanced settings，开启 Developer mode。",
+          "选择 Create app，以你的网站命名，并粘贴连接器地址。",
+          "选择 OAuth 作为身份验证方式并保存。",
+          "登录 WordPress，选择 ChatGPT 可以做什么，然后点击 Allow。"
+        ],
+        "note": "截至撰写时，Plus、Pro、Business、Enterprise 和 Education 套餐可在网页版使用 Developer mode。在工作区中，可能需要管理员先开启它。"
+      },
+      "terminal": {
+        "title": "Claude Code, Codex, Gemini CLI, Cursor",
+        "desc": "用你的连接器地址替换示例中的地址。每个应用第一次连接时都会打开你的 WordPress 授权页面。"
+      },
+      "trouble": {
+        "title": "如果连接不上",
+        "items": [
+          "在浏览器中打开连接器地址。你应该会看到一条简短消息，说明这是一个 MCP 端点。如果出现 404，说明插件未启用或 REST API 被屏蔽。",
+          "Claude 和 ChatGPT 需要你的网站在标准端口上通过 HTTPS 在线访问。本地测试网站只能配合你自己电脑上的应用使用。",
+          "在 Settings → Permalinks 中选择除 Plain 以外的任意结构。",
+          "安全插件和防火墙必须放行 /wp-json/aisitevolt/ 和 /.well-known/ 路径。Claude 从 160.79.104.0/21 发起连接。",
+          "不支持 OAuth 登录的应用可以使用连接密钥：AISiteVolt → Connect AI → Use a connection key。"
+        ]
+      }
+    }
   }
 }

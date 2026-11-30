@@ -1,9 +1,9 @@
 {
   "meta": {
     "siteName": "AISiteVolt",
-    "tagline": "Generador de contenido con IA para WordPress",
-    "description": "Genera entradas e imágenes con IA, repara contenido antiguo y aumenta tu visibilidad en ChatGPT y Google — todo dentro de tu panel de WordPress, con tus propias claves API.",
-    "keywords": "plugin WordPress inteligencia artificial, generador contenido IA WordPress, ChatGPT WordPress plugin, Claude WordPress, Gemini WordPress, escritor blog IA, convertidor YouTube a blog, generador imágenes IA WordPress, DALL-E WordPress, chatbot IA WordPress, analizador SEO WordPress, plugin AI gratis, inteligencia artificial WordPress, redactor automático artículos, podcast a blog IA, enlazado interno IA, OpenAI plugin WordPress, automatización contenido WordPress, plugin gratuito IA, generador artículos IA, herramienta contenido IA, transcripción audio a texto, responder comentarios IA, Stable Diffusion WordPress"
+    "tagline": "Escribe y publica entradas de WordPress desde Claude o ChatGPT",
+    "description": "Conecta Claude o ChatGPT a WordPress. Tu IA escribe, revisa, programa y publica entradas desde tu portátil o tu móvil, con el plan que ya pagas. Plugin gratuito, sin clave de API.",
+    "keywords": "Claude WordPress, ChatGPT WordPress, WordPress MCP, servidor MCP para WordPress, conector de Claude para WordPress, publicar en WordPress desde Claude, publicar en WordPress desde ChatGPT, programar entradas de WordPress con IA, Claude móvil WordPress, redactor de blog con IA para WordPress, calendario de contenidos con IA para WordPress, plugin GEO para WordPress, generador de llms.txt"
   },
   "nav": {
     "home": "Inicio",
@@ -24,10 +24,11 @@
       "visitors": "Visitantes y leads",
       "agency": "Agencia e informes"
     },
-    "demos": "Demos"
+    "demos": "Demos",
+    "connect": "Conecta tu IA"
   },
   "hero": {
-    "badge": "Plugin de WordPress · v2.1",
+    "badge": "Nuevo en 3.0 · funciona en la app de Claude para móvil",
     "title": "Convierte WordPress en un",
     "titleAccent": "Estudio de contenido con IA",
     "subtitle": "Genera entradas e imágenes con IA, repara contenido antiguo y aumenta tu visibilidad en ChatGPT y Google — todo dentro de tu panel de WordPress, con tus propias claves API.",
@@ -189,26 +190,23 @@
   },
   "pricing": {
     "title": "Precios sencillos",
-    "subtitle": "Empieza gratis con tus propias claves API. Mejora tu plan solo cuando necesites más.",
+    "subtitle": "Connect AI es gratis y seguirá siéndolo. Pro añade herramientas y piloto automático para los sitios que quieren delegar más trabajo.",
     "free": {
       "name": "Gratis",
       "price": "$0",
       "period": "para siempre",
-      "desc": "Once herramientas de IA sin límites de uso — con tu propia clave de OpenAI.",
+      "desc": "Conecta Claude o ChatGPT y usa las herramientas de IA integradas. Sin límites de uso.",
       "cta": "Instalar ahora",
       "features": [
-        "Generador de contenido — todos los modelos de OpenAI",
-        "Generador de imágenes IA (GPT Image)",
-        "Content Repair para entradas existentes + escáner de frescura",
-        "Edición IA rápida dentro del editor",
-        "Contenido masivo — lotes de temas ilimitados",
-        "Puntuación de visibilidad IA (GEO) + generador llms.txt",
-        "Escáner de accesibilidad (WCAG / EAA)",
-        "Informe de salud — PDF imprimible de GEO y accesibilidad",
-        "Escáneres de contenido e imágenes de WooCommerce",
-        "Integración con Yoast SEO y Rank Math",
-        "Servidor de IA local — usa Ollama o LM Studio en tu máquina, sin coste de API",
-        "Sin límites de uso — usas tu propia clave de OpenAI"
+        "Connect AI — Claude, ChatGPT, Claude Code, Codex, Gemini CLI, Cursor",
+        "Escribe, revisa, programa y publica desde el ordenador o el móvil",
+        "Entradas con bloques nativos, campos SEO para Yoast SEO y Rank Math",
+        "Control de calidad: checklist SEO + puntuación de visibilidad IA (GEO)",
+        "Días de publicación, calendario de contenidos y aprobación con un toque",
+        "Imágenes con licencia abierta y atribución",
+        "Herramientas integradas: generador de contenido, imágenes, Content Repair, edición IA rápida",
+        "Analizador GEO, llms.txt, escáner de accesibilidad, informe de salud",
+        "Sin límites de uso — tu plan de IA o tu propia clave"
       ]
     },
     "pro": {
@@ -219,25 +217,25 @@
       "priceMonthPeriod": "",
       "originalPrice": "$107.88",
       "discount": "Ahorra 22% con pago anual",
-      "desc": "Todos los módulos avanzados, 8 proveedores, informes de agencia.",
+      "desc": "Más herramientas para tu IA, piloto automático para tu sitio, informes para agencias.",
       "cta": "Obtener Pro",
       "badge": "El más popular",
       "features": [
-        "Todo lo de Free, y además:",
-        "Chatbot IA basado en tu base de conocimiento: leads, tickets, relevo humano en vivo",
-        "Pilotos automáticos: GEO, accesibilidad y catálogo de WooCommerce",
-        "Automatizaciones — contenido programado desde temas, RSS o URLs + enlazado interno",
-        "Formularios IA y Asesor de productos IA para tus visitantes",
-        "Informes de marca blanca y EAA + tendencia GEO diaria",
-        "Redactor IA para WooCommerce (fichas en lote, alt text)",
-        "Importadores YouTube / audio / Reddit / multi-fuente, Notebook IA, Workflow Studio",
-        "Gestión de leads, analizador SEO, Brand Monitor, Citation Check",
-        "7 proveedores más: Claude, Gemini, OpenRouter, DeepSeek, Stability, Replicate, Leonardo",
-        "Límites de gasto y tokens, webhooks, exportar/importar ajustes",
+        "Todo lo del plan Gratis, y además:",
+        "Auditoría de contenido — tu IA encuentra las entradas que más necesitan trabajo",
+        "Sugerencias de enlaces internos para tu IA",
+        "Textos de producto de WooCommerce a través de tu IA (nunca precios ni stock)",
+        "Automatizaciones — contenido programado a partir de listas, RSS o URLs",
+        "Pilotos automáticos: corrector GEO, reparación de accesibilidad, reescritura del catálogo",
+        "Chatbot con IA con captación de leads, tickets y toma de control en directo; formularios con IA",
+        "Informes white-label y EAA, tendencia GEO, comprobación de citas",
+        "De YouTube y audio a entrada de blog, respuestas a comentarios",
+        "7 proveedores de IA más para las herramientas integradas",
+        "Límites de gasto, webhooks, exportar/importar ajustes",
         "Soporte prioritario por email"
       ]
     },
-    "note": "El plugin gratuito es completo y sin límites: Pro solo añade módulos aparte. En ambos casos usas tu propia clave de IA y pagas al proveedor. Elige arriba de 1 a 10 activaciones, en plan mensual, anual o de por vida. Garantía de 7 días.",
+    "note": "Connect AI funciona con tu propio plan de Claude o ChatGPT — nunca cobramos por entrada. Pro es un plugin aparte con módulos extra: elige de 1 a 10 sitios, pago mensual, anual o de por vida. Garantía de devolución de 7 días.",
     "tiers": {
       "title": "¿Necesitas más de un sitio?",
       "subtitle": "El mismo plan Professional, más activaciones. Precios en USD.",
@@ -260,10 +258,10 @@
     }
   },
   "cta": {
-    "title": "¿Listo para poner la IA a trabajar?",
-    "subtitle": "Instala AISiteVolt en cualquier sitio de WordPress en 60 segundos. Gratis para siempre con tus propias claves API.",
-    "button": "Descargar desde WordPress.org",
-    "secondary": "Leer la documentación"
+    "title": "Deja que tu IA publique por ti",
+    "subtitle": "Instala AISiteVolt, pega una dirección en Claude o ChatGPT y pide tu primera entrada.",
+    "button": "Instalar gratis desde WordPress.org",
+    "secondary": "Cómo conectarlo"
   },
   "footer": {
     "tagline": "La suite completa de contenido con IA para WordPress.",
@@ -563,32 +561,36 @@
     "subtitle": "Respuestas cortas. Si algo falta en la versión gratuita, lo decimos.",
     "items": [
       {
-        "q": "¿AISiteVolt es realmente gratis?",
-        "a": "Sí. El plugin de WordPress.org es gratuito, sin límites de uso y sin caducidad. Usas tu propia clave de IA, así que nunca cobramos por palabra. La versión Professional añade módulos aparte — pilotos automáticos, chatbot, informes de agencia — no desbloquea límites."
-      },
-      {
         "q": "¿Necesito una clave de API?",
-        "a": "Necesitas tu propia clave de OpenAI, o un modelo en tu propia máquina. AISiteVolt puede hablar con Ollama, LM Studio, vLLM o LiteLLM en localhost, y entonces no hay clave ni coste."
+        "a": "Para Connect AI, no. Tu plan de Claude o ChatGPT se encarga de escribir y AISiteVolt solo le da acceso seguro a tu sitio. Las herramientas integradas opcionales dentro de WordPress usan tu propia clave de OpenAI, un modelo local o el ajuste de IA de WordPress."
       },
       {
-        "q": "¿Cuánto cuesta la IA?",
-        "a": "Pagas directamente a tu proveedor. Con OpenAI, un artículo completo suele costar unos céntimos. Con un modelo local no cuesta nada."
+        "q": "¿Funciona en la app de Claude para móvil?",
+        "a": "Sí. Añade el conector una vez en claude.ai o en la app de escritorio de Claude y también funcionará en tu móvil. Todos los planes de Claude pueden añadir conectores personalizados; el plan gratuito, uno. Tu sitio tiene que estar en línea con HTTPS."
       },
       {
-        "q": "¿Mi contenido pasa por vuestros servidores?",
-        "a": "No. Las peticiones van de tu servidor WordPress directamente al proveedor que elijas. No vemos tus prompts ni tu contenido, y con un modelo local nada sale de tu máquina."
+        "q": "¿Qué planes de ChatGPT funcionan?",
+        "a": "Los planes con Developer mode para apps personalizadas en la web: Plus, Pro, Business, Enterprise y Education en el momento de escribir esto. Añades el conector en chatgpt.com e inicias sesión con OAuth."
       },
       {
-        "q": "¿Qué son GEO y llms.txt?",
-        "a": "GEO es optimizar para las respuestas de IA, no solo para los enlaces azules: AISiteVolt puntúa cada entrada según la probabilidad de que ChatGPT, Perplexity o Gemini la cite, y muestra qué falta. llms.txt es el archivo que presenta tu sitio a los rastreadores de IA; el plugin lo genera con un clic."
+        "q": "¿Puede la IA publicar sin mí?",
+        "a": "Solo si lo permites. Al aprobar una app eliges «Escribir borradores para mi aprobación» (la opción predeterminada) o «Escribir, programar y publicar». Puedes desconectar cualquier app con un clic."
       },
       {
-        "q": "¿Funciona con WooCommerce, Yoast y Rank Math?",
-        "a": "Sí. Las meta descripciones y palabras clave generadas se escriben en los campos de Yoast SEO y Rank Math, y la versión gratuita analiza los productos de WooCommerce en busca de descripciones pobres y metadatos SEO ausentes."
+        "q": "¿La IA se inventará cosas?",
+        "a": "A cada IA conectada se le indica que nunca invente estadísticas, citas ni fuentes, y nada se publica sin tu aprobación salvo que lo permitas. Lee antes de aprobar: la página de revisión para móvil lo hace rápido."
       },
       {
-        "q": "¿Ayuda con la ley de accesibilidad (EAA / WCAG)?",
-        "a": "La versión gratuita analiza entradas y páginas buscando texto alternativo ausente, enlaces poco descriptivos, orden de encabezados roto y tablas sin cabecera. Professional repara esos problemas con IA, dentro del contenido y no tras un widget superpuesto."
+        "q": "¿Mi contenido pasa por sus servidores?",
+        "a": "No. Tu app de IA habla directamente con tu sitio WordPress. No hay cuenta, nube ni proxy de AISiteVolt."
+      },
+      {
+        "q": "¿Es seguro?",
+        "a": "Tú apruebas cada app, que actúa como tu usuario de WordPress y tiene su propio nivel de permisos. El inicio de sesión usa OAuth 2.1 con PKCE, los tokens caducan cada hora y solo se guardan como hashes, un límite de peticiones frena a los agentes descontrolados y WordPress guarda una revisión de cada cambio."
+      },
+      {
+        "q": "¿Qué añade Pro?",
+        "a": "Más herramientas para tu IA conectada — auditoría de contenido, sugerencias de enlaces internos, textos de producto de WooCommerce — y automatización para los sitios que quieren delegar más trabajo: contenido programado, pilotos automáticos de GEO y accesibilidad, informes white-label y un chatbot para visitantes."
       }
     ]
   },
@@ -615,5 +617,187 @@
     "limitsBody": "Los modelos locales se encargan del texto: artículos, reescrituras, fichas de producto, secciones FAQ, correcciones GEO. La generación de imágenes, la transcripción y la voz siguen necesitando un proveedor en la nube, y un modelo local pequeño escribe textos largos claramente peores que uno de frontera. Puedes cambiar de proveedor según la tarea.",
     "agencyTitle": "Pensado para cómo trabajan las agencias",
     "agencyBody": "Monta el sitio en local, genera todo el contenido sin conexión y sin coste, y luego cambia a un modelo en la nube para las páginas que más importan. El material del cliente nunca sale de tu portátil."
+  },
+  "v3": {
+    "hero": {
+      "title": "Escribe y publica entradas de WordPress",
+      "titleAccent": "desde Claude o ChatGPT",
+      "subtitle": "Conecta la IA que ya pagas. Pídeselo desde tu portátil o tu móvil: escribe la entrada, la revisa para Google y las búsquedas con IA, la coloca en tu calendario y espera tu aprobación con un toque. Sin clave de API, sin créditos.",
+      "ctaPrimary": "Instalar gratis desde WordPress.org",
+      "ctaSecondary": "Ver cómo conectarlo",
+      "trust": [
+        "Plugin gratuito, gratis para siempre",
+        "Sin clave de API ni créditos",
+        "Funciona también con el plan gratuito de Claude"
+      ]
+    },
+    "chat": {
+      "label": "Tu app de IA",
+      "example": "Ejemplo ejecutado en un sitio de prueba",
+      "user": "Escribe una entrada sobre cómo mantener viva la albahaca en interior y ponla en el próximo hueco libre.",
+      "steps": [
+        "Leyó la información del sitio y la guía de redacción",
+        "Comprobó si ya había una entrada sobre el tema",
+        "Escribió 714 palabras en bloques nativos",
+        "Añadió una foto con licencia abierta y su crédito",
+        "Control de calidad: SEO 93 · visibilidad IA 100",
+        "Programada para el jueves a las 09:00"
+      ],
+      "reply": "Listo. Está esperando tu aprobación; aquí tienes el enlace de revisión.",
+      "phone": "Apruébala en tu móvil"
+    },
+    "how": {
+      "eyebrow": "Se configura en un minuto, más o menos",
+      "title": "Tres pasos. Ninguna clave que copiar.",
+      "install": {
+        "title": "Instala el plugin gratuito",
+        "desc": "Desde WordPress.org, en cualquier sitio WordPress con HTTPS."
+      },
+      "connect": {
+        "title": "Pega una dirección en tu app de IA",
+        "desc": "Claude: Customize → Connectors → Add custom connector. ChatGPT: Settings → Apps → Developer mode. Inicia sesión en WordPress y elige qué puede hacer."
+      },
+      "ask": {
+        "title": "Pide algo",
+        "desc": "«Planifica tres entradas para la próxima semana.» «Actualiza mi entrada más antigua sobre X.» «¿Qué está pendiente de mi aprobación?»"
+      }
+    },
+    "tools": {
+      "title": "Lo que tu IA puede hacer en tu sitio",
+      "subtitle": "Un conjunto pequeño y enfocado de herramientas pensadas para publicar, no cientos de interruptores de administración.",
+      "blocks": {
+        "title": "Escribe entradas con bloques nativos",
+        "desc": "El Markdown de tu IA se convierte en bloques reales de Gutenberg — encabezados, listas, tablas, imágenes, incrustaciones — para que puedas editarlo todo después."
+      },
+      "check": {
+        "title": "Revisa antes de publicar",
+        "desc": "Una checklist SEO y una puntuación de visibilidad IA (GEO) para ChatGPT, Perplexity y Gemini, cada punto con su corrección exacta. Las secciones de preguntas frecuentes se convierten en schema de FAQ."
+      },
+      "calendar": {
+        "title": "Llena tu calendario de contenidos",
+        "desc": "Define tus días de publicación una vez. «Próximo hueco libre» los va llenando en orden; tu IA puede consultar, programar y reprogramar."
+      },
+      "brief": {
+        "title": "Sigue tu guía de redacción",
+        "desc": "Público, tono y reglas: los escribes una vez y cada IA conectada los lee antes de escribir."
+      },
+      "images": {
+        "title": "Añade imágenes de forma legal",
+        "desc": "Fotos con licencia abierta de Openverse, gestionado por WordPress.org, guardadas en tu biblioteca de medios con su crédito."
+      },
+      "approve": {
+        "title": "Espera tu aprobación",
+        "desc": "Un email por entrada y una página de revisión pensada para el móvil: aprueba para el jueves a las 9:00 o publica ya."
+      },
+      "refresh": {
+        "title": "Mejora lo que ya tienes",
+        "desc": "Actualiza entradas antiguas, corrige meta descripciones, añade enlaces internos. WordPress guarda una revisión de cada cambio."
+      },
+      "prompts": {
+        "title": "Incluye prompts listos",
+        "desc": "Escribir una entrada de blog, Planificar y escribir la semana, Actualizar una entrada antigua — un clic en Claude."
+      }
+    },
+    "works": {
+      "title": "Funciona con la IA que ya usas",
+      "subtitle": "Cualquier app compatible con el Model Context Protocol (MCP). El inicio de sesión usa OAuth: nada de pegar claves en el chat.",
+      "note": "Claude y ChatGPT se conectan por internet, así que tu sitio necesita HTTPS. Las apps de tu propio ordenador también funcionan con un sitio local.",
+      "apps": {
+        "claude": "web, escritorio, iPhone, Android",
+        "chatgpt": "apps en Developer mode",
+        "claudeCode": "terminal e IDE",
+        "codex": "CLI e IDE",
+        "gemini": "Gemini CLI",
+        "cursor": "agente del editor"
+      }
+    },
+    "why": {
+      "title": "¿Por qué no cualquier plugin MCP?",
+      "items": [
+        {
+          "title": "Hecho para el contenido",
+          "desc": "Otros plugins MCP le dan a tu IA cientos de herramientas de administración. AISiteVolt le da las 13 que necesita para publicar bien, así comete menos errores y gasta menos de tu plan."
+        },
+        {
+          "title": "Seguro por defecto",
+          "desc": "Tú apruebas cada app, que actúa como tu usuario de WordPress y empieza solo con borradores. Los tokens caducan cada hora y solo se guardan como hashes."
+        },
+        {
+          "title": "Funciona desde tu móvil",
+          "desc": "Gracias al inicio de sesión OAuth real, el conector que añades en claude.ai también funciona en la app de Claude para móvil. Aprueba entradas con un toque."
+        },
+        {
+          "title": "Sin cuenta, sin nube",
+          "desc": "Sin cuenta de AISiteVolt, sin proxy, sin cargos por entrada. Tu IA habla directamente con tu sitio."
+        }
+      ]
+    },
+    "showcase": {
+      "title": "Míralo",
+      "connect": {
+        "title": "Una dirección, sin clave",
+        "desc": "Cópiala desde AISiteVolt → Connect AI y pégala en Claude o ChatGPT."
+      },
+      "consent": {
+        "title": "Tú decides qué puede hacer",
+        "desc": "Borradores para tu aprobación, o escribir, programar y publicar."
+      },
+      "review": {
+        "title": "Aprobación con un toque",
+        "desc": "Las entradas planificadas te esperan en el móvil."
+      },
+      "editor": {
+        "title": "Entradas con bloques limpios",
+        "desc": "Una entrada que Claude escribió, revisó y programó a partir de una sola petición."
+      }
+    },
+    "builtin": {
+      "title": "También dentro de WordPress",
+      "subtitle": "¿Prefieres trabajar en el escritorio de WordPress? Estas herramientas gratuitas usan tu propia clave de OpenAI, un modelo local o el ajuste de IA de WordPress."
+    },
+    "connectPage": {
+      "metaTitle": "Conecta Claude o ChatGPT a WordPress",
+      "metaDescription": "Paso a paso: añade tu sitio WordPress a Claude (web, escritorio, móvil), ChatGPT, Claude Code, Codex, Gemini CLI o Cursor con AISiteVolt. Sin clave de API.",
+      "title": "Conecta tu IA a WordPress",
+      "subtitle": "Instala AISiteVolt y luego añade tu sitio a la app de IA que uses. Solo necesitas la dirección de tu conector.",
+      "addressTitle": "La dirección de tu conector",
+      "addressDesc": "Tiene este aspecto, con tu propio dominio. AISiteVolt la muestra con un botón para copiarla en AISiteVolt → Connect AI.",
+      "steps": "Pasos",
+      "claude": {
+        "title": "Claude — web, escritorio y móvil",
+        "steps": [
+          "En claude.ai o en la app de escritorio de Claude, abre Customize → Connectors.",
+          "Elige Add y luego Add custom connector.",
+          "Ponle el nombre de tu sitio, pega la dirección de tu conector y pulsa Continue.",
+          "Mantén los ajustes de inicio de sesión que detecta Claude, pulsa Add y luego Connect.",
+          "Inicia sesión en WordPress si te lo pide, elige qué puede hacer Claude y pulsa Allow."
+        ],
+        "note": "Una vez añadido, también funciona en la app de Claude para móvil. El plan gratuito de Claude permite añadir un conector personalizado. En los planes Team y Enterprise lo añade un propietario en Organization settings → Connectors."
+      },
+      "chatgpt": {
+        "title": "ChatGPT",
+        "steps": [
+          "En chatgpt.com abre Settings → Apps → Advanced settings y activa Developer mode.",
+          "Elige Create app, ponle el nombre de tu sitio y pega la dirección de tu conector.",
+          "Elige OAuth como autenticación y guarda.",
+          "Inicia sesión en WordPress, elige qué puede hacer ChatGPT y pulsa Allow."
+        ],
+        "note": "En el momento de escribir esto, Developer mode está disponible en la web para los planes Plus, Pro, Business, Enterprise y Education. En un espacio de trabajo, puede que un administrador tenga que activarlo primero."
+      },
+      "terminal": {
+        "title": "Claude Code, Codex, Gemini CLI, Cursor",
+        "desc": "Usa la dirección de tu conector en lugar de la del ejemplo. Cada app abre tu página de aprobación de WordPress la primera vez."
+      },
+      "trouble": {
+        "title": "Si no se conecta",
+        "items": [
+          "Abre la dirección de tu conector en un navegador. Deberías ver un mensaje breve que indica que es un endpoint MCP. Un 404 significa que el plugin no está activo o que la REST API está bloqueada.",
+          "Claude y ChatGPT necesitan tu sitio en línea por HTTPS en el puerto estándar. Un sitio de prueba local solo funciona con apps de tu propio ordenador.",
+          "En Settings → Permalinks elige cualquier estructura menos Plain.",
+          "Los plugins de seguridad y los firewalls deben permitir las rutas /wp-json/aisitevolt/ y /.well-known/. Claude se conecta desde 160.79.104.0/21.",
+          "Las apps sin inicio de sesión OAuth pueden usar una clave de conexión: AISiteVolt → Connect AI → Use a connection key."
+        ]
+      }
+    }
   }
 }

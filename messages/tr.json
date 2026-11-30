@@ -1,9 +1,9 @@
 {
   "meta": {
     "siteName": "AISiteVolt",
-    "tagline": "WordPress için AI İçerik Üretici",
-    "description": "Blog yazıları ve AI görselleri üretin, eski içeriği onarın, ChatGPT ve Google'daki görünürlüğünüzü artırın — hepsi WordPress panelinizde, kendi API anahtarlarınızla.",
-    "keywords": "WordPress AI eklentisi, yapay zeka içerik üretici, ChatGPT WordPress eklentisi, Claude WordPress, Gemini WordPress eklentisi, AI blog yazar, otomatik blog yazı üretici, YouTube blog çevirici, ses yazı, podcast blog, AI görsel üretici WordPress, DALL-E WordPress, Stable Diffusion WordPress, AI chatbot WordPress, SEO analiz eklentisi, içerik onarıcı, AI iç bağlantı aracı, AI yorum yanıtlayıcı, WordPress otomasyon AI, OpenAI eklentisi, çoklu kaynak içerik üretici, iş akışı otomasyonu WordPress, yapay zeka içerik aracı, ücretsiz AI eklentisi WordPress, yapay zeka blog yazarı"
+    "tagline": "Claude veya ChatGPT ile WordPress yazıları yazın ve yayınlayın",
+    "description": "Claude veya ChatGPT'yi WordPress'e bağlayın. Parasını zaten ödediğiniz planla yapay zekânız yazıları yazar, kontrol eder, zamanlar ve yayınlar. Bilgisayarınızdan da telefonunuzdan da. Ücretsiz eklenti, API anahtarı gerekmez.",
+    "keywords": "Claude WordPress, ChatGPT WordPress, WordPress MCP, WordPress için MCP sunucusu, Claude bağlayıcı WordPress, Claude'dan WordPress'e yazı yayınlama, ChatGPT'den WordPress'e yazı gönderme, yapay zekâ ile WordPress yazı zamanlama, Claude mobil WordPress, WordPress yapay zekâ blog yazarı, WordPress yapay zekâ içerik takvimi, GEO WordPress eklentisi, llms.txt oluşturucu"
   },
   "nav": {
     "home": "Ana Sayfa",
@@ -24,10 +24,11 @@
       "visitors": "Ziyaretçi ve müşteri",
       "agency": "Ajans ve raporlama"
     },
-    "demos": "Demolar"
+    "demos": "Demolar",
+    "connect": "Yapay zekânızı bağlayın"
   },
   "hero": {
-    "badge": "WordPress Eklentisi · v2.1",
+    "badge": "3.0'da yeni · Claude telefon uygulamasında çalışır",
     "title": "WordPress'i bir",
     "titleAccent": "AI İçerik Stüdyosuna çevir",
     "subtitle": "Blog yazıları ve AI görselleri üretin, eski içeriği onarın, ChatGPT ve Google'daki görünürlüğünüzü artırın — hepsi WordPress panelinizde, kendi API anahtarlarınızla.",
@@ -189,26 +190,23 @@
   },
   "pricing": {
     "title": "Basit fiyatlandırma",
-    "subtitle": "Kendi API anahtarlarınla ücretsiz başla. Sadece daha fazlasına ihtiyaç duyduğunda yükselt.",
+    "subtitle": "Connect AI ücretsiz ve hep ücretsiz kalacak. Pro, işin daha fazlasını devretmek isteyen siteler için ek araçlar ve otopilot getirir.",
     "free": {
       "name": "Ücretsiz",
       "price": "$0",
       "period": "sonsuza kadar",
-      "desc": "On bir yapay zekâ aracı, hiç kullanım sınırı yok — kendi OpenAI anahtarınız.",
+      "desc": "Claude veya ChatGPT'yi bağlayın, yerleşik yapay zekâ araçlarını kullanın. Kullanım sınırı yok.",
       "cta": "Hemen kur",
       "features": [
-        "İçerik Üretici — tüm OpenAI modelleri",
-        "Yapay Zekâ Görsel Üretici (GPT Image)",
-        "Mevcut yazılar için Content Repair + tazelik tarayıcı",
-        "Editör içinde Hızlı AI Düzenleme",
-        "Toplu İçerik — sınırsız konu listesi",
-        "AI Görünürlük (GEO) puanı + llms.txt üretici",
-        "Erişilebilirlik tarayıcı (WCAG / EAA)",
-        "Sağlık Raporu — yazdırılabilir GEO + erişilebilirlik PDF’i",
-        "WooCommerce içerik ve görsel alt metin tarayıcıları",
-        "Yoast SEO ve Rank Math entegrasyonu",
-        "Yerel AI sunucusu desteği — kendi makinendeki Ollama veya LM Studio, API maliyeti sıfır",
-        "Hiçbir kullanım sınırı yok — kendi OpenAI anahtarınızı kullanırsınız"
+        "Connect AI — Claude, ChatGPT, Claude Code, Codex, Gemini CLI, Cursor",
+        "Bilgisayardan ya da telefondan yazın, kontrol edin, zamanlayın, yayınlayın",
+        "Gerçek bloklarla yazılar, Yoast SEO ve Rank Math için SEO alanları",
+        "Kalite kontrolü: SEO kontrol listesi + AI görünürlük (GEO) puanı",
+        "Yayın programı, içerik takvimi ve tek dokunuşla onay",
+        "Kaynağı belirtilmiş, açık lisanslı görseller",
+        "Yerleşik araçlar: İçerik Üretici, görseller, Content Repair, Hızlı AI Düzenleme",
+        "GEO analiz aracı, llms.txt, erişilebilirlik tarayıcısı, Sağlık Raporu",
+        "Kullanım sınırı yok — yapay zekâ planınız ya da kendi anahtarınız"
       ]
     },
     "pro": {
@@ -219,25 +217,25 @@
       "priceMonthPeriod": "",
       "originalPrice": "$107.88",
       "discount": "Yıllık ödemede %22 tasarruf",
-      "desc": "Tüm gelişmiş modüller, 8 sağlayıcı, ajans raporlaması.",
+      "desc": "Yapay zekânız için daha fazla araç, siteniz için otopilot, ajans raporları.",
       "cta": "Pro'ya geç",
       "badge": "En popüler",
       "features": [
-        "Ücretsizdeki her şey, ayrıca:",
-        "Bilgi Bankanıza dayanan AI Sohbet Botu — müşteri, destek talebi, canlı insan devralma",
-        "Otomatik pilotlar: GEO onarımı, erişilebilirlik onarımı, WooCommerce katalog yenileme",
-        "Otomasyonlar — konu listesi, RSS veya URL’den programlı içerik + otomatik iç linkleme",
-        "Ziyaretçileriniz için AI Formlar ve AI Ürün Danışmanı",
-        "Beyaz etiket ve EAA raporları + günlük GEO trendi",
-        "WooCommerce AI Yazarı (toplu ürün metni, görsel alt metni)",
-        "YouTube / Ses / Reddit / Çoklu Kaynak içe aktarma, AI Notebook, Workflow Studio",
-        "Lead Yönetimi, SEO Analizi, Marka İzleme, Alıntı Kontrolü",
-        "7 sağlayıcı daha: Claude, Gemini, OpenRouter, DeepSeek, Stability, Replicate, Leonardo",
-        "Harcama ve token limitleri, webhook’lar, ayar dışa/içe aktarma",
+        "Ücretsiz plandaki her şey, ayrıca:",
+        "İçerik denetimi — yapay zekânız en çok elden geçmesi gereken yazıları bulur",
+        "Yapay zekânız için iç bağlantı önerileri",
+        "Yapay zekânızla WooCommerce ürün metinleri (fiyata ve stoğa asla dokunmaz)",
+        "Otomasyonlar — listelerden, RSS'ten veya URL'lerden zamanlanmış içerik",
+        "Otopilotlar: GEO düzeltici, erişilebilirlik onarımı, katalog metinlerini yeniden yazma",
+        "Potansiyel müşteri, destek talebi ve canlı devralma özellikli AI sohbet botu; AI Formlar",
+        "Beyaz etiket ve EAA raporları, GEO trendi, alıntı kontrolü",
+        "YouTube ve sesten blog yazısı, yorum yanıtlayıcı",
+        "Yerleşik araçlar için 7 yapay zekâ sağlayıcısı daha",
+        "Harcama limitleri, webhook'lar, ayarları dışa/içe aktarma",
         "Öncelikli e-posta desteği"
       ]
     },
-    "note": "Ücretsiz eklenti eksiksizdir ve kullanım sınırı yoktur — Pro yalnızca ayrı modüller ekler. Her durumda kendi yapay zekâ anahtarınızı kullanır, sağlayıcıya doğrudan ödersiniz. Yukarıdan 1–10 site lisansı seç; aylık, yıllık veya ömür boyu. 7 gün para iade garantisi.",
+    "note": "Connect AI kendi Claude veya ChatGPT planınızla çalışır — yazı başına asla ücret almayız. Pro, ek modüller içeren ayrı bir eklentidir: 1 ile 10 site arasında seçin; aylık, yıllık ya da ömür boyu. 7 gün para iade garantisi.",
     "tiers": {
       "title": "Birden fazla site mi lazım?",
       "subtitle": "Aynı Professional planı, daha fazla aktivasyon. Fiyatlar USD.",
@@ -260,10 +258,10 @@
     }
   },
   "cta": {
-    "title": "AI'ı işe koşmaya hazır mısın?",
-    "subtitle": "AISiteVolt'ı herhangi bir WordPress sitesine 60 saniyede kur. Kendi API anahtarlarınla sonsuza dek ücretsiz.",
-    "button": "WordPress.org'dan indir",
-    "secondary": "Dokümanı oku"
+    "title": "Yayını yapay zekânıza bırakın",
+    "subtitle": "AISiteVolt'u kurun, Claude veya ChatGPT'ye tek bir adres yapıştırın ve ilk yazınızı isteyin.",
+    "button": "WordPress.org'dan ücretsiz kurun",
+    "secondary": "Nasıl bağlanır"
   },
   "footer": {
     "tagline": "WordPress için eksiksiz AI içerik paketi.",
@@ -563,32 +561,36 @@
     "subtitle": "Kısa cevaplar. Ücretsiz sürümde olmayan bir şey varsa açıkça yazıyor.",
     "items": [
       {
-        "q": "AISiteVolt gerçekten ücretsiz mi?",
-        "a": "Evet. WordPress.org'daki eklenti ücretsiz, kullanım sınırı yok ve süreli değil. Kendi yapay zekâ anahtarını kullandığın için kelime başına ücret almıyoruz. Ücretli Professional sürümü ayrı modüller ekler — otopilotlar, sohbet botu, ajans raporları — ücretsiz araçların önündeki bir kilidi açmaz."
-      },
-      {
         "q": "API anahtarı gerekiyor mu?",
-        "a": "Kendi OpenAI anahtarın ya da kendi makinende çalışan bir model gerekiyor. AISiteVolt, localhost'taki Ollama, LM Studio, vLLM veya LiteLLM ile konuşabiliyor; bu durumda ne anahtar ne de maliyet var."
+        "a": "Connect AI için gerekmiyor. Yazıyı Claude veya ChatGPT planınız yazar; AISiteVolt ona yalnızca sitenize güvenli erişim verir. WordPress içindeki isteğe bağlı yerleşik araçlar ise kendi OpenAI anahtarınızı, yerel bir modeli ya da WordPress'in yapay zekâ ayarını kullanır."
       },
       {
-        "q": "Yapay zekânın maliyeti ne?",
-        "a": "Ödemeyi doğrudan sağlayıcına yaparsın. OpenAI ile tam bir blog yazısı genelde birkaç sent tutar. Yerel modelde ise elektrik dışında hiçbir maliyet yok."
+        "q": "Claude telefon uygulamasında çalışıyor mu?",
+        "a": "Evet. Bağlayıcıyı claude.ai üzerinden ya da Claude masaüstü uygulamasından bir kez eklersiniz, telefonunuzda da çalışır. Her Claude planı özel bağlayıcı ekleyebilir; ücretsiz plan bir tane. Sitenizin HTTPS ile yayında olması gerekir."
+      },
+      {
+        "q": "Hangi ChatGPT planlarıyla çalışır?",
+        "a": "Web'de özel uygulamalar için Developer mode sunan planlarla; bu yazı hazırlanırken bunlar Plus, Pro, Business, Enterprise ve Education. Bağlayıcıyı chatgpt.com üzerinden ekler, OAuth ile giriş yaparsınız."
+      },
+      {
+        "q": "Yapay zekâ onayım olmadan yayınlayabilir mi?",
+        "a": "Yalnızca siz izin verirseniz. Bir uygulamayı onaylarken “Taslakları onayıma sun” (varsayılan) ya da “Yaz, zamanla ve yayınla” seçeneğini seçersiniz. Herhangi bir uygulamanın bağlantısını tek tıkla kesebilirsiniz."
+      },
+      {
+        "q": "Yapay zekâ bir şeyler uydurur mu?",
+        "a": "Bağlanan her yapay zekâya istatistik, alıntı ya da kaynak asla uydurmama talimatı verilir. Siz izin vermedikçe de hiçbir şey onayınız olmadan yayına çıkmaz. Onaylamadan önce okuyun; telefon için hazırlanan inceleme sayfası bunu hızlandırır."
       },
       {
         "q": "İçeriğim sizin sunucularınızdan geçiyor mu?",
-        "a": "Hayır. İstekler WordPress sunucundan doğrudan seçtiğin sağlayıcıya gider. Ne komutlarını ne içeriğini görürüz; yerel modelde ise hiçbir veri makinenden çıkmaz."
+        "a": "Hayır. Yapay zekâ uygulamanız doğrudan WordPress sitenizle konuşur. AISiteVolt hesabı, bulutu ya da ara sunucusu yoktur."
       },
       {
-        "q": "GEO ve llms.txt nedir?",
-        "a": "GEO, sadece mavi linkler için değil yapay zekâ cevapları için optimizasyon demek: AISiteVolt her yazını ChatGPT, Perplexity veya Gemini'nin alıntılama ihtimaline göre puanlar ve eksikleri gösterir. llms.txt ise siteni yapay zekâ tarayıcılarına tanıtan dosyadır; eklenti bunu tek tıkla üretir."
+        "q": "Güvenli mi?",
+        "a": "Her uygulamayı siz onaylarsınız; uygulama sizin WordPress kullanıcınız olarak çalışır ve kendi yetki seviyesi vardır. Giriş, PKCE ile OAuth 2.1 üzerinden yapılır. Token'ların süresi bir saatte dolar ve yalnızca hash olarak saklanır. Hız sınırı kontrolden çıkan ajanları durdurur, WordPress de her düzenlemenin bir revizyonunu tutar."
       },
       {
-        "q": "WooCommerce, Yoast ve Rank Math ile çalışıyor mu?",
-        "a": "Evet. Üretilen meta açıklamalar ve odak anahtar kelimeler Yoast SEO ve Rank Math alanlarına yazılır; ücretsiz sürüm WooCommerce ürünlerini zayıf açıklama ve eksik SEO verisi için tarar."
-      },
-      {
-        "q": "Erişilebilirlik yasasına (EAA / WCAG) yardımı olur mu?",
-        "a": "Ücretsiz sürüm yazı ve sayfaları eksik alt metin, belirsiz bağlantı metni, bozuk başlık sırası ve başlıksız tablolar için tarar. Professional bu sorunları yapay zekâyla, bir kaplama aracının arkasında değil doğrudan içeriğin içinde düzeltir."
+        "q": "Pro neler ekler?",
+        "a": "Bağladığınız yapay zekâ için daha fazla araç: içerik denetimi, iç bağlantı önerileri, WooCommerce ürün metinleri. İşin daha fazlasını devretmek isteyen siteler için de otomasyon: zamanlanmış içerik, GEO ve erişilebilirlik otopilotları, beyaz etiket raporlar ve ziyaretçi sohbet botu."
       }
     ]
   },
@@ -615,5 +617,187 @@
     "limitsBody": "Yerel modeller metin işini görür: makaleler, yeniden yazımlar, ürün metinleri, SSS bölümleri, GEO düzeltmeleri. Görsel üretimi, deşifre ve seslendirme hâlâ bulut sağlayıcı ister — ayrıca küçük bir yerel model, uzun içerikte sınır modellerden belirgin şekilde zayıf yazar. Sağlayıcıyı işe göre değiştirebilirsin.",
     "agencyTitle": "Ajansların çalışma şekline göre",
     "agencyBody": "Siteyi yerelde kur, tüm içeriği çevrimdışı ve sıfır maliyetle üret, sonra en kritik sayfalar için bulut modeline geç. Sen çalışırken müşterinin materyali dizüstünden hiç çıkmaz."
+  },
+  "v3": {
+    "hero": {
+      "title": "WordPress yazılarınızı",
+      "titleAccent": "Claude veya ChatGPT ile yazıp yayınlayın",
+      "subtitle": "Parasını zaten ödediğiniz yapay zekâyı bağlayın. Bilgisayarınızdan ya da telefonunuzdan isteyin: yazıyı yazar, Google ve yapay zekâ aramaları için kontrol eder, takviminize yerleştirir ve tek dokunuşla onayınızı bekler. API anahtarı yok, kredi yok.",
+      "ctaPrimary": "WordPress.org'dan ücretsiz kurun",
+      "ctaSecondary": "Nasıl bağlanacağını görün",
+      "trust": [
+        "Ücretsiz eklenti, sonsuza dek ücretsiz",
+        "API anahtarı ya da kredi gerekmez",
+        "Claude'un ücretsiz planında da çalışır"
+      ]
+    },
+    "chat": {
+      "label": "Yapay zekâ uygulamanız",
+      "example": "Test sitesinde örnek çalışma",
+      "user": "Fesleğeni evde canlı tutmak üzerine bir yazı yaz ve takvimde sıradaki boş yere koy.",
+      "steps": [
+        "Site bilgilerini ve yazım rehberini okudu",
+        "Bu konuda daha önce yazı olup olmadığına baktı",
+        "Gerçek bloklarla 714 kelime yazdı",
+        "Kaynağını belirterek açık lisanslı bir fotoğraf ekledi",
+        "Kalite kontrolü: SEO 93 · AI görünürlüğü 100",
+        "Perşembe 09:00'a planladı"
+      ],
+      "reply": "Tamamlandı. Yazı onayınızı bekliyor; inceleme bağlantısı burada.",
+      "phone": "Telefonunuzdan onaylayın"
+    },
+    "how": {
+      "eyebrow": "Yaklaşık bir dakikada kurulur",
+      "title": "Üç adım. Kopyalanacak anahtar yok.",
+      "install": {
+        "title": "Ücretsiz eklentiyi kurun",
+        "desc": "WordPress.org'dan, HTTPS kullanan her WordPress sitesine."
+      },
+      "connect": {
+        "title": "Yapay zekâ uygulamanıza tek bir adres yapıştırın",
+        "desc": "Claude: Customize → Connectors → Add custom connector. ChatGPT: Settings → Apps → Developer mode. Ardından WordPress'e giriş yapın ve neler yapabileceğini seçin."
+      },
+      "ask": {
+        "title": "Bir şey isteyin",
+        "desc": "“Gelecek hafta için üç yazı planla.” “X hakkındaki en eski yazımı tazele.” “Onayımı bekleyen ne var?”"
+      }
+    },
+    "tools": {
+      "title": "Yapay zekânız sitenizde neler yapabilir",
+      "subtitle": "Yayıncılık için tasarlanmış küçük ve odaklı bir araç seti. Yüzlerce yönetim ayarı değil.",
+      "blocks": {
+        "title": "Yazıları gerçek bloklarla yazar",
+        "desc": "Yapay zekânızın yazdığı Markdown gerçek Gutenberg bloklarına dönüşür: başlıklar, listeler, tablolar, görseller, gömülü içerikler. Böylece her şeyi sonradan düzenleyebilirsiniz."
+      },
+      "check": {
+        "title": "Yayınlamadan önce kontrol eder",
+        "desc": "Bir SEO kontrol listesi ve ChatGPT, Perplexity ve Gemini için AI görünürlük (GEO) puanı; her madde, tam olarak neyin düzeltileceğiyle birlikte gelir. SSS bölümleri FAQ şemasına dönüşür."
+      },
+      "calendar": {
+        "title": "İçerik takviminizi doldurur",
+        "desc": "Yayın günlerinizi bir kez belirleyin. “Sıradaki boş yer” bu günleri sırayla doldurur; yapay zekânız takvimi okuyabilir, yazı zamanlayabilir ve zamanlamayı değiştirebilir."
+      },
+      "brief": {
+        "title": "Yazım rehberinize uyar",
+        "desc": "Hedef kitleyi, üslubu ve kuralları bir kez yazarsınız; bağlı her yapay zekâ yazmadan önce bunları okur."
+      },
+      "images": {
+        "title": "Görselleri yasal yoldan ekler",
+        "desc": "WordPress.org'un yürüttüğü Openverse'ten açık lisanslı fotoğraflar, kaynağı belirtilerek ortam kütüphanenize kaydedilir."
+      },
+      "approve": {
+        "title": "Onayınızı bekler",
+        "desc": "Her yazı için tek bir e-posta ve telefona göre tasarlanmış bir inceleme sayfası: Perşembe 09:00 için onaylayın ya da hemen yayınlayın."
+      },
+      "refresh": {
+        "title": "Mevcut içeriğinizi iyileştirir",
+        "desc": "Eski yazıları tazeleyin, meta açıklamaları düzeltin, iç bağlantılar ekleyin. WordPress her değişikliğin bir revizyonunu saklar."
+      },
+      "prompts": {
+        "title": "Hazır komutlarla gelir",
+        "desc": "Blog yazısı yaz, Haftayı planla ve yaz, Eski bir yazıyı tazele — Claude'da tek tıkla."
+      }
+    },
+    "works": {
+      "title": "Zaten kullandığınız yapay zekâyla çalışır",
+      "subtitle": "Model Context Protocol (MCP) destekleyen her uygulamayla. Giriş OAuth ile yapılır; sohbete anahtar yapıştırmazsınız.",
+      "note": "Claude ve ChatGPT internet üzerinden bağlanır, bu yüzden sitenizin HTTPS kullanması gerekir. Kendi bilgisayarınızdaki uygulamalar yerel bir siteyle de çalışır.",
+      "apps": {
+        "claude": "web, masaüstü, iPhone, Android",
+        "chatgpt": "Developer mode uygulamaları",
+        "claudeCode": "terminal ve IDE",
+        "codex": "CLI ve IDE",
+        "gemini": "Gemini CLI",
+        "cursor": "editör ajanı"
+      }
+    },
+    "why": {
+      "title": "Neden herhangi bir MCP eklentisi değil?",
+      "items": [
+        {
+          "title": "İçerik için yapıldı",
+          "desc": "Diğer MCP eklentileri yapay zekânıza yüzlerce yönetim aracı verir. AISiteVolt ise iyi yayın yapması için gereken 13 aracı verir. Böylece daha az hata yapar ve planınızdan daha az harcar."
+        },
+        {
+          "title": "Varsayılan olarak güvenli",
+          "desc": "Her uygulamayı siz onaylarsınız. Uygulama sizin WordPress kullanıcınız olarak çalışır ve başlangıçta yalnızca taslak yazabilir. Token'ların süresi bir saatte dolar ve yalnızca hash olarak saklanır."
+        },
+        {
+          "title": "Telefonunuzdan çalışır",
+          "desc": "Gerçek OAuth girişi sayesinde claude.ai üzerinden eklediğiniz bağlayıcı Claude telefon uygulamasında da çalışır. Yazıları tek dokunuşla onaylayın."
+        },
+        {
+          "title": "Hesap yok, bulut yok",
+          "desc": "AISiteVolt hesabı yok, ara sunucu yok, yazı başına ücret yok. Yapay zekânız doğrudan sitenizle konuşur."
+        }
+      ]
+    },
+    "showcase": {
+      "title": "Yakından bakın",
+      "connect": {
+        "title": "Tek adres, anahtar yok",
+        "desc": "AISiteVolt → Connect AI ekranından kopyalayıp Claude veya ChatGPT'ye yapıştırın."
+      },
+      "consent": {
+        "title": "Neler yapabileceğine siz karar verin",
+        "desc": "Ya taslakları onayınıza sunar ya da yazar, zamanlar ve yayınlar."
+      },
+      "review": {
+        "title": "Tek dokunuşla onay",
+        "desc": "Planlanan yazılar telefonunuzda sizi bekler."
+      },
+      "editor": {
+        "title": "Temiz blok yazılar",
+        "desc": "Claude'un tek bir istekle yazıp kontrol ettiği ve zamanladığı bir yazı."
+      }
+    },
+    "builtin": {
+      "title": "WordPress içinde de var",
+      "subtitle": "Yönetim panelinde çalışmayı mı tercih edersiniz? Bu ücretsiz araçlar kendi OpenAI anahtarınızı, yerel bir modeli ya da WordPress'in yapay zekâ ayarını kullanır."
+    },
+    "connectPage": {
+      "metaTitle": "Claude veya ChatGPT'yi WordPress'e bağlayın",
+      "metaDescription": "Adım adım: AISiteVolt ile WordPress sitenizi Claude (web, masaüstü, telefon), ChatGPT, Claude Code, Codex, Gemini CLI veya Cursor'a ekleyin. API anahtarı gerekmez.",
+      "title": "Yapay zekânızı WordPress'e bağlayın",
+      "subtitle": "AISiteVolt'u kurun, ardından sitenizi kullandığınız yapay zekâ uygulamasına ekleyin. Tek ihtiyacınız bağlayıcı adresiniz.",
+      "addressTitle": "Bağlayıcı adresiniz",
+      "addressDesc": "Şuna benzer, yalnızca sizin alan adınızla. AISiteVolt bu adresi AISiteVolt → Connect AI altında bir kopyalama düğmesiyle gösterir.",
+      "steps": "Adımlar",
+      "claude": {
+        "title": "Claude — web, masaüstü ve telefon",
+        "steps": [
+          "claude.ai sitesinde ya da Claude masaüstü uygulamasında Customize → Connectors bölümünü açın.",
+          "Add düğmesine, ardından Add custom connector seçeneğine tıklayın.",
+          "Sitenizin adını verin, bağlayıcı adresinizi yapıştırın ve Continue düğmesine basın.",
+          "Claude'un algıladığı giriş ayarlarını olduğu gibi bırakın, önce Add, sonra Connect düğmesine basın.",
+          "İstenirse WordPress'e giriş yapın, Claude'un neler yapabileceğini seçin ve Allow düğmesine basın."
+        ],
+        "note": "Bir kez eklediğinizde Claude telefon uygulamasında da çalışır. Ücretsiz Claude planıyla bir özel bağlayıcı eklenebilir. Team ve Enterprise planlarında bağlayıcıyı kuruluş sahibi Organization settings → Connectors altından ekler."
+      },
+      "chatgpt": {
+        "title": "ChatGPT",
+        "steps": [
+          "chatgpt.com'da Settings → Apps → Advanced settings bölümüne gidin ve Developer mode seçeneğini açın.",
+          "Create app seçeneğine tıklayın, sitenizin adını verin ve bağlayıcı adresinizi yapıştırın.",
+          "Kimlik doğrulama yöntemi olarak OAuth'u seçin ve kaydedin.",
+          "WordPress'e giriş yapın, ChatGPT'nin neler yapabileceğini seçin ve Allow düğmesine basın."
+        ],
+        "note": "Bu yazı hazırlanırken Developer mode web'de Plus, Pro, Business, Enterprise ve Education planlarında kullanılabiliyor. Bir çalışma alanındaysanız önce bir yöneticinin bunu açması gerekebilir."
+      },
+      "terminal": {
+        "title": "Claude Code, Codex, Gemini CLI, Cursor",
+        "desc": "Örnekteki adres yerine kendi bağlayıcı adresinizi kullanın. Her uygulama ilk seferde WordPress onay sayfanızı açar."
+      },
+      "trouble": {
+        "title": "Bağlantı kurulamazsa",
+        "items": [
+          "Bağlayıcı adresinizi tarayıcıda açın. Bunun bir MCP uç noktası olduğunu belirten kısa bir mesaj görmelisiniz. 404 hatası, eklentinin etkin olmadığı ya da REST API'nin engellendiği anlamına gelir.",
+          "Claude ve ChatGPT için sitenizin standart portta HTTPS ile yayında olması gerekir. Yerel bir test sitesi yalnızca kendi bilgisayarınızdaki uygulamalarla çalışır.",
+          "Settings → Permalinks altında Plain dışında herhangi bir yapı seçin.",
+          "Güvenlik eklentileri ve güvenlik duvarları /wp-json/aisitevolt/ ve /.well-known/ yollarına izin vermelidir. Claude, 160.79.104.0/21 aralığından bağlanır.",
+          "OAuth girişi olmayan uygulamalar bir bağlantı anahtarı kullanabilir: AISiteVolt → Connect AI → Use a connection key."
+        ]
+      }
+    }
   }
 }
